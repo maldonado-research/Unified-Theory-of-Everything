@@ -224,3 +224,7 @@ At the mobility switch on the gas-loaded HDblast sphere, three free equal-mass D
 ## December 12 — Coupling a pulse to a moving wall
 
 Two boundary interactions agree through the early turn yet allow opposite futures in a homogeneous closed-shell model. The difference arises from interaction pressure and can be tested by timing an echo in an ideal internal wave reservoir. The [calculation](../checkpoint_2026_12_12/wave_capture/00_READ_FIRST.md) gives explicit sufficient conditions and tests two numerical launches. It leaves the conversion of a bulk signal, the return flux and selection of a physical coupling open.
+
+## December 12 — What happens after the first echo?
+
+Under explicit entry conditions the adjusted shell contracts even if the reflected energy excites a bulk reply. The first zero and onset of contraction are bounded using the integrated mass and pressure equations. The [follow-up](../checkpoint_2026_12_12/first_echo/00_READ_FIRST.md) also gives an engineered change in the dependence on material volume that prevents the echo. The existing particle and operator calculations do not select the physical pressure law.

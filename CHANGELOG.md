@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.12-candidate.26 — The first echo and the fate of a closed shell
+
+The adjusted homogeneous model must enter contraction even after the first reservoir echo, for radial null stresses with a nonnegative mass budget and explicit entry conditions. A local two-stream calculation explains the cancellation between changes in bulk mass and surface energy. Two independent calculations check the early wave energy and scaled timing response. A separate volume interaction can prevent the echo altogether. The microscopic pressure law and the actual response of the source remain unknown. [Derivation, limits and reproducible calculations](checkpoint_2026_12_12/first_echo/00_READ_FIRST.md) · [Zenodo edition](https://doi.org/10.5281/zenodo.25113578)
+
 ## TOE-GitHub-2026.12.12-candidate.25 — Wave capture and the future of a closed shell
 
 A single reciprocal mode with zero direct reflection absorbs at most half the instantaneous incident power under the stated assumptions. A two-mode action cancels return in the prepared port while leaving a possible bulk flux. A separate internal wave reservoir supplies radiation stress and interaction pressure on a changing sphere. Two actions that agree through the initial bounce give opposite late outcomes under explicit no-return conditions. A finite-length echo test distinguishes them. The two reference launches enter the respective mathematical regimes numerically. The actual microscopic coupling and response after a return remain open. [Calculation and checks](checkpoint_2026_12_12/wave_capture/00_READ_FIRST.md)
