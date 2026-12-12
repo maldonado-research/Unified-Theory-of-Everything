@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.12-candidate.31 — Autonomous energy transfer and the conditions for a bounce
+
+A density trigger and a field-dependent coupling replace the scheduled release on the homogeneous shell. The [analysis](checkpoint_2026_12_12/autonomous/00_READ_FIRST.md) derives capture and turn bounds, tests small displacements, and identifies restrictions from pressure, first light and spatial propagation. Ten additional checks bring the full count to 175.
+
 ## TOE-GitHub-2026.12.12-candidate.30 — Coherent capture, accelerated expansion and recollapse
 
 A different receiver stores part of the pulse from first light. Bounds on accessible energy, conversion and damping give a sufficient construction for every donor angle. Under continued isolation the long expansion reverses. A separate thermal law can lose its turn when capture improves. [Analysis and checks](checkpoint_2026_12_12/coherent/00_READ_FIRST.md) · [Zenodo](https://doi.org/10.5281/zenodo.25135184)

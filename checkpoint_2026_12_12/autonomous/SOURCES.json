@@ -1,0 +1,639 @@
+{
+  "date": "2026-12-12",
+  "scope": "Autonomous capture, switching, reversible scalar coupling, entropy production and characteristics. Bounded discovery queries only. Responses are not a relevance score, proof of novelty or list of independent studies.",
+  "index": "Firecrawl research_search_papers",
+  "k": 10,
+  "distinct_identifiers": 288,
+  "queries": [
+    {
+      "query": "Covariant scalar field coupled to radiation fluid equations warm inflation perturbations stochastic dissipation entropy production source term momentum transfer",
+      "returned": [
+        "arxiv:2306.16190",
+        "arxiv:1412.5489",
+        "arxiv:1401.1149",
+        "arxiv:1705.04049",
+        "arxiv:1410.1187",
+        "arxiv:2611.07193",
+        "arxiv:2401.03446",
+        "arxiv:1907.10966",
+        "arxiv:1807.09548",
+        "arxiv:2302.02827"
+      ]
+    },
+    {
+      "query": "Analytic and numerical warm inflation inflaton radiation perturbations covariant thermal fluctuations hydrodynamics Langevin heat transfer",
+      "returned": [
+        "arxiv:1604.08838",
+        "arxiv:2306.16190",
+        "arxiv:1910.07525",
+        "arxiv:2603.11629",
+        "arxiv:astro-ph/0305015",
+        "arxiv:astro-ph/0006077",
+        "arxiv:2304.05978",
+        "arxiv:2507.12849",
+        "arxiv:hep-th/9601134",
+        "pmid:31075019"
+      ]
+    },
+    {
+      "query": "Coupled scalar field perfect fluids nonlinear stability hyperbolicity causal sound speed interaction relativistic hydrodynamics characteristic analysis scalar fluid systems",
+      "returned": [
+        "arxiv:2308.09851",
+        "arxiv:2105.00361",
+        "arxiv:2010.03033",
+        "arxiv:2007.09864",
+        "arxiv:2209.09265",
+        "arxiv:1708.06255",
+        "arxiv:2110.12728",
+        "arxiv:1505.07556",
+        "arxiv:1910.02699",
+        "pmcid:PMC9842576"
+      ]
+    },
+    {
+      "query": "Scalar field radiation fluid interaction Klein Gordon scalar fluid coupled hyperbolic pointwise damping linearization acoustic cone convective",
+      "returned": [
+        "arxiv:2102.02215",
+        "arxiv:1503.05750",
+        "arxiv:hep-ph/0012375",
+        "arxiv:1503.07437",
+        "arxiv:2101.07508",
+        "arxiv:chao-dyn/9807003",
+        "arxiv:1401.1149",
+        "pmcid:PMC5684349",
+        "pmcid:PMC11353909",
+        "arxiv:1501.06570"
+      ]
+    },
+    {
+      "query": "noncanonical gyroscopic motion scalar fields cosmology chemical potential kinetic mixing magnetic magnetic drift antisymmetric coupling inflation",
+      "returned": [
+        "arxiv:1109.4415",
+        "arxiv:1312.2162",
+        "arxiv:1602.05673",
+        "arxiv:1205.0786",
+        "arxiv:0810.2405",
+        "arxiv:1608.06223",
+        "arxiv:1805.01066",
+        "arxiv:2501.02890",
+        "arxiv:2404.19694",
+        "arxiv:2407.03683"
+      ]
+    },
+    {
+      "query": "Axion magnetic field motion induced dissipation coupling Chern Simons chromonatural inflation scalar electromagnetic E dot B radiation transfer equations",
+      "returned": [
+        "arxiv:0908.4089",
+        "arxiv:1910.01205",
+        "arxiv:2408.16538",
+        "arxiv:2204.01180",
+        "arxiv:2303.04197",
+        "arxiv:1211.1396",
+        "arxiv:1606.08474",
+        "arxiv:1503.05802",
+        "arxiv:1202.2366",
+        "arxiv:1806.08769"
+      ]
+    },
+    {
+      "query": "covariant relativistic multicomponent hydrodynamics reversible dissipative antisymmetric couplings entropy production GENERIC symmetric hyperbolicity stability extension relaxation equations",
+      "returned": [
+        "pmid:30780324",
+        "pmcid:PMC10887909",
+        "arxiv:2009.11388",
+        "pmcid:PMC7514338",
+        "arxiv:2304.01009",
+        "arxiv:2210.05067",
+        "arxiv:2110.05546",
+        "arxiv:2609.16325",
+        "arxiv:1507.04894",
+        "arxiv:2302.09596"
+      ]
+    },
+    {
+      "query": "temporally autonomous capture photons passive resonators static coupling nonlinear autonomous storage scattering vacuum time independent receiver pulse",
+      "returned": [
+        "pmcid:PMC13526024",
+        "pmcid:PMC11405782",
+        "pmcid:PMC7519663",
+        "arxiv:1106.4512",
+        "arxiv:2411.17272",
+        "arxiv:1311.1180",
+        "arxiv:2002.12502",
+        "arxiv:1410.4836",
+        "arxiv:1401.3194",
+        "pmid:26104146"
+      ]
+    },
+    {
+      "query": "passive trapping optical pulse nonlinear self tuning without modulation resonator bound states in continuum autonomous capture",
+      "returned": [
+        "arxiv:1803.10980",
+        "pmcid:PMC9170700",
+        "arxiv:1908.09790",
+        "arxiv:2006.03699",
+        "arxiv:2606.17685",
+        "pmcid:PMC11635966",
+        "pmid:28079064",
+        "arxiv:2307.01021",
+        "pmid:29240197",
+        "pmid:36546087"
+      ]
+    },
+    {
+      "query": "autonomous quantum clock control switch energy conservation battery pulse quantum operation trigger disturbance switching interaction",
+      "returned": [
+        "arxiv:1607.04591",
+        "arxiv:1912.05562",
+        "arxiv:1609.06704",
+        "arxiv:2402.00111",
+        "arxiv:2607.20602",
+        "arxiv:2207.00094",
+        "arxiv:1412.1338",
+        "arxiv:2207.07909",
+        "arxiv:1810.10890",
+        "arxiv:2412.17087"
+      ]
+    },
+    {
+      "query": "relativistic fluid dynamics information current stability symmetric hyperbolic extra modes non reacting fluid entropy effective theory Gavassino",
+      "returned": [
+        "pmcid:PMC10969289",
+        "arxiv:2309.00512",
+        "arxiv:2009.11388",
+        "arxiv:2207.14778",
+        "arxiv:2306.08635",
+        "arxiv:2104.09142",
+        "arxiv:1907.12695",
+        "pmid:30780324",
+        "arxiv:2308.09851",
+        "arxiv:2209.12865"
+      ]
+    },
+    {
+      "query": "warm inflation radiation friction temperature fluctuation dissipation single scalar radiation fluid finite temperature entropy production",
+      "returned": [
+        "arxiv:1604.08838",
+        "arxiv:1412.5489",
+        "arxiv:2306.16190",
+        "arxiv:2102.09913",
+        "arxiv:1106.0701",
+        "arxiv:gr-qc/0512057",
+        "arxiv:2212.04482",
+        "arxiv:2302.02827",
+        "arxiv:2603.11629",
+        "arxiv:2003.02257"
+      ]
+    },
+    {
+      "query": "gyrostatic inflation coupled scalar two field gyroscopic action magnetic drift field-space antisymmetric coupling",
+      "returned": [
+        "arxiv:1109.4415",
+        "arxiv:1407.2809",
+        "arxiv:1511.00138",
+        "arxiv:2111.01478",
+        "arxiv:1201.4848",
+        "arxiv:0801.1085",
+        "arxiv:0908.4161",
+        "arxiv:1208.5040",
+        "arxiv:1005.4056",
+        "arxiv:0805.0575"
+      ]
+    },
+    {
+      "query": "charged inflaton and gauge field electric magnetic backgrounds dissipation backreaction dark radiation instability hyperbolicity axion electrodynamics",
+      "returned": [
+        "arxiv:0908.4089",
+        "arxiv:2408.16538",
+        "arxiv:2109.01651",
+        "arxiv:1502.06506",
+        "arxiv:1910.01205",
+        "arxiv:2110.10822",
+        "arxiv:2204.01180",
+        "arxiv:2608.29244",
+        "arxiv:1807.09851",
+        "arxiv:1907.10443"
+      ]
+    },
+    {
+      "query": "Reversible and irreversible coupling of radiation energy and Klein Gordon scalar thermodynamics expanding universe",
+      "returned": [
+        "pmcid:PMC11353909",
+        "arxiv:2003.02257",
+        "pmcid:PMC10297255",
+        "arxiv:2610.01407",
+        "arxiv:1110.1321",
+        "arxiv:2512.23838",
+        "arxiv:2410.03179",
+        "arxiv:2303.02464",
+        "arxiv:astro-ph/9703137",
+        "arxiv:2305.04065"
+      ]
+    },
+    {
+      "query": "Scalar fluid coupled algebraic couplings dark energy Brown variational approach interacting dark energy B\u00f6hmer Tamanini Wright hydrodynamical lagrangian",
+      "returned": [
+        "arxiv:1501.06540",
+        "arxiv:1502.04030",
+        "arxiv:1707.09246",
+        "arxiv:2404.05301",
+        "arxiv:2509.14440",
+        "arxiv:2012.12204",
+        "arxiv:hep-th/0502191",
+        "arxiv:1911.02179",
+        "arxiv:2603.10622",
+        "arxiv:1701.00744"
+      ]
+    },
+    {
+      "query": "Brown action principle relativistic perfect fluid thermodynamics conserved current fluid pressure entropy scalar field",
+      "returned": [
+        "pmcid:PMC11354215",
+        "arxiv:2606.17084",
+        "pmcid:PMC12732158",
+        "pmcid:PMC9842576",
+        "arxiv:gr-qc/9304026",
+        "arxiv:hep-th/0003095",
+        "arxiv:gr-qc/9803007",
+        "arxiv:1504.07616",
+        "arxiv:2312.03610",
+        "arxiv:2606.17686"
+      ]
+    },
+    {
+      "query": "Bekenstein scalar radiation ultrarelativistic pressure interaction sound speed coupled scalar fluid cosmological perturbations",
+      "returned": [
+        "arxiv:2407.04220",
+        "arxiv:1509.08819",
+        "arxiv:1505.07556",
+        "arxiv:2010.07867",
+        "pmcid:PMC5897888",
+        "pmcid:PMC6299071",
+        "arxiv:1510.06853",
+        "arxiv:1601.00102",
+        "arxiv:1911.02179",
+        "arxiv:1707.03439"
+      ]
+    },
+    {
+      "query": "A Lagrangian description of perfect fluids interacting dark energy covariant theories kinetic coupling energy exchange hyperbolicity sound speed",
+      "returned": [
+        "arxiv:2012.12204",
+        "arxiv:2005.13809",
+        "arxiv:1910.02699",
+        "arxiv:1911.02179",
+        "arxiv:1505.07556",
+        "arxiv:2005.07739",
+        "arxiv:1707.09246",
+        "arxiv:2508.01378",
+        "arxiv:1711.05196",
+        "arxiv:2408.12341"
+      ]
+    },
+    {
+      "query": "Causality hyperbolicity relativistic fluid perfect scalar field additional degrees of freedom energy barotropic symmetric hyperbolic diagonalization eigenvalues characteristic relativistic Euler background",
+      "returned": [
+        "arxiv:2308.09851",
+        "arxiv:gr-qc/9810058",
+        "pmcid:PMC10969289",
+        "arxiv:2009.11388",
+        "arxiv:2007.09864",
+        "pmcid:PMC9226119",
+        "arxiv:1712.09837",
+        "arxiv:0907.3906",
+        "arxiv:0802.2090",
+        "arxiv:2607.05639"
+      ]
+    },
+    {
+      "query": "Chern-Simons Abelian gauge field triad scalar axion cosmology uniform magnetic electric fields radiation stress tensor axion dark energy",
+      "returned": [
+        "arxiv:1502.06506",
+        "arxiv:1910.01205",
+        "arxiv:1601.00057",
+        "arxiv:1909.00288",
+        "arxiv:2208.11129",
+        "arxiv:2204.01180",
+        "arxiv:1806.08769",
+        "arxiv:2604.02012",
+        "arxiv:2203.03401",
+        "arxiv:2303.04197"
+      ]
+    },
+    {
+      "query": "thermodynamic action principle nonminimally coupled scalar field fluid heat exchange reheating thermodynamics entropy generation relativistic dissipative coupling",
+      "returned": [
+        "pmcid:PMC9842576",
+        "arxiv:2606.31180",
+        "pmcid:PMC10297255",
+        "arxiv:2604.16907",
+        "arxiv:hep-ph/0012375",
+        "arxiv:astro-ph/0201168",
+        "pmcid:PMC11354215",
+        "arxiv:2110.02368",
+        "arxiv:2206.04538",
+        "arxiv:2105.00361"
+      ]
+    },
+    {
+      "query": "nonlinear temporal coupled mode perfect absorption resonator self-induced reflectionless capture tunable interaction autonomous pulse",
+      "returned": [
+        "arxiv:2410.16426",
+        "pmcid:PMC8807609",
+        "pmcid:PMC5018738",
+        "arxiv:2312.03539",
+        "arxiv:1609.05643",
+        "pmid:36638297",
+        "pmid:41616159",
+        "pmid:29041373",
+        "arxiv:2206.02418",
+        "pmid:30169058"
+      ]
+    },
+    {
+      "query": "radiation inflaton gauge invariant warm inflation dissipative noise heat transfer cosmological perturbations nonlocal covariant formulations",
+      "from": "2025-01-01",
+      "sort": "date_desc",
+      "returned": [
+        "arxiv:2611.35959",
+        "arxiv:2611.31600",
+        "arxiv:2611.27986",
+        "arxiv:2611.26225",
+        "arxiv:2611.07492",
+        "arxiv:2611.07193",
+        "arxiv:2610.40159",
+        "arxiv:2610.36591",
+        "arxiv:2610.11880",
+        "arxiv:2610.01665"
+      ]
+    },
+    {
+      "query": "relativistic hydrodynamics symmetry hyperbolicity equilibrium energy scalar dissipation Israel Stewart effective matter",
+      "from": "2025-01-01",
+      "sort": "date_desc",
+      "returned": [
+        "arxiv:2612.02945",
+        "pmcid:PMC13804401",
+        "arxiv:2503.02931",
+        "arxiv:2611.09582",
+        "arxiv:2611.06945",
+        "arxiv:2610.40909",
+        "arxiv:2610.31408",
+        "arxiv:2610.33089",
+        "arxiv:2411.00291",
+        "arxiv:2610.26533"
+      ]
+    },
+    {
+      "query": "Self induced light trapping in nonlinear resonator embedded eigenstate optical meta atom ultrashort pulse light trapping Silveirinha",
+      "returned": [
+        "pmcid:PMC4640144",
+        "arxiv:2303.01279",
+        "arxiv:1911.11917",
+        "arxiv:1802.01466",
+        "arxiv:2610.31643",
+        "arxiv:2002.12502",
+        "arxiv:1303.0620",
+        "pmcid:PMC11501905",
+        "pmid:28789251",
+        "pmcid:PMC10978855"
+      ]
+    },
+    {
+      "query": "Autonomous photon capture autonomous passive quantum memory single photon lambda system spontaneous Raman scattering impedance matched atom cavity chirality",
+      "returned": [
+        "arxiv:1105.1699",
+        "arxiv:1412.0604",
+        "arxiv:2004.08832",
+        "pmcid:PMC6329819",
+        "arxiv:1711.10974",
+        "arxiv:quant-ph/0612082",
+        "pmid:41046402",
+        "arxiv:1804.10558",
+        "arxiv:2307.03509",
+        "pmcid:PMC9061733"
+      ]
+    },
+    {
+      "query": "single-photon deterministic absorption Raman scattering autonomous passive switching one photon waveguide lambda irreversible transition ion static scattering storage",
+      "returned": [
+        "pmid:24160598",
+        "arxiv:1608.05147",
+        "pmid:27738014",
+        "arxiv:2004.08832",
+        "arxiv:1001.0975",
+        "arxiv:1711.10974",
+        "pmcid:PMC4639909",
+        "arxiv:1105.1699",
+        "pmid:17155472",
+        "arxiv:1803.05626"
+      ]
+    },
+    {
+      "query": "Energy harvesting passive autonomous pulse time invariant nonlinear energy sink oscillator targeted energy transfer irreversible absorption",
+      "returned": [
+        "pmcid:PMC6077861",
+        "arxiv:0808.0266",
+        "pmcid:PMC7346985",
+        "arxiv:2305.06016",
+        "arxiv:2411.17706",
+        "arxiv:0801.4351",
+        "pmcid:PMC5827759",
+        "pmcid:PMC11358946",
+        "arxiv:1704.06597",
+        "arxiv:1901.05435"
+      ]
+    },
+    {
+      "query": "time independent photon trapping quantum memory without control field spontaneous waveguide lambda system passive photonic stationary qubit transistor",
+      "returned": [
+        "arxiv:0909.4762",
+        "arxiv:1412.0604",
+        "arxiv:1711.10974",
+        "arxiv:1811.02582",
+        "pmcid:PMC11939051",
+        "arxiv:1712.03668",
+        "arxiv:1803.05626",
+        "pmid:30848634",
+        "arxiv:2204.03886",
+        "arxiv:1301.0705"
+      ]
+    },
+    {
+      "query": "Time reversed spontaneous emission nonlinear trapping electromagnetic radiation bound states autonomous optical resonators single pulse storage",
+      "returned": [
+        "arxiv:1309.6167",
+        "pmcid:PMC13526024",
+        "arxiv:0704.3663",
+        "arxiv:1208.0969",
+        "pmcid:PMC11405782",
+        "arxiv:quant-ph/0311092",
+        "pmcid:PMC8289862",
+        "arxiv:quant-ph/0606155",
+        "pmid:21330539",
+        "pmid:40250357"
+      ]
+    },
+    {
+      "query": "Kerr self-tuned embedded eigenstates light trapping without time modulation optical resonators ultrashort pulse memory",
+      "returned": [
+        "pmid:33726420",
+        "pmcid:PMC13526024",
+        "arxiv:2002.12502",
+        "arxiv:1907.09715",
+        "pmcid:PMC12913624",
+        "pmid:23846657",
+        "arxiv:2212.08223",
+        "pmid:25121842",
+        "arxiv:2506.10307",
+        "pmcid:PMC11502069"
+      ]
+    },
+    {
+      "query": "flavor space locked Abelian gauge fields quintessence dark energy U(1) triplet pseudoscalar Chern Simons photon magnetic electric isotropic background Maxwell dark energy cosmological scalar field",
+      "returned": [
+        "arxiv:2208.11129",
+        "arxiv:2504.04820",
+        "arxiv:2305.07937",
+        "arxiv:2208.09229",
+        "arxiv:astro-ph/9806099",
+        "arxiv:1805.04550",
+        "arxiv:astro-ph/0410113",
+        "arxiv:2103.11826",
+        "arxiv:1503.05222",
+        "arxiv:1910.01205"
+      ]
+    },
+    {
+      "query": "quintessence scalar early dark energy triplet Abelian gauge fields Chern Simons electric magnetic flavor space locked gauge field dark radiation cosmology",
+      "returned": [
+        "arxiv:2208.11129",
+        "arxiv:1510.00838",
+        "arxiv:2412.07418",
+        "arxiv:2208.09229",
+        "arxiv:2103.11826",
+        "arxiv:1910.01205",
+        "arxiv:2305.07937",
+        "arxiv:2408.03229",
+        "arxiv:1811.04083",
+        "arxiv:2503.14454"
+      ]
+    },
+    {
+      "query": "Isotropic vector gauge field triplet U(1) Maxwell coupling inflaton axion cosmology homogeneous pseudoscalar Abelian",
+      "returned": [
+        "arxiv:1502.06506",
+        "arxiv:1905.11372",
+        "arxiv:1409.5799",
+        "arxiv:2110.10695",
+        "arxiv:2206.12218",
+        "arxiv:2404.19694",
+        "arxiv:2204.01180",
+        "arxiv:1508.00251",
+        "arxiv:1110.3327",
+        "arxiv:1805.04550"
+      ]
+    }
+  ],
+  "passage_queries": [
+    {
+      "id": "pmcid:PMC4640144",
+      "fullText": "indexed",
+      "textVersion": "PMC4640144.1",
+      "question": "What equations demonstrate nonlinear self tuning and nonlinear radiation trapping? What threshold and storage limitations occur?"
+    },
+    {
+      "id": "pmcid:PMC6077861",
+      "fullText": "not_licensed",
+      "question": "How is passive targeted energy transfer modelled and what constraints limit its efficiency?"
+    },
+    {
+      "id": "arxiv:2006.03699",
+      "fullText": "indexed",
+      "question": "Which modulation drives trapping and what happens if modulation is omitted?"
+    }
+  ],
+  "pdf_retrieval_note": "Versioned arXiv PDFs fetched for selective equation checks. Hashes identify downloaded copies only. Query IDs include off-topic records. The 2006.03699 PDF retrieval lacked a version match and was excluded from this list. Its indexed passages were available.",
+  "pdfs": [
+    {
+      "version": "1401.1149v2",
+      "pdf": "https://arxiv.org/pdf/1401.1149v2",
+      "sha256": "a13f7eeba0de157b53b329874aef6249e0f8d49db9f3eb687743a77c8551ff61"
+    },
+    {
+      "version": "1501.06540v2",
+      "pdf": "https://arxiv.org/pdf/1501.06540v2",
+      "sha256": "61dad9f00ad4add95de48ff59b3401220cc0c28a4ce8b7d773aea7ec2f108bdc"
+    },
+    {
+      "version": "1505.07556v1",
+      "pdf": "https://arxiv.org/pdf/1505.07556v1",
+      "sha256": "96228e326f9b1d41800cba4acadecaa8a4ed7a3b19ba21e36393db48d1c3a7c4"
+    },
+    {
+      "version": "1601.00057v3",
+      "pdf": "https://arxiv.org/pdf/1601.00057v3",
+      "sha256": "5192a3ff1d7d1e639c02af755b8f4340981afb46bf9a6bc09e9c39d291fd6761"
+    },
+    {
+      "version": "1607.04591v4",
+      "pdf": "https://arxiv.org/pdf/1607.04591v4",
+      "sha256": "4c10c3d056faca7ea081383336329f5459878d776d2c20345fd93a6a0904e8fa"
+    },
+    {
+      "version": "1912.05562v2",
+      "pdf": "https://arxiv.org/pdf/1912.05562v2",
+      "sha256": "8503051b331e0fc2689ec458f951a1837fed9b0125b743c56ac20fd039d98ddc"
+    },
+    {
+      "version": "2207.14778v2",
+      "pdf": "https://arxiv.org/pdf/2207.14778v2",
+      "sha256": "9e34c2d467041583125e14f34d255180ebcfe97db79ef9a219019d25223c1e50"
+    },
+    {
+      "version": "2208.11129v1",
+      "pdf": "https://arxiv.org/pdf/2208.11129v1",
+      "sha256": "587e4827ff3e876ae1ca5cbbdd330fd9011b4e9372c687b27d370baa3c3919bd"
+    },
+    {
+      "version": "2308.09851v1",
+      "pdf": "https://arxiv.org/pdf/2308.09851v1",
+      "sha256": "555d1d30b6bdc9e40f282a6acff89a08b634ccaab75c37f5900ad8ede2924db5"
+    },
+    {
+      "version": "2603.11629v2",
+      "pdf": "https://arxiv.org/pdf/2603.11629v2",
+      "sha256": "0783ca7b416612ee9953a9e1f8c40b3dd0b69fd900726870ba6d1a753d913f9c"
+    },
+    {
+      "version": "2606.17084v2",
+      "pdf": "https://arxiv.org/pdf/2606.17084v2",
+      "sha256": "ac78801d9766b46208cc11f369fc81a7fe1fc981b5bb1ce854bf2cdb8a9d4729"
+    },
+    {
+      "version": "2607.20602v2",
+      "pdf": "https://arxiv.org/pdf/2607.20602v2",
+      "sha256": "0ca54fba24f0ba078db0c7f1d2f7a770efa6d6ed4ba4119e6d8fe1e4aaf92512"
+    },
+    {
+      "version": "2611.27986v1",
+      "pdf": "https://arxiv.org/pdf/2611.27986v1",
+      "sha256": "caf326e45166307897a1ade63bc3ad79d64aad45f6db5ed7f0f3d558c78b66bb"
+    },
+    {
+      "version": "2611.35959v1",
+      "pdf": "https://arxiv.org/pdf/2611.35959v1",
+      "sha256": "15f1c9ceae209ddbe9b43324f4d3b8bb049670abe08ff379fe6e3fdd631fef2a"
+    },
+    {
+      "version": "gr-qc/9304026v1",
+      "pdf": "https://arxiv.org/pdf/gr-qc/9304026v1",
+      "sha256": "ecbe5c6cb3efd634fa31c9489dd9d80e4703523dd1496d8bb9709545d92f4d21"
+    },
+    {
+      "version": "hep-ph/0012375v2",
+      "pdf": "https://arxiv.org/pdf/hep-ph/0012375v2",
+      "sha256": "98ab413b9b37e356b86c92ff00bc58af2ff5087c2bde4fbd2b4c51090e003f90"
+    }
+  ]
+}
