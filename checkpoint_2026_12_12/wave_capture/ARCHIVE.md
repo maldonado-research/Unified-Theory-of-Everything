@@ -1,0 +1,19 @@
+# Public archive review, 12 December 2026
+
+[Zenodo’s creator-name query](https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C%20Ricardo%22&allversions=true&size=25&sort=mostrecent) returned **137 distinct versions across nine concepts**. Of these, 127 list [Ricardo Maldonado’s ORCID](https://orcid.org/0009-0009-3937-6527). Ten earlier records match by name alone. A separate latest-only query returned one record per concept. [The inventory](ARCHIVE.json) lists all version IDs, the query settings, comparisons and pinned sources. This review covered public metadata and selected research notes. It did not assess every file in each deposit.
+
+| Earlier inventory | Versions then | New HDblast versions | Other new versions | Missing IDs |
+| --- | ---: | ---: | ---: | ---: |
+| [Two-particle cut, 20 November](https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/d9fa25bbca056135c7e808ca006ac2807a9190d5/checkpoint_2026_11_20/two_particle_cut/SOURCES.json) | 99 | 34 | 4 | 0 |
+| [Wall fermions, 20 November](https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/d9fa25bbca056135c7e808ca006ac2807a9190d5/checkpoint_2026_11_20/wall_fermions/SOURCES.json) | 100 | 33 | 4 | 0 |
+| [Directional transport proposal, 21 November](https://github.com/maldonado-research/HDblast/blob/93b41992fece0db35de2eb51ed5289d1b31bec02/research/HDBLAST_DIRECTIONAL_TRANSPORT/source/SOURCES.json) | 103 | 30 | 4 | 0 |
+
+The other four additions belong to [Mutation by Natural Dominance](https://doi.org/10.5281/zenodo.24429958). The latest [Unified Theory of Everything deposit](https://doi.org/10.5281/zenodo.22319172) concerns Majorana tree kernels and a correction to a loop argument. It supplies no measured coupling for the shell.
+
+## What the latest HDblast study already covers
+
+The [public site](https://maldonado-research.github.io/HDblast/) matched the [source page](https://github.com/maldonado-research/HDblast/blob/6efc381d7fadd3948c82d4624c35d205d5ddd8bc/site/index.html) byte for byte. [PR 227](https://github.com/maldonado-research/HDblast/pull/227) and [Zenodo 25110959](https://doi.org/10.5281/zenodo.25110959) already report direct capture by a scalar field. The earlier [particle-injection bound](https://doi.org/10.5281/zenodo.25110042) assumes pair production and has a different domain.
+
+- **Geometry and phase.** The [bulk calculation](https://github.com/maldonado-research/HDblast/blob/6efc381d7fadd3948c82d4624c35d205d5ddd8bc/research/HDBLAST_RESONANT_CAPTURE_20261212/bulk.md) fixes incident power from a null stress. The donor supplies the amplitude sign. The free scalar comparison holds the metric fixed. Its receiver bound stops before turnaround.
+- **Modulation.** For the two reference launches the [study](https://github.com/maldonado-research/HDblast/blob/6efc381d7fadd3948c82d4624c35d205d5ddd8bc/research/HDBLAST_RESONANT_CAPTURE_20261212/README.md) requires coupling magnitude above 32 early and below 6.2 later during illumination. A chosen displacement dependence gave a turn for both launches and 10 of 15 additional mixtures. Diverting 1% of input directly into retained radiation prevented the offset case from clearing the barrier on its first climb.
+- **Transfer and retention.** The [boundary action](https://github.com/maldonado-research/HDblast/blob/6efc381d7fadd3948c82d4624c35d205d5ddd8bc/research/HDBLAST_RESONANT_CAPTURE_20261212/mechanics.md) gives the same scalar power with different destinations for missed energy. A single channel reflects it. A tuned second channel carries it away locally. Treating that power as radiation on the shell requires an additional physical law. Any extension must distinguish reflection, storage and retained radiation, and state which wave, source and metric responses evolve together.

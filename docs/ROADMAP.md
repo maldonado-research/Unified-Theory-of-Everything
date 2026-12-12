@@ -68,3 +68,7 @@ Combine the [scalar propagator contribution](../checkpoint_2026_11_19/yukawa_con
 Reconstruct the smooth real two-loop terms at fixed renormalized inputs, including the crossed channels and subtraction data. To predict the line shape within the pole-mass splitting, resolve the shifted threshold and include the charged scalar decay. [November 20 calculation](../checkpoint_2026_11_20/two_particle_cut/00_READ_FIRST.md)
 
 Test other microscopic carrier assignments against the cold-state count, charge response and energy budget at the actual mobility switch. A reheating calculation would evolve their distribution and collisions with the gauge field and geometry. [Closed-wall benchmark](../checkpoint_2026_11_20/wall_fermions/00_READ_FIRST.md)
+
+## Close the energy budget after an echo
+
+Use the [finite-reservoir test](../checkpoint_2026_12_12/wave_capture/ECHO.md) to supply the delayed incoming amplitude. Evolve the two directions in the gap and their normal stress, the donor recoil and the shell together. Test perturbations of the negative-pressure state and derive the interaction with the volume from an explicit material model before identifying a cosmic expansion history.

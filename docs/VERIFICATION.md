@@ -150,14 +150,19 @@ The runner verifies the repository payload manifest, copies the scientific packa
 
 For checks 86–115 the runner writes a fresh JSON file and compares its full content with the corresponding published record.
 
+116. Reciprocal wave ports, two wall modes, time reversal and the dual stress tensor.
+117. Variation of the internal reservoir interaction, power balance and estimates for late expansion.
+
 The full mode also includes the following numerical comparisons.
 
-116. Six pulse cases with midpoint refinement and DOP853 comparison.
-117. A separate Hadamard-rotated Radau review, sign and zero-momentum controls, and weak-pulse comparison.
+118. Seventeen source mixtures, two archived controls and four late states with a conformal echo test.
+
+119. Six pulse cases with midpoint refinement and DOP853 comparison.
+120. A separate Hadamard-rotated Radau review, sign and zero-momentum controls, and weak-pulse comparison.
 
 The baseline input-manifest check is an additional stage. The wrapper reports each stage and exits nonzero on any failure. Temporary outputs are not written over shipped receipts.
 
-Counting the root payload check gives 117 quick stages and 119 full stages. `verification/PUBLICATION_REPLAY.json` preserves the earlier September replay; `verification/OPERATOR_REPLAY_LINUX.json` records the October 1 edition. The root and numerical checkpoint commands must run without `-O`. The scientific derivations and limits are documented in `checkpoint_2026_10_01/`, `checkpoint_2026_10_15/` and `checkpoint_2026_10_16/`; case counts are implementation controls, not proof by sampling or proof of a complete operator basis. The two-B implementations also exhaust the 256 coefficients of their declared degree-one local momentum polynomial, bilinear in polarizations; this completeness statement relies on the proved UV degree bound.
+Counting the root payload check gives 119 quick stages and 122 full stages. `verification/PUBLICATION_REPLAY.json` preserves the earlier September replay; `verification/OPERATOR_REPLAY_LINUX.json` records the October 1 edition. The root and numerical checkpoint commands must run without `-O`. The scientific derivations and limits are documented in `checkpoint_2026_10_01/`, `checkpoint_2026_10_15/` and `checkpoint_2026_10_16/`; case counts are implementation controls, not proof by sampling or proof of a complete operator basis. The two-B implementations also exhaust the 256 coefficients of their declared degree-one local momentum polynomial, bilinear in polarizations; this completeness statement relies on the proved UV degree bound.
 
 An additional independent symbolic review is reproducible in the root pinned environment with `python -B checkpoint_2026_10_01/independent_clifford_checks.py`. Its four exact control groups include a noncommuting gauge connection and a physical-polarization trace. This optional review uses pinned SymPy/mpmath and is separate from the default replay. The same SymPy/mpmath pins are now root requirements because the selected source-packet stage requires them; the historical review requirements file remains unchanged.
 
@@ -226,3 +231,6 @@ The [Yukawa continuum calculation](../checkpoint_2026_11_19/yukawa_continuum/00_
 The [November 20 two-particle calculation](../checkpoint_2026_11_20/two_particle_cut/00_READ_FIRST.md) adds 7 stages. The calculations check the sterile propagator and external residues, the production vertex by two routes, the sum over the open intermediate states, its fixed-order threshold expansion and the effect of converting the sterile mass to its pole value. [Full replay receipt](../verification/TWO_PARTICLE_CUT_REPLAY_LINUX.json)
 
 The [closed-wall fermion calculation](../checkpoint_2026_11_20/wall_fermions/00_READ_FIRST.md) adds 6 regenerated records. The publication replay ran in two phases. It ran the inherited stages on a fresh disposable archive of candidate.23, verified that their stage definitions, pinned environment and published computational inputs exactly match those in candidate.24, and ran the new stages on the final verified candidate.24 snapshot. The receipt records both manifests, the parent commit and which stages ran on each snapshot. The command above replays the entire candidate directly in one invocation. [Combined replay receipt](../verification/WALL_FERMION_REPLAY_LINUX.json)
+
+
+The [12 December wave calculation](../checkpoint_2026_12_12/wave_capture/00_READ_FIRST.md) adds two symbolic checks and one full numerical comparison. See [the 122-stage receipt](../verification/WAVE_CAPTURE_REPLAY_LINUX.json). The inherited computation ran on a fresh archive of the preceding commit. Its inputs and commands are unchanged. Three additional checks ran on a disposable copy of this edition. The receipt identifies both phases. The late theorems require the stated assumptions. A floating-point trajectory reaching the sufficient conditions is numerical evidence.
