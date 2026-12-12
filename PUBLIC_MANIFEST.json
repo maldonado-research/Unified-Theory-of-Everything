@@ -45,8 +45,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 751,
-      "sha256": "abcb70a546fd9f7fe663b35bb8dc84a45d0673129ba0a2c6e2dd2a204c49ffe1"
+      "bytes": 855,
+      "sha256": "1bce8a31ecf0c602fc8195aa97b08ca35a5960f787e0f67c5c518ae567fa3c56"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -60,8 +60,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 24607,
-      "sha256": "5c5455331d4cefe00ffb04c2285ab2333418553b946afef92e69ac4f5fc9b3ad"
+      "bytes": 25327,
+      "sha256": "04cd443f185bda65c0f948a83825316f672cb229be6b92d3e9eb36d6002eb490"
     },
     {
       "path": "baseline/TOE_N00AK_r1_PUBLIC/00_READ_FIRST.md",
