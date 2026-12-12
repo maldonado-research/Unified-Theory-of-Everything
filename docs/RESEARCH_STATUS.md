@@ -240,3 +240,7 @@ The [new analysis](../checkpoint_2026_12_12/compression/00_READ_FIRST.md) limits
 ## December 12 — Continuous preparation and contraction
 
 [Driving a closed shell from vacuum](../checkpoint_2026_12_12/drive/00_READ_FIRST.md) removes the arbitrary time of conversion from the actual launch. A stored-energy bound and the moving donor geometry exclude a turn for all mixtures of the stated two modes. The comparison with a hypothetical release gives necessary conditions on timing and energy. The conclusion depends on the receiver and the gravitational stress assumptions. The physical origin of a signed input and the spatial first-light interface remain unresolved.
+
+## December 12 — Coherent capture and finite expansion
+
+[The new receiver](../checkpoint_2026_12_12/coherent/00_READ_FIRST.md) stores energy coherently from first light. A staged damping law gives a first turn and an interval of accelerated expansion for every donor angle. If the quadratic potential, damping and isolation persist, curvature eventually reverses the expansion. The earlier exclusion for a different receiver remains valid. Both outcomes are conditional on the stress and exchange laws.

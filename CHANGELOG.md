@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.12-candidate.30 — Coherent capture, accelerated expansion and recollapse
+
+A different receiver stores part of the pulse from first light. Bounds on accessible energy, conversion and damping give a sufficient construction for every donor angle. Under continued isolation the long expansion reverses. A separate thermal law can lose its turn when capture improves. [Analysis and checks](checkpoint_2026_12_12/coherent/00_READ_FIRST.md) · [Zenodo](https://doi.org/10.5281/zenodo.25135184)
+
 ## TOE-GitHub-2026.12.12-candidate.29 — Driving a closed shell from vacuum
 
 A continuous drive fills the response variables and an internal bath. An all-angle estimate excludes a bounce for the specified two-mode source, material and no-return continuation. An alternative release faces separate amount and rate requirements under an explicit gravity bound. Two solvers check the original 17 pulse mixtures. [Analysis and checks](checkpoint_2026_12_12/drive/00_READ_FIRST.md) · [Zenodo](https://doi.org/10.5281/zenodo.25128071)
