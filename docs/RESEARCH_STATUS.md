@@ -232,3 +232,7 @@ Under explicit entry conditions the adjusted shell contracts even if the reflect
 ## December 12 — Heat, transverse motion and the first reflected pulse
 
 The [material calculation](../checkpoint_2026_12_12/material/00_READ_FIRST.md) finds negative transverse inertia during illumination if the original wave bath alone moves with the minimal current. A specified second line for frictional heat introduces pressure and a force that depends on earlier motion. It gives positive combined inertia on the positive-time samples, moves the first echo into the switching interval, and admits returns even for the base interaction. A separate density-slope bound retains the earlier heating prescription. Neither proof fixes the microscopic carrier or full spatial stability.
+
+## December 12 — Compression and finite propagation
+
+The [new analysis](../checkpoint_2026_12_12/compression/00_READ_FIRST.md) limits the use of the ideal wave equations at arbitrarily short scales. A separate material law retains the zero-frequency response at rest and bounds the material characteristic speed on smooth branches. The 84 comparisons show that even the presence of a temporary bounce depends on the chosen transition. This does not select a microscopic theory or a cosmological history.

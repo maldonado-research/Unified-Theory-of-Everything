@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.12-candidate.28 — Compression and the bounce
+
+A localized compression test exposes instantaneous propagation in the ideal outgoing continuum. A three-variable alternative has positive storage and a subluminal compression cone in the stated domain. Tests cover 48 harmonic responses, 17 immediate transfers and 84 later preparations. All 40 temporary expansions in the latter group ended in contraction. The incoming drive and the new carrier still need a common physical description. [Proofs and calculations](checkpoint_2026_12_12/compression/00_READ_FIRST.md) · [Zenodo](https://doi.org/10.5281/zenodo.25115404)
+
 ## TOE-GitHub-2026.12.12-candidate.27 — Heat, material pressure and the first reflected pulse
 
 An explicit heat carrier changes echo access in the base model while preserving all 17 initial classifications. A pressure derivative bound limits first-order wave couplings with local friction. The transverse kinetic coefficient can be negative if only the original bath moves with the material. The new histories are followed through the first reflected launch pulse, with their late outcome open. [Calculations](checkpoint_2026_12_12/material/00_READ_FIRST.md) · [Zenodo](https://doi.org/10.5281/zenodo.25114856)
