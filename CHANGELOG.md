@@ -1,5 +1,9 @@
 # Change log
 
+## GitHub supplement to candidate.28 — 12 December 2026
+
+[Transfer bounds and calculations](checkpoint_2026_12_12/compression/TRANSFER.md). A necessary joint bound on pressure and scalar force excludes an instantaneous continuous match at all 23 sampled inputs with the chosen material parameters. Two numerical methods check the bounds. The existing Zenodo edition remains the source for the underlying model.
+
 ## TOE-GitHub-2026.12.12-candidate.28 — Compression and the bounce
 
 A localized compression test exposes instantaneous propagation in the ideal outgoing continuum. A three-variable alternative has positive storage and a subluminal compression cone in the stated domain. Tests cover 48 harmonic responses, 17 immediate transfers and 84 later preparations. All 40 temporary expansions in the latter group ended in contraction. The incoming drive and the new carrier still need a common physical description. [Proofs and calculations](checkpoint_2026_12_12/compression/00_READ_FIRST.md) · [Zenodo](https://doi.org/10.5281/zenodo.25115404)

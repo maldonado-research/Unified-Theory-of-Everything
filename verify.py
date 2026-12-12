@@ -252,6 +252,7 @@ def main():
                 ('wave capture, two expansion histories and the first echo', WAVE_CHECKPOINT/'simulate.py', []),
                 ('six pulse cases',cp/'fermion_portal/benchmark.py',[]),
                 ('separate rotated-basis Radau review',cp/'fermion_portal/independent_review.py',[]),
+                ('pressure and force at 23 transfer states', COMPRESSION_CHECKPOINT/'transfer.py', []),
             ])
         for name,script,extra in stages:
             flags=['-B']
