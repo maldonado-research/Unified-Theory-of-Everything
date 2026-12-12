@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-12",
+  "method": "Bounded discovery search. IDs in return order, not counts of relevant papers. Pinned PDFs are the versions retrieved for closer checks. No inference of novelty or priority.",
+  "paper_index": "Firecrawl research_search_papers",
+  "k": 10,
+  "distinct_paper_ids": 174,
+  "paper_queries": [
+    {
+      "query": "Optimal capture of flying qubits with bounded tunable coupling to resonators finite time input-output single photon",
+      "hits": [
+        "arxiv:1311.1180",
+        "arxiv:2205.11900",
+        "arxiv:1609.05643",
+        "arxiv:2011.05667",
+        "arxiv:1105.1699",
+        "arxiv:1103.0592",
+        "arxiv:1707.01491",
+        "arxiv:0808.1666",
+        "arxiv:2404.09487",
+        "arxiv:2409.06108"
+      ]
+    },
+    {
+      "query": "zero dynamics principle for perfect quantum memory in linear quantum networks pulse shapes time reversal",
+      "hits": [
+        "arxiv:1403.1698",
+        "arxiv:2512.20212",
+        "arxiv:0901.2956",
+        "arxiv:1301.0499",
+        "arxiv:1702.05959",
+        "arxiv:1604.00780",
+        "arxiv:0808.2010",
+        "arxiv:2204.11377",
+        "arxiv:quant-ph/0603268",
+        "pmid:19506615"
+      ]
+    },
+    {
+      "query": "passive cavity optimal photon absorption waveform time reversal rising exponential transient impedance matching finite energy",
+      "hits": [
+        "arxiv:1309.6167",
+        "arxiv:1710.09345",
+        "arxiv:1105.1699",
+        "arxiv:2609.01239",
+        "pmid:25302886",
+        "arxiv:2310.13454",
+        "pmcid:PMC5141341",
+        "pmid:36007051",
+        "arxiv:2608.19464",
+        "arxiv:1311.1180"
+      ]
+    },
+    {
+      "query": "virtual absorbing cavity coupling pulse temporal modes Kiilerich Molmer input output theory",
+      "hits": [
+        "arxiv:1902.09833",
+        "arxiv:1105.1699",
+        "arxiv:2611.03220",
+        "arxiv:2003.04573",
+        "web:https://link.aps.org/doi/10.1103/PhysRevLett.123.123604",
+        "arxiv:2002.00487",
+        "arxiv:1309.5915",
+        "pmcid:PMC10978855",
+        "web:https://link.aps.org/doi/10.1103/PhysRevA.102.023717",
+        "arxiv:1402.2624"
+      ]
+    },
+    {
+      "query": "quantum memory quantum harmonic oscillator optimization cavity linewidth upper bound capture input wavepacket coupling",
+      "hits": [
+        "arxiv:0808.2010",
+        "pmcid:PMC9061733",
+        "arxiv:0805.1431",
+        "pmcid:PMC10138295",
+        "arxiv:2111.06414",
+        "arxiv:1503.00211",
+        "arxiv:2506.06107",
+        "arxiv:0901.2956",
+        "arxiv:1403.1698",
+        "arxiv:1212.3774"
+      ]
+    },
+    {
+      "query": "coherent virtual absorption complex frequency zero scattering passive pulse energy storage finite time",
+      "hits": [
+        "arxiv:1710.09345",
+        "arxiv:2109.08353",
+        "arxiv:2602.11067",
+        "arxiv:2602.23328",
+        "arxiv:2611.24176",
+        "pmcid:PMC6716958",
+        "pmcid:PMC13642498",
+        "pmid:32469571",
+        "arxiv:2306.14478",
+        "pmcid:PMC10558693"
+      ]
+    },
+    {
+      "query": "metasurface matched loads Rozanov Bode-Fano limit time-varying absorbing pulses",
+      "hits": [
+        "arxiv:2305.07235",
+        "arxiv:2611.38686",
+        "arxiv:2105.01487",
+        "pmid:30500223",
+        "arxiv:2608.14933",
+        "arxiv:2602.23347",
+        "arxiv:1905.02377",
+        "pmcid:PMC12899024",
+        "pmid:24237561",
+        "arxiv:2110.12843"
+      ]
+    },
+    {
+      "query": "passive linear systems Hankel singular values finite horizon controllability and observability Gramians all pass lossless balanced truncation",
+      "hits": [
+        "arxiv:1707.02839",
+        "arxiv:2111.13246",
+        "arxiv:1902.09836",
+        "arxiv:1909.04597",
+        "arxiv:2511.12852",
+        "arxiv:1710.03455",
+        "arxiv:2402.11445",
+        "arxiv:1705.00160",
+        "arxiv:1311.1375",
+        "arxiv:2508.02263"
+      ]
+    },
+    {
+      "query": "linear passive quantum system transfer function controllable and observable Lyapunov Gramian observability identity",
+      "hits": [
+        "arxiv:1311.1375",
+        "arxiv:1308.6062",
+        "arxiv:1606.05719",
+        "arxiv:2501.05270",
+        "arxiv:1909.04597",
+        "arxiv:2312.16082",
+        "arxiv:1803.09419",
+        "arxiv:2205.04080",
+        "arxiv:0901.3764",
+        "arxiv:1408.1855"
+      ]
+    },
+    {
+      "query": "exact non-Markovian pseudomodes memory kernel open quantum systems auxiliary modes damped oscillators",
+      "hits": [
+        "arxiv:2002.09739",
+        "pmcid:PMC11790935",
+        "arxiv:2401.11830",
+        "arxiv:2611.40503",
+        "arxiv:2610.26620",
+        "arxiv:2408.15529",
+        "arxiv:1709.03509",
+        "arxiv:2604.06466",
+        "pmid:29400486",
+        "pmid:39626738"
+      ]
+    },
+    {
+      "query": "singular values time reversal linear optimal quantum memories multi-mode storage coupling integral operators",
+      "hits": [
+        "pmcid:PMC9061733",
+        "arxiv:2611.40456",
+        "arxiv:1403.1698",
+        "arxiv:1301.1858",
+        "pmcid:PMC4510965",
+        "pmcid:PMC10348679",
+        "pmcid:PMC6109076",
+        "arxiv:1512.02936",
+        "pmcid:PMC10138295",
+        "arxiv:0808.2010"
+      ]
+    },
+    {
+      "query": "delay bandwith sum rule multi resonance all pass filters approximation group delay scattering passive resonator",
+      "hits": [
+        "pmid:22660088",
+        "pmid:14754345",
+        "pmcid:PMC10770411",
+        "arxiv:1307.2618",
+        "pmcid:PMC11501854",
+        "arxiv:2504.10219",
+        "pmid:21503031",
+        "pmcid:PMC12644839",
+        "pmid:25321995",
+        "pmid:21643052"
+      ]
+    },
+    {
+      "query": "flying photon coherent absorption transfer bounded coupling microwave photons resonators memory",
+      "from": "2025-10-01",
+      "hits": [
+        "arxiv:2512.15087",
+        "pmid:42214383",
+        "arxiv:2603.10506",
+        "arxiv:2609.23171",
+        "arxiv:2601.12880",
+        "pmid:41765811",
+        "pmcid:PMC13157496",
+        "arxiv:2511.05928",
+        "pmcid:PMC12800288",
+        "arxiv:2604.12947"
+      ]
+    },
+    {
+      "query": "coherent perfect absorption time dynamics scattering zeros virtual absorption passive wave pulse",
+      "from": "2026-01-01",
+      "hits": [
+        "arxiv:2603.29770",
+        "arxiv:2609.29254",
+        "arxiv:2605.24223",
+        "arxiv:2602.11067",
+        "arxiv:2602.23328",
+        "pmcid:PMC13066403",
+        "arxiv:2607.04682",
+        "arxiv:2609.21560",
+        "arxiv:2512.17156",
+        "pmcid:PMC13642498"
+      ]
+    },
+    {
+      "query": "non-Markovian open systems auxiliary modes energy storage passive environment feedback",
+      "from": "2026-07-01",
+      "hits": [
+        "arxiv:2608.04539",
+        "arxiv:2609.17367",
+        "arxiv:2608.10032",
+        "arxiv:2610.26620",
+        "arxiv:2611.40503",
+        "arxiv:2612.10645",
+        "arxiv:2612.14303",
+        "arxiv:2607.25427",
+        "arxiv:2611.13900",
+        "arxiv:2610.29372"
+      ]
+    },
+    {
+      "query": "quantum optimal cavity loading wave packet matched input output finite time",
+      "from": "2026-06-01",
+      "hits": [
+        "pmcid:PMC13415740",
+        "pmid:42972700",
+        "arxiv:2609.26429",
+        "arxiv:2610.09921",
+        "arxiv:2502.14804",
+        "arxiv:2609.39393",
+        "arxiv:2611.22326",
+        "arxiv:2610.01417",
+        "arxiv:2608.17798",
+        "arxiv:2610.26843"
+      ]
+    },
+    {
+      "query": "multimode time dependent couplings perfect write in storage multiple temporal modes orthogonal pulse receiving resonators linear networks optimal control quantum memory impedance matching",
+      "hits": [
+        "arxiv:1403.1698",
+        "pmcid:PMC10138295",
+        "pmcid:PMC10348679",
+        "arxiv:2511.05928",
+        "pmcid:PMC6109076",
+        "arxiv:0805.4164",
+        "pmid:32530694",
+        "arxiv:2205.12762",
+        "arxiv:1301.3048",
+        "pmcid:PMC4822043"
+      ]
+    },
+    {
+      "query": "passive system capture temporal modes via virtual cavities cascaded pulses orthogonal Fock multimode input output theory",
+      "hits": [
+        "arxiv:1902.09833",
+        "arxiv:2611.03220",
+        "arxiv:1911.06771",
+        "pmid:35687472",
+        "arxiv:1708.01705",
+        "arxiv:2404.12328",
+        "arxiv:1501.03216",
+        "pmid:24313487",
+        "arxiv:2611.17451",
+        "pmid:32530694"
+      ]
+    },
+    {
+      "query": "linear quadratic system mutual information channel log determinant reachable Gramian energy optimal sensor schedule time limited",
+      "hits": [
+        "pmcid:PMC10347126",
+        "arxiv:2304.02692",
+        "arxiv:1510.04214",
+        "arxiv:2606.10192",
+        "arxiv:1805.00606",
+        "pmcid:PMC11902514",
+        "arxiv:1706.05462",
+        "arxiv:1511.04792",
+        "arxiv:2602.12346",
+        "arxiv:2612.15140"
+      ]
+    },
+    {
+      "query": "multimode impedance matched quantum memory temporal modes optimal passive linear systems controllability sensitivity singular values memory efficiency",
+      "hits": [
+        "pmcid:PMC10138295",
+        "arxiv:2511.05928",
+        "pmcid:PMC9061733",
+        "pmcid:PMC10348679",
+        "arxiv:2307.03509",
+        "arxiv:1403.1698",
+        "pmcid:PMC9616888",
+        "pmcid:PMC6109076",
+        "arxiv:0805.4164",
+        "pmcid:PMC4667696"
+      ]
+    },
+    {
+      "query": "Multi-mode state transfer via temporal shaping of photonic quantum states arbitrary unitary quantum network temporal modes inverse engineering orthonormal single input single output",
+      "hits": [
+        "pmid:39270170",
+        "pmcid:PMC8065043",
+        "arxiv:2009.07906",
+        "arxiv:2209.09396",
+        "arxiv:2603.10506",
+        "arxiv:1807.10781",
+        "pmid:42214383",
+        "arxiv:2603.06558",
+        "arxiv:1307.1216",
+        "arxiv:2204.11377"
+      ]
+    }
+  ],
+  "initial_web_search": {
+    "source": "Firecrawl search, research",
+    "query": "optimal transfer single photon finite coupling quantum memory pulse shape absorption",
+    "urls": [
+      "https://arxiv.org/html/1103.1528v1",
+      "https://arxiv.org/html/1807.01535v2",
+      "https://arxiv.org/html/2112.09261v3",
+      "https://arxiv.org/html/1712.05832v1",
+      "https://arxiv.org/pdf/2401.17394",
+      "https://arxiv.org/html/1804.07259v1",
+      "https://www.science.org/doi/10.1126/sciadv.aeh3804",
+      "https://arxiv.org/html/quant-ph/0611165",
+      "https://arxiv.org/html/1310.1212v1",
+      "https://arxiv.org/html/2506.12223v1"
+    ]
+  },
+  "pdfs": [
+    {
+      "version": "1309.6167v1",
+      "pdf": "https://arxiv.org/pdf/1309.6167v1",
+      "sha256": "fec9f8b11442b477f7b317370ce007656cf688b451b9bec42b8f710031122952"
+    },
+    {
+      "version": "1311.1180v2",
+      "pdf": "https://arxiv.org/pdf/1311.1180v2",
+      "sha256": "8dbf7fdbb34829216a19b9690ede70ad6e2584297318f087314a343b0f0cb2af"
+    },
+    {
+      "version": "1311.1375v2",
+      "pdf": "https://arxiv.org/pdf/1311.1375v2",
+      "sha256": "4fdd24be61ff8486373773967c52d13ead6cbd05f05489c841f39daee6d9a866"
+    },
+    {
+      "version": "1402.2624v1",
+      "pdf": "https://arxiv.org/pdf/1402.2624v1",
+      "sha256": "016af9fab7b1e4d62c876686b9f91ec546db89bc76df2ebfe75c1e64058dfa2e"
+    },
+    {
+      "version": "1403.1698v2",
+      "pdf": "https://arxiv.org/pdf/1403.1698v2",
+      "sha256": "5c3f0b3c907c630daa9b6ee0dd378661430dd9fdd01b7fb0f7bad93a6f4738cd"
+    },
+    {
+      "version": "1609.05643v1",
+      "pdf": "https://arxiv.org/pdf/1609.05643v1",
+      "sha256": "215458197187e60120510eeffd0f103f84942e31bfb38723d5ec7a29925b56d8"
+    },
+    {
+      "version": "1707.02839v2",
+      "pdf": "https://arxiv.org/pdf/1707.02839v2",
+      "sha256": "dac13e554aa62406436184df1b5c05e163266f0ad8f4b1302d13975d4e551910"
+    },
+    {
+      "version": "1710.09345v1",
+      "pdf": "https://arxiv.org/pdf/1710.09345v1",
+      "sha256": "528b0e2a50c20d606b566d7c61080236396b89b0cdc053f060d4ad4f6322a591"
+    },
+    {
+      "version": "1902.09833v3",
+      "pdf": "https://arxiv.org/pdf/1902.09833v3",
+      "sha256": "f5ca17166308d06c2deaf2b761b1943ab99c5416ea07ec920d22c3515b208247"
+    },
+    {
+      "version": "2002.09739v2",
+      "pdf": "https://arxiv.org/pdf/2002.09739v2",
+      "sha256": "9c89ac07245673b211a43dc39c7a331edb8605e0504c9988a3ad1eab2faf2d0b"
+    },
+    {
+      "version": "2011.05667v1",
+      "pdf": "https://arxiv.org/pdf/2011.05667v1",
+      "sha256": "3d576ffc3004e14e0f4e7aca64bca7d1010d4e6f8357355908e9a697165f2bb1"
+    },
+    {
+      "version": "2310.13454v1",
+      "pdf": "https://arxiv.org/pdf/2310.13454v1",
+      "sha256": "b1aade045c2391f407520314770b8391ea303e4b815c0feb8fdfb2c048176d08"
+    },
+    {
+      "version": "2506.06107v3",
+      "pdf": "https://arxiv.org/pdf/2506.06107v3",
+      "sha256": "7052d9748053994ce30aad6fad4cf56d0d7a718238772e2bc88f8581509d9d7f"
+    },
+    {
+      "version": "2603.10506v1",
+      "pdf": "https://arxiv.org/pdf/2603.10506v1",
+      "sha256": "37716050c4c4a1db502ea5a2b4ef75dd79a9c2b5fa9251d62c5df85748975190"
+    },
+    {
+      "version": "2611.24176v1",
+      "pdf": "https://arxiv.org/pdf/2611.24176v1",
+      "sha256": "d335df29d300d335b2cdeddd50d169e174a02dafb3807ba8dffce13630a34fe5"
+    }
+  ]
+}

@@ -1,18 +1,19 @@
 cff-version: 1.2.0
-message: "Cite the 12 December 2026 research edition archived on Zenodo. This edition includes the earlier transfer supplement."
+message: "Cite the 12 December 2026 research edition archived on Zenodo. The conclusions depend on the specified homogeneous material law."
 type: software
-title: "Unified Theory of Everything Research Program — Driving a Closed Shell from Vacuum and Testing the Bounce"
+title: "Unified Theory of Everything Research Program — Coherent Capture, Accelerated Expansion and Recollapse"
 authors:
   - family-names: Maldonado
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0009-3937-6527"
-version: "TOE-GitHub-2026.12.12-candidate.29"
-doi: "10.5281/zenodo.25128071"
+version: "TOE-GitHub-2026.12.12-candidate.30"
+doi: "10.5281/zenodo.25135184"
 date-released: "2026-12-12"
 url: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 repository-code: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 license: CC-BY-4.0
 keywords:
+  - coherent capture
   - energy transfer
   - propagation speed
   - material pressure

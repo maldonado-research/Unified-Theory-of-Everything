@@ -84,3 +84,7 @@ The [first echo calculation](../checkpoint_2026_12_12/first_echo/00_READ_FIRST.m
 ## Test a receiver with reversible storage
 
 The [driven material](../checkpoint_2026_12_12/drive/00_READ_FIRST.md) now evolves from first light. Test a receiver that keeps some incident energy coherent from the outset. Derive its stress and scalar force together. Check whether the [acceleration comparison](../checkpoint_2026_12_12/drive/RETURN.md) still applies before testing a bounce. A separate priority is spatial evolution from zero density, including the origin of the incident phase.
+
+## Remove the external clock and test spatial stability
+
+The [coherent receiver](../checkpoint_2026_12_12/coherent/MODEL.md) assumes access to a signed input and timed couplings. Derive an autonomous, local material that pays for sensing and switching. Check its pressure and propagation speeds, including at zero density. Then vary timing, initial velocities, spatial modes and returning flux before comparing any cosmological observables.
