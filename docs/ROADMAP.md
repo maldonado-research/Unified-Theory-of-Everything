@@ -80,3 +80,7 @@ The [first echo calculation](../checkpoint_2026_12_12/first_echo/00_READ_FIRST.m
 ## Determine the state created by the incoming pulse
 
 [Compression and the bounce](../checkpoint_2026_12_12/compression/00_READ_FIRST.md) show that the transfer time and response coordinates affect the outcome. Couple the finite-rate material to an incident field, derive the initial stored energy, and test the joint characteristics before fitting a background. A perturbation calculation with dynamical gravity and a physical cutoff remains open.
+
+## Test a receiver with reversible storage
+
+The [driven material](../checkpoint_2026_12_12/drive/00_READ_FIRST.md) now evolves from first light. Test a receiver that keeps some incident energy coherent from the outset. Derive its stress and scalar force together. Check whether the [acceleration comparison](../checkpoint_2026_12_12/drive/RETURN.md) still applies before testing a bounce. A separate priority is spatial evolution from zero density, including the origin of the incident phase.

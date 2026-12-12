@@ -161,27 +161,35 @@ For checks 86–115 the runner writes a fresh JSON file and compares its full co
 121. Pressure, compression, the heat kernel and finite harmonic correction.
 122. Three-variable rate law, energy, symmetric principal block and speed bounds.
 
+123. Vacuum comparison identity and first-light coefficients.
+124. Rational launch enclosure for every donor angle.
+125. Driven pressure, force, energy, contraction and barrier bounds.
+126. Necessary bath depletion and release rate under the comparison inequality.
+
 The full mode also includes the following numerical comparisons.
 
-123. Forty-eight time-dependent compression tests.
-124. Complex-step derivatives and the first correction to attenuation.
-125. Seventeen immediate transfers and 84 later preparations.
-126. Independent energy and sound-speed checks on the finite-response backgrounds.
-127. Seventeen heat-carrier trajectories and the sign of the transverse coefficient.
-128. Independent integration of the two reference pulses with two heat laws.
-129. Twelve matched intervals through the first reflected launch pulse.
-130. Separate donor-time calculation of the same twelve intervals.
-131. First echo and fourteen signed input histories.
-132. Independent reservoir energy and displacement calculation.
-133. Seventeen source mixtures, two archived controls and four late states with a conformal echo test.
+127. Driven physical-energy calculation at two resolutions.
+128. Separate comoving Radau comparison and first-light scaling.
+129. Incoming amplitude sign on the launch interval and pulse overlap.
+130. Forty-eight time-dependent compression tests.
+131. Complex-step derivatives and the first correction to attenuation.
+132. Seventeen immediate transfers and 84 later preparations.
+133. Independent energy and sound-speed checks on the finite-response backgrounds.
+134. Seventeen heat-carrier trajectories and the sign of the transverse coefficient.
+135. Independent integration of the two reference pulses with two heat laws.
+136. Twelve matched intervals through the first reflected launch pulse.
+137. Separate donor-time calculation of the same twelve intervals.
+138. First echo and fourteen signed input histories.
+139. Independent reservoir energy and displacement calculation.
+140. Seventeen source mixtures, two archived controls and four late states with a conformal echo test.
 
-134. Six pulse cases with midpoint refinement and DOP853 comparison.
-135. A separate Hadamard-rotated Radau review, sign and zero-momentum controls, and weak-pulse comparison.
-136. [GitHub supplement](../checkpoint_2026_12_12/compression/TRANSFER.md) on matching pressure and scalar force across 23 transfer states. The two background solvers use separate coordinates.
+141. Six pulse cases with midpoint refinement and DOP853 comparison.
+142. A separate Hadamard-rotated Radau review, sign and zero-momentum controls, and weak-pulse comparison.
+143. [GitHub supplement](../checkpoint_2026_12_12/compression/TRANSFER.md) on matching pressure and scalar force across 23 transfer states. The two background solvers use separate coordinates.
 
 The baseline input-manifest check is an additional stage. The wrapper reports each stage and exits nonzero on any failure. Temporary outputs are not written over shipped receipts.
 
-Counting the root payload check gives 124 quick stages and 138 full stages with the GitHub supplement. The archived compression edition has 137 full stages. `verification/PUBLICATION_REPLAY.json` preserves the earlier September replay; `verification/OPERATOR_REPLAY_LINUX.json` records the October 1 edition. The root and numerical checkpoint commands must run without `-O`. The scientific derivations and limits are documented in `checkpoint_2026_10_01/`, `checkpoint_2026_10_15/` and `checkpoint_2026_10_16/`; case counts are implementation controls, not proof by sampling or proof of a complete operator basis. The two-B implementations also exhaust the 256 coefficients of their declared degree-one local momentum polynomial, bilinear in polarizations; this completeness statement relies on the proved UV degree bound.
+Counting the root payload check gives 128 quick stages and 145 full stages. The previous GitHub transfer supplement had 138 full stages. The archived compression edition has 137 full stages. `verification/PUBLICATION_REPLAY.json` preserves the earlier September replay; `verification/OPERATOR_REPLAY_LINUX.json` records the October 1 edition. The root and numerical checkpoint commands must run without `-O`. The scientific derivations and limits are documented in `checkpoint_2026_10_01/`, `checkpoint_2026_10_15/` and `checkpoint_2026_10_16/`; case counts are implementation controls, not proof by sampling or proof of a complete operator basis. The two-B implementations also exhaust the 256 coefficients of their declared degree-one local momentum polynomial, bilinear in polarizations; this completeness statement relies on the proved UV degree bound.
 
 An additional independent symbolic review is reproducible in the root pinned environment with `python -B checkpoint_2026_10_01/independent_clifford_checks.py`. Its four exact control groups include a noncommuting gauge connection and a physical-polarization trace. This optional review uses pinned SymPy/mpmath and is separate from the default replay. The same SymPy/mpmath pins are now root requirements because the selected source-packet stage requires them; the historical review requirements file remains unchanged.
 
@@ -263,3 +271,7 @@ The [131-stage receipt](../verification/MATERIAL_REPLAY_LINUX.json) combines the
 ## Compression and finite propagation
 
 The [137-stage receipt](../verification/COMPRESSION_REPLAY_LINUX.json) covers the payload check, a fresh 130-subprocess replay of the material pressure parent and six [compression checks](../checkpoint_2026_12_12/compression/00_READ_FIRST.md) run on the extended tree. All inherited computational inputs and scripts matched byte for byte and the runner changes were restricted to those additions and scope text. Both phases use the same environment. The full command repeats all stages in one invocation. The local propagation and energy arguments also require the inequalities and hypotheses in the notes.
+
+## Driven material edition
+
+The [145-stage record](../verification/DRIVE_REPLAY_LINUX.json) combines a fresh replay of all 137 earlier subprocesses at the transfer supplement revision with seven [new checks](../checkpoint_2026_12_12/drive/00_READ_FIRST.md) and the current manifest. The previous computational files match byte for byte. The validation script changes add the new path, copy step, seven tests and a scope sentence. Run the full command above for a single invocation. Numerical agreement and exact arithmetic checks support the stated model results. They do not replace review of the proofs.

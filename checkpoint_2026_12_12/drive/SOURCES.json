@@ -1,0 +1,1101 @@
+{
+  "date_utc": "2026-12-12",
+  "source": "Firecrawl Research paper search",
+  "scope": "Top ten database results per query. Ranks reflect the service at retrieval. Date filters can include updated records. Distinct primary IDs can refer to the same work. Selected equation-level checks used the linked arXiv PDFs, independently fetched at the versioned URLs to confirm SHA-256. No PDFs redistributed.",
+  "hits": 160,
+  "distinct_primary_ids": 149,
+  "selected_pdf_checks": [
+    {
+      "id": "arxiv:2612.07796",
+      "title": "Causality of jets coupled to relativistic viscous hydrodynamic simulations",
+      "authors": [
+        "Kevin P. Pala",
+        "Isaac Long",
+        "Isabella Danhoni",
+        "Surkhab Kaur Virk",
+        "Fernando Gardim",
+        "Christopher Plumberg",
+        "Jacquelyn Noronha-Hostler"
+      ],
+      "version": "2612.07796v1",
+      "pdf": "https://arxiv.org/pdf/2612.07796v1",
+      "sha256": "23e6bbcccef791c264044c31f48cb601821f3b938a83021a8dfbf2990e0393cd",
+      "location": "Eq. (3), discussion below it and §§3–5",
+      "use": "Energy and momentum deposition feed the fluid. A separate source for viscous relaxation would require another assumption. The paper distinguishes indeterminate from acausal cells."
+    },
+    {
+      "id": "arxiv:2607.05639",
+      "title": "Nonlinear Causality and Strong Hyperbolicity of Einstein-Israel-Stewart Theories of Transient Relativistic Fluid Dynamics",
+      "authors": [
+        "Ian Cordeiro",
+        "Enrico Speranza",
+        "Fábio S. Bemfica",
+        "Marcelo M. Disconzi",
+        "Jorge Noronha"
+      ],
+      "version": "2607.05639v2",
+      "pdf": "https://arxiv.org/pdf/2607.05639v2",
+      "sha256": "e8969d902f71a9fd4093f27ef1eeda379f1cc529c629d4f8dc8004260e992638",
+      "location": "§III B, Eqs. (27)–(29), Theorems 1, 4 and 6",
+      "use": "Nonlinear causality, strong hyperbolicity and local existence have separate hypotheses for their viscous transient system."
+    },
+    {
+      "id": "arxiv:2501.12543",
+      "title": "Extending Israel-Stewart theory: Causal bulk viscosity at large gradients",
+      "authors": [
+        "Lorenzo Gavassino"
+      ],
+      "version": "2501.12543v2",
+      "pdf": "https://arxiv.org/pdf/2501.12543v2",
+      "sha256": "5c6e9d78586448c75ae45384fe9f7b4eb29613fd79f197488b4aa087e0b815e6",
+      "location": "Theorems 4–5, Eqs. (19)–(22)",
+      "use": "A bulk model gives an explicit characteristic speed and symmetric formulation inside a positive thermodynamic domain."
+    },
+    {
+      "id": "arxiv:2602.04586",
+      "title": "Fluctuation-Induced Backreaction on Bubble-Wall Dynamics in Cosmological First-Order Phase Transitions",
+      "authors": [
+        "Dongdong Wei",
+        "Zong-Kuan Guo"
+      ],
+      "version": "2602.04586v2",
+      "pdf": "https://arxiv.org/pdf/2602.04586v2",
+      "sha256": "e9f9d908a89218282b6b6c1e61aa8a649e596c8038ec74545579f7874d69f85d",
+      "location": "Eqs. (2.2)–(2.8)",
+      "use": "Spatial fluctuations change the local driving pressure. Varying lattice resolution at fixed physical cutoff isolates the effect of discretization."
+    },
+    {
+      "id": "arxiv:hep-th/0603223",
+      "title": "Semi-transparent brane-worlds",
+      "authors": [
+        "Zoltán Keresztes",
+        "Ibolya Képíró",
+        "László Á. Gergely"
+      ],
+      "version": "hep-th/0603223v1",
+      "pdf": "https://arxiv.org/pdf/hep-th/0603223v1",
+      "sha256": "0a54eb649f2d17f2835015aca9f00ef0c1e3bfa63d6c076f9e136bd9ae93dd95",
+      "location": "§II, Eqs. (9)–(14)",
+      "use": "Transmission changes both the absorbed flux and the gravitational evolution in an asymmetric irradiated brane model."
+    },
+    {
+      "id": "arxiv:hep-th/0601217",
+      "title": "Irradiated asymmetric Friedmann branes",
+      "authors": [
+        "László Á. Gergely",
+        "Zoltán Keresztes"
+      ],
+      "version": "hep-th/0601217v1",
+      "pdf": "https://arxiv.org/pdf/hep-th/0601217v1",
+      "sha256": "9de9563c7a4a8203742ecda6c252fb3e9f9547633f55f9bd8c8866f0e7bd1c37",
+      "location": "§IV A, Eqs. (28)–(29)",
+      "use": "Complete absorption adds a positive energy source. The acceleration includes terms from the two bulk regions."
+    },
+    {
+      "id": "arxiv:1902.09833",
+      "title": "Input-Output Theory with Quantum Pulses",
+      "authors": [
+        "Alexander Holm Kiilerich",
+        "Klaus Mølmer"
+      ],
+      "version": "1902.09833v3",
+      "pdf": "https://arxiv.org/pdf/1902.09833v3",
+      "sha256": "f5ca17166308d06c2deaf2b761b1943ab99c5416ea07ec920d22c3515b208247",
+      "location": "p. 2, Eqs. (2)–(3)",
+      "use": "The ideal receiving cavity coupling for a prescribed mode involves the inverse square root of its cumulative norm."
+    },
+    {
+      "id": "arxiv:1403.1698",
+      "title": "Zero-dynamics principle for perfect quantum memory in linear networks",
+      "authors": [
+        "Naoki Yamamoto",
+        "Matthew R. James"
+      ],
+      "version": "1403.1698v2",
+      "pdf": "https://arxiv.org/pdf/1403.1698v2",
+      "sha256": "5c3f0b3c907c630daa9b6ee0dd378661430dd9fdd01b7fb0f7bad93a6f4738cd",
+      "location": "§§2.1 and 4.1–4.2, Eqs. (2), (16)–(19)",
+      "use": "A linear passive memory balances input and output intensity against stored excitation. Complete writing requires zero output during the write."
+    },
+    {
+      "id": "arxiv:2206.01760",
+      "title": "General Relativistic Implicit Monte Carlo Radiation-Hydrodynamics",
+      "authors": [
+        "Nathaniel Roth",
+        "Peter Anninos",
+        "Peter B. Robinson",
+        "J. Luc Peterson",
+        "Brooke Polak",
+        "Tymothy K. Mangan",
+        "Kyle Beyer"
+      ],
+      "version": "2206.01760v1",
+      "pdf": "https://arxiv.org/pdf/2206.01760v1",
+      "sha256": "3af938ca597ea9485d21d925800f3890c86a1aef2284e35185c6fe3ab1cdde6f",
+      "location": "§§2.1–2.2, Eqs. (3)–(8)",
+      "use": "Radiation and material balances contain opposite four-forces. The model uses specified opacities and an emissivity relation."
+    },
+    {
+      "id": "arxiv:2012.09125",
+      "title": "Emmy's letter to Santa Claus (and a reply): Vaidya geometries and scalar fields with null gradients",
+      "authors": [
+        "Valerio Faraoni",
+        "Andrea Giusti",
+        "Bardia H. Fahim"
+      ],
+      "version": "2012.09125v1",
+      "pdf": "https://arxiv.org/pdf/2012.09125v1",
+      "sha256": "fcc3649e52fe6e9a31149bff3d025995e7d090c46b34c08aa3a3d949edbb658c",
+      "location": "Reply on pp. 3–4, Eqs. (2)–(6)",
+      "use": "The spherical null expansion obstructs a single exact free massless scalar source with null gradient for the Vaidya metric."
+    },
+    {
+      "id": "arxiv:2402.17530",
+      "title": "The reverse Burnett conjecture for null dusts",
+      "authors": [
+        "Arthur Touati"
+      ],
+      "version": "2402.17530v2",
+      "pdf": "https://arxiv.org/pdf/2402.17530v2",
+      "sha256": "54292d07d35b001bd9fa349ffb797f2e5d7955a231f99926700a304edf3fdeb6",
+      "location": "§§1.5–1.6, Theorem 1.3, Eqs. (1.27)–(1.30)",
+      "use": "A small-data geometric optics construction realizes specified null dust backgrounds as high-frequency limits of vacuum metric families."
+    }
+  ],
+  "queries": [
+    {
+      "query": "Causal relativistic radiation hydrodynamics photon momentum deposition absorption radiation four-force matter energy exchange two fluids",
+      "k": 10,
+      "sort": "relevance",
+      "to": "2026-12-12",
+      "records": [
+        {
+          "rank": 1,
+          "id": "pmcid:PMC11108373",
+          "title": "An asymptotically correct implicit-explicit time integration scheme for finite volume radiation-hydrodynamics."
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2206.01760",
+          "title": "General Relativistic Implicit Monte Carlo Radiation-Hydrodynamics"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:1212.5050",
+          "title": "Semi-implicit scheme for treating radiation under M1 closure in general relativistic conservative fluid dynamics codes"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:1903.10456",
+          "title": "A radiative transfer module for relativistic magnetohydrodynamics in the PLUTO code"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:2007.12195",
+          "title": "Multi-Frequency General Relativistic Radiation-Hydrodynamics with M₁ Closure"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:1212.4910",
+          "title": "Explicit-Implicit Scheme for Relativistic Radiation Hydrodynamics"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:astro-ph/0012201",
+          "title": "Conservative General Relativistic Radiation Hydrodynamics in Spherical Symmetry and Comoving Coordinates"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:2209.12472",
+          "title": "A Monte-Carlo based relativistic radiation hydrodynamics code with a higher-order scheme"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:1708.08452",
+          "title": "Monte-Carlo closure for moment-based transport schemes in general relativistic radiation hydrodynamics simulations"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:1411.6440",
+          "title": "A scheme for radiation pressure and photon diffusion with the M1 closure in RAMSES-RT"
+        }
+      ]
+    },
+    {
+      "query": "Vaidya anti-de Sitter radiation brane energy transmission bulk graviton absorption non Z2 brane Friedmann equation",
+      "k": 10,
+      "sort": "relevance",
+      "to": "2026-12-12",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:hep-th/0601217",
+          "title": "Irradiated asymmetric Friedmann branes"
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:hep-th/0306281",
+          "title": "Bulk gravitons from a cosmological brane"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:hep-th/0603223",
+          "title": "Semi-transparent brane-worlds"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:hep-th/0412281",
+          "title": "Bulk black holes radiating in non-Z₂ brane-world spacetimes"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:hep-th/0206146",
+          "title": "Cosmology of a brane radiating gravitons into the extra dimension"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:hep-th/0412083",
+          "title": "Graviton Emission into Non-Z₂ Symmetric Brane World Spacetimes"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:gr-qc/9912002",
+          "title": "Brane-world cosmology"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:hep-th/0004166",
+          "title": "Cosmological dynamics on the brane"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:gr-qc/0308072",
+          "title": "Generalized Friedmann branes"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:hep-ph/0103214",
+          "title": "Randall-Sundrum II Cosmology, AdS/CFT, and the Bulk Black Hole"
+        }
+      ]
+    },
+    {
+      "query": "incoming radiation moving thin shell mass accretion Vaidya junction conditions absorbed null dust energy balance",
+      "k": 10,
+      "sort": "relevance",
+      "to": "2026-12-12",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:1801.01981",
+          "title": "Transition to light-like trajectories in thin shell dynamics"
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2611.31399",
+          "title": "Quantum black hole evaporation from thin shell collapse: a complete effective picture"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:2510.18839",
+          "title": "Can black holes evaporate past extremality?"
+        },
+        {
+          "rank": 4,
+          "id": "pmcid:PMC7976656",
+          "title": "Vaidya geometries and scalar fields with null gradients."
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:1610.07839",
+          "title": "Role of evaporation in gravitational collapse"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:gr-qc/9909018",
+          "title": "Effective Action and Thermodynamics of Radiating Shells in General Relativity"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:2205.06140",
+          "title": "Hawking radiation from an evaporating black hole via Bogoliubov transformations"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:1804.07410",
+          "title": "Holographic Complexity in Vaidya Spacetimes I"
+        },
+        {
+          "rank": 9,
+          "id": "pmid:10014663",
+          "title": "Interiors of Vaidya's radiating metric: Gravitational collapse."
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:gr-qc/9809024",
+          "title": "Spherically symmetric static solution for colliding null dust"
+        }
+      ]
+    },
+    {
+      "query": "driven port Hamiltonian input output wave impedance scattering passivity dissipation energy balance nonlinear system scattering supply rate",
+      "k": 10,
+      "sort": "relevance",
+      "to": "2026-12-12",
+      "records": [
+        {
+          "rank": 1,
+          "id": "pmcid:PMC9601482",
+          "title": "An Overview on Irreversible Port-Hamiltonian Systems."
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2106.06571",
+          "title": "Optimal control of port-Hamiltonian descriptor systems with minimal energy supply"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:2603.16424",
+          "title": "Early-Terminable Energy-Safe Iterative Coupling for Parallel Simulation of Partitioned Port-Hamiltonian Systems"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:1910.09847",
+          "title": "Well-posedness of linear first order Port-Hamiltonian Systems on multidimensional spatial domains"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:2502.02480",
+          "title": "Stable Port-Hamiltonian Neural Networks"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:1903.10451",
+          "title": "Structure-preserving discretization for port-Hamiltonian descriptor systems"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:math-ph/0608003",
+          "title": "Hamiltonian structure for dispersive and dissipative dynamical systems"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:1603.04019",
+          "title": "Interconnections of input-output Hamiltonian systems with dissipation"
+        },
+        {
+          "rank": 9,
+          "id": "pmcid:PMC12141283",
+          "title": "Research on rehabilitation robot control based on port-Hamiltonian systems and fatigue dissipation port compensation."
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2107.08024",
+          "title": "Port-Hamiltonian Neural Networks for Learning Explicit Time-Dependent Dynamical Systems"
+        }
+      ]
+    },
+    {
+      "query": "temporal coupled mode theory energy conservation direct path time reversal input output arbitrary excitation cavity amplitude pulses",
+      "k": 10,
+      "sort": "relevance",
+      "to": "2026-12-12",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:2611.25181",
+          "title": "The Complete Set of Solutions for the Equations of Temporal Coupled Mode Theory"
+        },
+        {
+          "rank": 2,
+          "id": "pmid:12630843",
+          "title": "Temporal coupled-mode theory for the Fano resonance in optical resonators."
+        },
+        {
+          "rank": 3,
+          "id": "pmid:38859459",
+          "title": "Exact Maxwell evolution equation of resonator dynamics: temporal coupled-mode theory revisited."
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:1309.6167",
+          "title": "Efficient coupling to an optical resonator by exploiting time-reversal symmetry"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:1607.04774",
+          "title": "Perfect Single-Sided Radiation and Absorption without Mirrors"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:2312.03539",
+          "title": "Temporal coupled-mode theory in nonlinear resonant photonics: From basic principles to contemporary systems with 2D materials, dispersion, loss, and gain"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:1902.09833",
+          "title": "Input-Output Theory with Quantum Pulses"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:2505.00396",
+          "title": "Temporal coupled mode theory for high-Q resonances in dielectric metasurfaces"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:1804.07420",
+          "title": "Nonreciprocal Cavities and the Time-Bandwidth Limit"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2503.03342",
+          "title": "Time-reversal-symmetry bounds on electromagnetic fields"
+        }
+      ]
+    },
+    {
+      "query": "relativistic dissipative hydrodynamics far from equilibrium transient causality strong hyperbolicity bulk viscosity relaxation pressure matter",
+      "k": 10,
+      "sort": "date_desc",
+      "to": "2026-12-12",
+      "from": "2026-01-01",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:2612.07796",
+          "title": "Causality of jets coupled to relativistic viscous hydrodynamic simulations"
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2612.02945",
+          "title": "Rigorous bounds on transport for hydrodynamic models"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:2611.38631",
+          "title": "The Riemann problem for a Lorentz-invariant model of viscous relativistic fluids"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:2611.30831",
+          "title": "1+1 dimensional relativistic viscous magnetohydrodynamics with self-consistent longitudinal acceleration"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:2611.26547",
+          "title": "Nonlinearly Causal General-Relativistic Superfluid Hydrodynamics: Simulating Vortex Dynamics in Neutron-Star Interiors"
+        },
+        {
+          "rank": 6,
+          "id": "pmcid:PMC13804401",
+          "title": "Quantum Field Approach to Relativistic Turbulence."
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:2503.02931",
+          "title": "Relativistic Navier-Stokes description of the quark-gluon plasma radial flow"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:2611.09582",
+          "title": "Mathematical foundations and numerical simulations of BDNK hydrodynamics: from heavy-ion collisions to astrophysics"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:2611.06945",
+          "title": "Novel hydrodynamic features in dissipative spin-polarized fluids"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2610.40909",
+          "title": "Relativistic viscous hydrodynamics in the Density Frame for heavy-ion collisions"
+        }
+      ]
+    },
+    {
+      "query": "relativistic hydrodynamics causality nonequilibrium bulk viscous pressure entropy production Israel Stewart large inverse Reynolds",
+      "k": 10,
+      "sort": "relevance",
+      "to": "2026-12-12",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:2009.11388",
+          "title": "First-Order General-Relativistic Viscous Fluid Dynamics"
+        },
+        {
+          "rank": 2,
+          "id": "pmid:34152165",
+          "title": "Nonlinear Constraints on Relativistic Fluids Far from Equilibrium."
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:1901.06701",
+          "title": "Causality of the Einstein-Israel-Stewart Theory with Bulk Viscosity"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:2007.05431",
+          "title": "Causality and stability in relativistic viscous non-resistive magneto-fluid dynamics"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:2607.05639",
+          "title": "Nonlinear Causality and Strong Hyperbolicity of Einstein-Israel-Stewart Theories of Transient Relativistic Fluid Dynamics"
+        },
+        {
+          "rank": 6,
+          "id": "pmcid:PMC10969289",
+          "title": "Theories of Relativistic Dissipative Fluid Dynamics."
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:1907.12695",
+          "title": "Nonlinear causality of general first-order relativistic viscous hydrodynamics"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:0808.0953",
+          "title": "The applicability of causal dissipative hydrodynamics to relativistic heavy ion collisions"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:2501.12543",
+          "title": "Extending Israel-Stewart theory: Causal bulk viscosity at large gradients"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2103.09848",
+          "title": "Exploring theoretical uncertainties in the hydrodynamic description of relativistic heavy-ion collisions"
+        }
+      ]
+    },
+    {
+      "query": "causal relativistic bulk viscosity theory scalar field radiation transport thermodynamics nonlinear hydrodynamics",
+      "k": 10,
+      "sort": "date_desc",
+      "to": "2026-12-12",
+      "from": "2026-08-01",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:2612.07796",
+          "title": "Causality of jets coupled to relativistic viscous hydrodynamic simulations"
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2612.07631",
+          "title": "Relativistic Viscous Hydrodynamics coupled to Electromagnetic Fields: Analytical Solutions and Numerical Benchmarks"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:2611.39995",
+          "title": "Special-relativistic Taylor-Couette flow: Viscous shear, radial heat conduction, and energy conservation"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:2611.38631",
+          "title": "The Riemann problem for a Lorentz-invariant model of viscous relativistic fluids"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:2611.33033",
+          "title": "Scalar-tensor interactions selected through their first-order thermodynamic dynamics"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:2611.33537",
+          "title": "Divergence-type hydrodynamics of radial oscillations in viscous neutron stars"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:2611.30831",
+          "title": "1+1 dimensional relativistic viscous magnetohydrodynamics with self-consistent longitudinal acceleration"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:2611.30454",
+          "title": "Tidal effects of bulk viscosity in neutron stars"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:2611.29617",
+          "title": "Viscous damping of axisymmetric oscillation modes of uniformly rotating relativistic stars"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2611.28735",
+          "title": "Relativistic Hydrodynamics as an Intersection Problem"
+        }
+      ]
+    },
+    {
+      "query": "coherent perfect absorption pulses virtual states radiation trapping transient nonlinear resonator input energy decay",
+      "k": 10,
+      "sort": "date_desc",
+      "to": "2026-12-12",
+      "from": "2026-01-01",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:2611.03220",
+          "title": "Dynamics of Fock states in traveling pulses"
+        },
+        {
+          "rank": 2,
+          "id": "pmid:43024921",
+          "title": "Projected Coherent Perfect Absorption at Exceptional Points via Nonlocal Elastodynamic Coupling."
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:2610.31643",
+          "title": "Confinement of hybridized light modes in nonlinear-optical superpotentials"
+        },
+        {
+          "rank": 4,
+          "id": "pmcid:PMC13760040",
+          "title": "Absorbing exceptional point of coherent vortex beams."
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:2610.09917",
+          "title": "Enhanced Magneto-Optical Kerr Effect in Nano-Magnetic Metamaterials with Near-Perfect Coherent Absorption."
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:2609.34979",
+          "title": "Far-field excitation of symmetry-protected bound states in the continuum by nonlinear virtual sources"
+        },
+        {
+          "rank": 7,
+          "id": "pmid:42789299",
+          "title": "Polarization-insensitive near-infrared quasi-BIC perfect absorbers realized via Brillouin zone folding and temporal coupled-mode theory."
+        },
+        {
+          "rank": 8,
+          "id": "pmid:42854150",
+          "title": "Coherent Control of an Embedded Bound State without a Spectral Gap."
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:2609.29254",
+          "title": "Observation of symmetry breaking in time-varying scattering systems"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2609.27429",
+          "title": "Boundary singular scattering enables coherent perfect absorption and lasing without resonators"
+        }
+      ]
+    },
+    {
+      "query": "passive linear quantum system complete absorption single photon wave packet time varying coupling perfect quantum memory",
+      "k": 10,
+      "sort": "relevance",
+      "to": "2026-12-12",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:1403.1698",
+          "title": "Zero-dynamics principle for perfect quantum memory in linear networks"
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:1609.05643",
+          "title": "Perfectly capturing traveling single photons of arbitrary temporal wavepackets with a single tunable device"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:1105.1699",
+          "title": "Single-Photon Absorption in Coupled Atom-Cavity Systems"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:2512.20212",
+          "title": "Passive Quantum State Transfer in a Dispersion-Engineered Waveguide."
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:1710.09345",
+          "title": "Coherent Virtual Absorption Based on Complex Zero Excitation for Ideal Light Capturing"
+        },
+        {
+          "rank": 6,
+          "id": "pmcid:PMC13157496",
+          "title": "Emulation of coherent absorption of Fock-state quantum light in a programmable linear photonic circuit."
+        },
+        {
+          "rank": 7,
+          "id": "pmcid:PMC4455071",
+          "title": "Coherent perfect absorption in deeply subwavelength films in the single-photon regime."
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:1301.3364",
+          "title": "Two-color quantum memory in double Λ-media"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:1110.2364",
+          "title": "Single photon absorption and dynamic control of a coupled quantum dot-cavity system"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:1409.7473",
+          "title": "Modular Quantum Memories Using Passive Linear Optics and Coherent Feedback"
+        }
+      ]
+    },
+    {
+      "query": "Vaidya brane cosmology graviton absorption emitted bulk asymmetry causal",
+      "k": 10,
+      "sort": "date_desc",
+      "to": "2026-12-12",
+      "from": "2025-01-01",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:2612.14637",
+          "title": "Particle creation in self-similar charged Vaidya spacetime"
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2612.07932",
+          "title": "Two-field solitons as an analogue of Karch-Randall de Sitter branes"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:2611.11099",
+          "title": "Covariant Hamiltonian Gravity in Spherical Symmetry"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:2610.41922",
+          "title": "Finite-Depth Null Capture and Mass-History Sensitivity in Vaidya Spacetime"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:2610.38188",
+          "title": "Gravitational baryogenesis in Gauss-Bonnet braneworld cosmology"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:2610.31760",
+          "title": "Generalized Thermodynamics and Phase Transitions of Vaidya-adS Black Holes"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:2610.26775",
+          "title": "Spherically symmetric solutions with dust and radiation sources in Schouten-Codazzi Gravity"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:2610.24909",
+          "title": "Scalar fields in the background of a linear Vaidya spacetime"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:2610.14430",
+          "title": "Characteristic Modes of Non-minimally Coupled Thick Branes"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2610.04353",
+          "title": "Bouncing Dust Collapse and Black-to-White Hole Transition on the Brane"
+        }
+      ]
+    },
+    {
+      "query": "thermodynamic consistency scalar field fluid interaction hydrodynamics phase transition damping entropy source equations bubble wall",
+      "k": 10,
+      "sort": "relevance",
+      "to": "2026-12-12",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:2602.04586",
+          "title": "Fluctuation-Induced Backreaction on Bubble-Wall Dynamics in Cosmological First-Order Phase Transitions"
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2010.08013",
+          "title": "Cosmological bubble friction in local equilibrium"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:2507.07755",
+          "title": "Entropy production at electroweak bubble walls from scalar field fluctuations"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:2301.12328",
+          "title": "Model-dependent analysis method for energy budget of the cosmological first-order phase transition"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:2109.13710",
+          "title": "Bubble wall velocities in local equilibrium"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:2411.16580",
+          "title": "Steady-state bubbles beyond local thermal equilibrium"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:2204.13120",
+          "title": "First principles determination of bubble wall velocity"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:2510.21942",
+          "title": "Bubble wall velocity with out-of-equilibrium corrections"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:2005.10875",
+          "title": "Field-theoretic derivation of bubble-wall force"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2504.21213",
+          "title": "Electroweak Phase Transition and Bubble Wall Velocity in Local Thermal Equilibrium"
+        }
+      ]
+    },
+    {
+      "query": "null dust scalar field Vaidya high frequency approximation geometric optics matter waves",
+      "k": 10,
+      "sort": "date_desc",
+      "to": "2026-12-12",
+      "from": "2024-01-01",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:2612.14637",
+          "title": "Particle creation in self-similar charged Vaidya spacetime"
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2611.22469",
+          "title": "Geometric optics for gravitational waves in dynamical Chern-Simons gravity: amplitude birefringence and tensor-scalar mixing on general backgrounds"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:2611.17840",
+          "title": "Axial gravitational-wave propagation and mass--gravity identifiability in conformal scalar--tensor lensing"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:2611.16141",
+          "title": "Double null coordinates for Kerr-Vaidya spacetime"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:2611.11099",
+          "title": "Covariant Hamiltonian Gravity in Spherical Symmetry"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:2604.08806",
+          "title": "Oppenheimer-Snyder Collapse in Metric f(R) Gravity: Constraints from Generalized Vaidya Exteriors"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:2610.41972",
+          "title": "Scattering of massless scalar waves by higher-dimensional regular black holes in general relativity coupled to nonlinear electrodynamics"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:2610.41922",
+          "title": "Finite-Depth Null Capture and Mass-History Sensitivity in Vaidya Spacetime"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:2610.35034",
+          "title": "Supercritical Geometric Optics for multidimensional scalar conservation laws"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2610.26775",
+          "title": "Spherically symmetric solutions with dust and radiation sources in Schouten-Codazzi Gravity"
+        }
+      ]
+    },
+    {
+      "query": "Vaidya geometries and scalar fields with null gradients Faraoni high frequency null dust approximation",
+      "k": 10,
+      "sort": "relevance",
+      "to": "2026-12-12",
+      "records": [
+        {
+          "rank": 1,
+          "id": "pmcid:PMC7976656",
+          "title": "Vaidya geometries and scalar fields with null gradients."
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2012.09125",
+          "title": "Emmy's letter to Santa Claus (and a reply): Vaidya geometries and scalar fields with null gradients"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:2007.01326",
+          "title": "Minimally coupled scalar fields as imperfect fluids"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:1812.06457",
+          "title": "Scalar field as a null dust"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:1201.2667",
+          "title": "On the Response of Particle Detectors in Vaidya Spacetimes"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:1909.07224",
+          "title": "K-essence Emergent Spacetime as Generalized Vaidya Geometry"
+        },
+        {
+          "rank": 7,
+          "id": "pmid:9957018",
+          "title": "Double-null coordinates for the Vaidya metric."
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:gr-qc/0002018",
+          "title": "Radiation flux and spectrum in the Vaidya collapse model"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:2312.05950",
+          "title": "Constructing maximal extensions of the Vaidya metric in Israel coordinates: II. The completeness of Israel coordinates"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2009.08968",
+          "title": "High-frequency limits and null dust shell solutions in general relativity"
+        }
+      ]
+    },
+    {
+      "query": "Einstein null dust high frequency limit Einstein-scalar field systems reverse Burnett Einstein Vlasov massless wave weak limit",
+      "k": 10,
+      "sort": "relevance",
+      "to": "2026-12-12",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:2506.21779",
+          "title": "High-frequency backreaction for the Einstein equations under U(1) symmetry: from Einstein-dust to Einstein-Vlasov"
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2402.17530",
+          "title": "The reverse Burnett conjecture for null dusts"
+        },
+        {
+          "rank": 3,
+          "id": "pmcid:PMC11832623",
+          "title": "Oscillations in Wave Map Systems and Homogenization of the Einstein Equations in Symmetry."
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:2404.07659",
+          "title": "High-frequency solutions to the Einstein equations"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:1907.10743",
+          "title": "Trilinear compensated compactness and Burnett's conjecture in general relativity"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:2403.03470",
+          "title": "Burnett's conjecture in generalized wave coordinates"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:1704.08685",
+          "title": "The Einstein--null dust system in spherical symmetry with an inner mirror: structure of the maximal development and Cauchy stability"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:2206.12318",
+          "title": "Geometric optics approximation for the Einstein vacuum equations"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:1704.08681",
+          "title": "A proof of the instability of AdS for the Einstein--null dust system with an inner mirror"
+        },
+        {
+          "rank": 10,
+          "id": "pmcid:PMC8550795",
+          "title": "Asymptotic Stability of Minkowski Space-Time with Non-compactly Supported Massless Vlasov Matter."
+        }
+      ]
+    },
+    {
+      "query": "causal radiation hydrodynamics moment transport gravitational collapse fluid absorption field kinetic moments",
+      "k": 10,
+      "sort": "date_desc",
+      "to": "2026-12-12",
+      "from": "2026-04-01",
+      "records": [
+        {
+          "rank": 1,
+          "id": "arxiv:2612.11842",
+          "title": "Relativistic Kinetic Theory in Plane-Wave Backgrounds"
+        },
+        {
+          "rank": 2,
+          "id": "arxiv:2612.07796",
+          "title": "Causality of jets coupled to relativistic viscous hydrodynamic simulations"
+        },
+        {
+          "rank": 3,
+          "id": "arxiv:2612.02945",
+          "title": "Rigorous bounds on transport for hydrodynamic models"
+        },
+        {
+          "rank": 4,
+          "id": "arxiv:2611.39277",
+          "title": "Worldline-jet affine spectral approach for near-horizon atomic radiation and HBAR entropy"
+        },
+        {
+          "rank": 5,
+          "id": "arxiv:2611.30018",
+          "title": "Radiation-Hydrodynamical Modeling of Accretion Columns in Ultraluminous X-ray Pulsars"
+        },
+        {
+          "rank": 6,
+          "id": "arxiv:2611.28278",
+          "title": "Kinetic moment estimates and a one-sided Lyapunov barrier for the relativistic fermionic Michie-King equation"
+        },
+        {
+          "rank": 7,
+          "id": "arxiv:2605.29211",
+          "title": "Physics-informed neural networks (PINNs) for kinetic shock waves: simultaneous accuracy of lower- and higher-order moments, with and without moment supervision"
+        },
+        {
+          "rank": 8,
+          "id": "arxiv:2611.10320",
+          "title": "Relativistic Simulations of Self-Gravitating Radiation Fluids"
+        },
+        {
+          "rank": 9,
+          "id": "arxiv:2611.09582",
+          "title": "Mathematical foundations and numerical simulations of BDNK hydrodynamics: from heavy-ion collisions to astrophysics"
+        },
+        {
+          "rank": 10,
+          "id": "arxiv:2604.05058",
+          "title": "Kinetic magnetohydrodynamics and Landau fluid closure in relativity"
+        }
+      ]
+    }
+  ]
+}
