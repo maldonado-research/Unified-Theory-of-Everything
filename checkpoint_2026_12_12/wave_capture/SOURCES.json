@@ -1,0 +1,554 @@
+{
+  "date_utc": "2026-12-12",
+  "source": "Firecrawl Research paper search",
+  "scope": "Bounded relevance search with one date-ranked update. Identifier counts are records, not independent studies. The preprint and journal record of one study can have different identifiers. Selection used titles and relevant abstracts. Citations in SOURCES.md were checked against passages in the arXiv PDFs. DOI values below are limited to links on the respective arXiv abstract pages. Journal versions need not share the numbering.",
+  "hits": 84,
+  "distinct_primary_ids": 77,
+  "selected_pdf_checks": [
+    {
+      "id": "arxiv:1909.04017",
+      "version": "1909.04017v1",
+      "pdf": "https://arxiv.org/pdf/1909.04017v1",
+      "sha256": "f72a02a58e435f5bf6b80ac62ecb03d7a97185a1ff9795d2cc2e91edbe416e49",
+      "location": "§II A, Eqs. (2)–(3)",
+      "use": "A zero of a reflection block can coexist with outgoing power in other channels.",
+      "doi": "10.1103/PhysRevA.102.063511"
+    },
+    {
+      "id": "arxiv:2410.04565",
+      "version": "2410.04565v1",
+      "pdf": "https://arxiv.org/pdf/2410.04565v1",
+      "sha256": "c5ad25ac7f102df700f14676e355e797232bad67dca01ae0e6849301b1e67287",
+      "location": "§II, Eqs. (1)–(4)",
+      "use": "For a selected input side, the absorption matrix subtracts both transmitted and reflected powers."
+    },
+    {
+      "id": "arxiv:1804.07420",
+      "version": "1804.07420v1",
+      "pdf": "https://arxiv.org/pdf/1804.07420v1",
+      "sha256": "82ad29b7a6753355a43640f5a4e8ad24cb7760a03fedcefc5c901393a0026820",
+      "location": "Eqs. (1)–(4f)",
+      "use": "The direct matrix and two coupling vectors obey a norm constraint even for a biased resonator within the single-resonance model."
+    },
+    {
+      "id": "arxiv:1906.05826",
+      "version": "1906.05826v3",
+      "pdf": "https://arxiv.org/pdf/1906.05826v3",
+      "sha256": "b84ac3a8c6ad551b5f72617ff745b4dd7da99fda57b809128dbb989dd32fdcd2",
+      "location": "Fig. 1 and discussion before Fig. 2",
+      "use": "The Comment disputes applying a single resonance description to a nonresonant terminated guide. No general time-bandwidth claim is used.",
+      "doi": "10.1364/OPTICA.384840"
+    },
+    {
+      "id": "arxiv:2611.25181",
+      "version": "2611.25181v1",
+      "pdf": "https://arxiv.org/pdf/2611.25181v1",
+      "sha256": "9f5a0c83f4ee4be669532be75538e4f6bf10ed6a69423b4cc0e04073d578a476",
+      "location": "§II A, Eqs. (1)–(5), (16), (22)–(24), Case 1, and §II B, Eqs. (27)–(32), (37), (44)",
+      "use": "Reciprocal lossless one-mode constraints and a constructive multimode parameterization."
+    },
+    {
+      "id": "arxiv:2611.04538",
+      "version": "2611.04538v1",
+      "pdf": "https://arxiv.org/pdf/2611.04538v1",
+      "sha256": "4e8e6149e14967aef83ac17cd725eb5ea0c855f56b15090651b04216b6395421",
+      "location": "§III C, Eqs. (19)–(21), Fig. 3(c,d)",
+      "use": "Equal line shifts and linewidths allow backward cancellation in the ideal two-mode atomic bilayer under the specified drive and spacing."
+    },
+    {
+      "id": "arxiv:2002.00487",
+      "version": "2002.00487v1",
+      "pdf": "https://arxiv.org/pdf/2002.00487v1",
+      "sha256": "786eb30a611f97af996f030f9bd30c2757ee19fa1e90764e1ebdd3d97c290ba2",
+      "location": "Eqs. (2)–(4)",
+      "use": "Single-port critical coupling at a real drive frequency differs from transient matching by a growing field."
+    },
+    {
+      "id": "arxiv:2506.01127",
+      "version": "2506.01127v2",
+      "pdf": "https://arxiv.org/pdf/2506.01127v2",
+      "sha256": "628525b7afac47f775f2ad0737e21f2d8d5195d6eb87ddabaf82a7fdddfa37c5",
+      "location": "§III, Eqs. (6)–(12) and paragraph after Eq. (12)",
+      "use": "The normalized single-pass energy optimum is 1 − exp(−κ_max T) with bounded coupling and free pulse design in the stated lossless model.",
+      "doi": "10.1103/ysnl-8krl"
+    },
+    {
+      "id": "arxiv:2011.05667",
+      "version": "2011.05667v1",
+      "pdf": "https://arxiv.org/pdf/2011.05667v1",
+      "sha256": "3d576ffc3004e14e0f4e7aca64bca7d1010d4e6f8357355908e9a697165f2bb1",
+      "location": "Eqs. (35)–(42)",
+      "use": "A memory with bounded tunable coupling starts at maximum strength before it can cancel the outgoing amplitude."
+    },
+    {
+      "id": "arxiv:2201.04808",
+      "version": "2201.04808v1",
+      "pdf": "https://arxiv.org/pdf/2201.04808v1",
+      "sha256": "406890e9be4dfcd363c891f4886992a38198ad35492e1ffe889f82814cf63076",
+      "location": "§II, Eqs. (6a)–(8), and §IV, Eqs. (16a)–(16b)",
+      "use": "Travel time across a distributed interaction changes phases and may invalidate a point interaction with no memory.",
+      "doi": "10.1103/PhysRevA.104.033710"
+    }
+  ],
+  "queries": [
+    {
+      "sort": "relevance",
+      "query": "Temporal coupled-mode theory for passive nonreciprocal cavities time bandwidth limit external decay rates reflection and transmission constraints",
+      "k": 12,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1906.05826",
+        "arxiv:2611.25181",
+        "pmcid:PMC7519663",
+        "pmcid:PMC7539216",
+        "pmcid:PMC13691531",
+        "pmid:23454928",
+        "arxiv:1804.07420",
+        "pmid:30439910",
+        "arxiv:1607.04774",
+        "pmcid:PMC5263877",
+        "pmid:12630843",
+        "pmcid:PMC11501884"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Reflectionless scattering modes coherent perfect absorption unitarity critical coupling multiport resonator scattering matrix zeros",
+      "k": 12,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1710.09345",
+        "pmcid:PMC9876551",
+        "pmcid:PMC5069497",
+        "arxiv:2109.08353",
+        "pmcid:PMC6098002",
+        "arxiv:2305.02786",
+        "arxiv:2603.29770",
+        "arxiv:2410.04565",
+        "pmid:21405622",
+        "pmcid:PMC11501334",
+        "arxiv:2111.06275",
+        "arxiv:2404.04151"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Time-dependent coupling efficient energy capture of a finite pulse into a lossless cavity zero reflection arbitrary waveform tunable coupling",
+      "k": 12,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1309.6167",
+        "arxiv:1105.1699",
+        "pmcid:PMC13526024",
+        "arxiv:1609.05643",
+        "arxiv:1311.1180",
+        "pmcid:PMC10978855",
+        "pmcid:PMC11501120",
+        "arxiv:2002.00487",
+        "arxiv:2506.01127",
+        "pmcid:PMC10874448",
+        "pmcid:PMC12546911",
+        "arxiv:1503.01666"
+      ]
+    },
+    {
+      "sort": "date_desc",
+      "query": "Passive nonreciprocal resonator critical coupling absorption temporal coupled-mode theory time bandwidth constraints reflectionless coupling",
+      "k": 12,
+      "to": "2026-12-12",
+      "from": "2025-01-01",
+      "ranked_primary_ids": [
+        "arxiv:2611.38686",
+        "arxiv:2611.32702",
+        "arxiv:2611.25181",
+        "arxiv:2611.23959",
+        "pmid:43040775",
+        "pmid:43040732",
+        "pmid:43118004",
+        "arxiv:2611.10915",
+        "arxiv:2605.24738",
+        "pmid:42972821",
+        "arxiv:2610.03009",
+        "pmcid:PMC13691531"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Theory of reflectionless scattering modes in multi-channel passive waveguide channels Sweeney Hsu Stone reflection submatrix",
+      "k": 8,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:2111.06275",
+        "arxiv:1909.04017",
+        "arxiv:2410.04565",
+        "arxiv:2209.11991",
+        "arxiv:2010.02470",
+        "arxiv:2511.04788",
+        "arxiv:2404.04151",
+        "arxiv:2509.09506"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Absorption bandwidth limit frequency dependent resonance finite bandwidth coupling waveguide invalidity of Markov approximation nonlocal memory kernel scattering",
+      "k": 8,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:2201.04808",
+        "pmcid:PMC13587770",
+        "arxiv:2510.26085",
+        "arxiv:2605.20703",
+        "arxiv:2404.07890",
+        "arxiv:1004.2902",
+        "arxiv:1707.05946",
+        "pmcid:PMC3755289"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Optimal adjustable coupling parametric oscillator quantum memory maximum amplitude bounded coupling arbitrary incoming wavepacket switching no reflection Chatterjee Soh",
+      "k": 10,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1105.1699",
+        "arxiv:0808.2010",
+        "arxiv:2011.05667",
+        "arxiv:1403.1698",
+        "arxiv:1609.05643",
+        "pmid:29077454",
+        "arxiv:0901.2956",
+        "arxiv:1503.00211",
+        "arxiv:2203.00226",
+        "pmcid:PMC4865746"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Reflectionless all-pass waveguide two degenerate resonances even odd parity standing-wave modes transmission all frequencies temporal coupled-mode theory Huygens metasurface",
+      "k": 10,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "pmid:29041411",
+        "pmcid:PMC6317004",
+        "pmid:29635850",
+        "arxiv:2611.04538",
+        "arxiv:1812.05084",
+        "arxiv:2301.06899",
+        "arxiv:2407.03069",
+        "pmid:33379703",
+        "pmid:20588682",
+        "arxiv:2505.00396"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "arxiv:0808.2010",
+      "title": "Dynamical Quantum Memories"
+    },
+    {
+      "id": "arxiv:0901.2956",
+      "title": "Synchronous Quantum Memories with Time-symmetric Pulses"
+    },
+    {
+      "id": "arxiv:1004.2902",
+      "title": "Fundamental Limit of Nanophotonic Light-trapping in Solar Cells"
+    },
+    {
+      "id": "arxiv:1105.1699",
+      "title": "Single-Photon Absorption in Coupled Atom-Cavity Systems"
+    },
+    {
+      "id": "arxiv:1309.6167",
+      "title": "Efficient coupling to an optical resonator by exploiting time-reversal symmetry"
+    },
+    {
+      "id": "arxiv:1311.1180",
+      "title": "Catching Shaped Microwave Photons with 99.4% Absorption Efficiency"
+    },
+    {
+      "id": "arxiv:1403.1698",
+      "title": "Zero-dynamics principle for perfect quantum memory in linear networks"
+    },
+    {
+      "id": "arxiv:1503.00211",
+      "title": "High-efficiency quantum state transfer and quantum memory using a mechanical oscillator"
+    },
+    {
+      "id": "arxiv:1503.01666",
+      "title": "Dynamical Lamb Effect in a Tunable Superconducting Qubit-Cavity System"
+    },
+    {
+      "id": "arxiv:1607.04774",
+      "title": "Perfect Single-Sided Radiation and Absorption without Mirrors"
+    },
+    {
+      "id": "arxiv:1609.05643",
+      "title": "Perfectly capturing traveling single photons of arbitrary temporal wavepackets with a single tunable device"
+    },
+    {
+      "id": "arxiv:1707.05946",
+      "title": "Non-Markovian Dynamics of a Qubit Due to Single-Photon Scattering in a Waveguide"
+    },
+    {
+      "id": "arxiv:1710.09345",
+      "title": "Coherent Virtual Absorption Based on Complex Zero Excitation for Ideal Light Capturing"
+    },
+    {
+      "id": "arxiv:1804.07420",
+      "title": "Nonreciprocal Cavities and the Time-Bandwidth Limit"
+    },
+    {
+      "id": "arxiv:1812.05084",
+      "title": "Theory, design, and experimental verification of a reflectionless bianisotropic Huygens' metasurface for wide-angle refraction"
+    },
+    {
+      "id": "arxiv:1906.05826",
+      "title": "Comment on \"Nonreciprocal cavities and the time-bandwidth limit\""
+    },
+    {
+      "id": "arxiv:1909.04017",
+      "title": "Theory of reflectionless scattering modes"
+    },
+    {
+      "id": "arxiv:2002.00487",
+      "title": "Virtual Critical Coupling"
+    },
+    {
+      "id": "arxiv:2010.02470",
+      "title": "Reflectionless excitation of arbitrary photonic structures: A general theory"
+    },
+    {
+      "id": "arxiv:2011.05667",
+      "title": "Optimal Quantum Transfer from Input Flying Qubit to Lossy Quantum Memory"
+    },
+    {
+      "id": "arxiv:2109.08353",
+      "title": "Observation of coherent perfect absorption at an exceptional point"
+    },
+    {
+      "id": "arxiv:2111.06275",
+      "title": "Exceptional points of PT-symmetric reflectionless states in complex scattering systems"
+    },
+    {
+      "id": "arxiv:2201.04808",
+      "title": "Coherent single-photon scattering spectra for a giant-atom waveguide-QED system beyond dipole approximation"
+    },
+    {
+      "id": "arxiv:2203.00226",
+      "title": "Fast tunable coupling scheme of Kerr parametric oscillators based on shortcuts to adiabaticity"
+    },
+    {
+      "id": "arxiv:2209.11991",
+      "title": "Reflectionless Programmable Signal Routers"
+    },
+    {
+      "id": "arxiv:2301.06899",
+      "title": "Exceptional points in parity-time symmetric plasmonic Huygens metasurfaces"
+    },
+    {
+      "id": "arxiv:2305.02786",
+      "title": "Equireflectionality and customized unbalanced coherent perfect absorption in asymmetric waveguide networks"
+    },
+    {
+      "id": "arxiv:2404.04151",
+      "title": "Coherent Perfect Absorption of Arbitrary Wavefronts at an Exceptional Point"
+    },
+    {
+      "id": "arxiv:2404.07890",
+      "title": "Non-Markovian dynamics with a giant atom coupled to a semi-infinite photonic waveguide"
+    },
+    {
+      "id": "arxiv:2407.03069",
+      "title": "Frequency-selective terahertz wave amplification by a time-boundary-engineered Huygens metasurface"
+    },
+    {
+      "id": "arxiv:2410.04565",
+      "title": "Passivity constraints on the relations between transmission, reflection, and absorption eigenvalues"
+    },
+    {
+      "id": "arxiv:2505.00396",
+      "title": "Temporal coupled mode theory for high-Q resonances in dielectric metasurfaces"
+    },
+    {
+      "id": "arxiv:2506.01127",
+      "title": "Recycling Reflections for Perfect Photon Capture"
+    },
+    {
+      "id": "arxiv:2509.09506",
+      "title": "Frozen differential scattering in reconfigurable complex media"
+    },
+    {
+      "id": "arxiv:2510.26085",
+      "title": "Modeling of simple bandpass filters: bandwidth broadening of Josephson parametric devices due to non-Markovian coupling to dressed transmission-line modes"
+    },
+    {
+      "id": "arxiv:2511.04788",
+      "title": "Joint control of coherent transmission, reflection, and absorption"
+    },
+    {
+      "id": "arxiv:2603.29770",
+      "title": "High-Order Perfect Absorption in the Absence of Exceptional Point"
+    },
+    {
+      "id": "arxiv:2605.20703",
+      "title": "Strongly-coupled non-Markovian waveguide QED with input-output HEOM"
+    },
+    {
+      "id": "arxiv:2605.24738",
+      "title": "Fundamental limits in photonics and electromagnetics: a tutorial"
+    },
+    {
+      "id": "arxiv:2610.03009",
+      "title": "Nonreciprocal Coupling Induced Non-Hermitian Entanglement in Optomechanical Systems"
+    },
+    {
+      "id": "arxiv:2611.04538",
+      "title": "Wavefront engineering with atomic Huygens' surfaces made simple"
+    },
+    {
+      "id": "arxiv:2611.10915",
+      "title": "Bias-free superconducting microwave nonreciprocity from a passive nonlinear resonator"
+    },
+    {
+      "id": "arxiv:2611.23959",
+      "title": "Scattering features of a self-dual spectral singularity in coupled ring resonators with balanced gain and loss"
+    },
+    {
+      "id": "arxiv:2611.25181",
+      "title": "The Complete Set of Solutions for the Equations of Temporal Coupled Mode Theory"
+    },
+    {
+      "id": "arxiv:2611.32702",
+      "title": "Nonreciprocal state-selective splitting of eigenstates at a polarization exceptional point"
+    },
+    {
+      "id": "arxiv:2611.38686",
+      "title": "Experimental Observation of Metasurface Absorption Beyond the Rozanov Bound via Temporal Modulation"
+    },
+    {
+      "id": "pmcid:PMC10874448",
+      "title": "Robust temporal adiabatic passage with perfect frequency conversion between detuned acoustic cavities."
+    },
+    {
+      "id": "pmcid:PMC10978855",
+      "title": "Efficient excitation and control of integrated photonic circuits with virtual critical coupling."
+    },
+    {
+      "id": "pmcid:PMC11501120",
+      "title": "Enhancing second harmonic generation by Q-boosting lossless cavities beyond the time bandwidth limit."
+    },
+    {
+      "id": "pmcid:PMC11501334",
+      "title": "Wave propagation, bi-directional reflectionless, and coherent perfect absorption-lasing in finite periodic PT-symmetric photonic systems."
+    },
+    {
+      "id": "pmcid:PMC11501884",
+      "title": "Passive nonreciprocal transmission and optical bistability based on polarization-independent bound states in the continuum."
+    },
+    {
+      "id": "pmcid:PMC12546911",
+      "title": "Strong-coupling and high-bandwidth cavity electro-optic modulation for advanced pulse-comb synthesis."
+    },
+    {
+      "id": "pmcid:PMC13526024",
+      "title": "Photon trapping in a time cavity flying at the speed of light."
+    },
+    {
+      "id": "pmcid:PMC13587770",
+      "title": "Finite-Size Effects in Nonlocal Metasurfaces."
+    },
+    {
+      "id": "pmcid:PMC13691531",
+      "title": "High-Isolation Nonreciprocal Sawtooth Grating via Quasi-Bound States in the Continuum."
+    },
+    {
+      "id": "pmcid:PMC3755289",
+      "title": "Perfect imaging, epsilon-near zero phenomena and waveguiding in the scope of nonlocal effects."
+    },
+    {
+      "id": "pmcid:PMC4865746",
+      "title": "Single-shot read-out of a superconducting qubit using a Josephson parametric oscillator."
+    },
+    {
+      "id": "pmcid:PMC5069497",
+      "title": "Coherent perfect absorption in one-sided reflectionless media."
+    },
+    {
+      "id": "pmcid:PMC5263877",
+      "title": "Extremely broadband, on-chip optical nonreciprocity enabled by mimicking nonlinear anti-adiabatic quantum jumps near exceptional points."
+    },
+    {
+      "id": "pmcid:PMC6098002",
+      "title": "Subwavelength Interferometric Control of Absorption in Three-port Acoustic Network."
+    },
+    {
+      "id": "pmcid:PMC6317004",
+      "title": "Dual-Band Unidirectional Reflectionless Propagation in Metamaterial Based on Two Circular-Hole Resonators."
+    },
+    {
+      "id": "pmcid:PMC7519663",
+      "title": "Arbitrarily high time bandwidth performance in a nonreciprocal optical resonator with broken time invariance."
+    },
+    {
+      "id": "pmcid:PMC7539216",
+      "title": "Nonreciprocal Magnetic Coupling Using Nonlinear Meta-Atoms."
+    },
+    {
+      "id": "pmcid:PMC9876551",
+      "title": "Reflectionless programmable signal routers."
+    },
+    {
+      "id": "pmid:12630843",
+      "title": "Temporal coupled-mode theory for the Fano resonance in optical resonators."
+    },
+    {
+      "id": "pmid:20588682",
+      "title": "Coupled mode theory analysis of mode-splitting in coupled cavity system."
+    },
+    {
+      "id": "pmid:21405622",
+      "title": "PT-symmetry breaking and laser-absorber modes in optical scattering systems."
+    },
+    {
+      "id": "pmid:23454928",
+      "title": "Fundamental bounds on decay rates in asymmetric single-mode optical resonators."
+    },
+    {
+      "id": "pmid:29041411",
+      "title": "Degenerate critical coupling in all-dielectric metasurface absorbers."
+    },
+    {
+      "id": "pmid:29077454",
+      "title": "Universal Stabilization of a Parametrically Coupled Qubit."
+    },
+    {
+      "id": "pmid:29635850",
+      "title": "Phototunable Dielectric Huygens' Metasurfaces."
+    },
+    {
+      "id": "pmid:30439910",
+      "title": "Time-reversal symmetry in temporal coupled-mode theory and nonreciprocal device applications."
+    },
+    {
+      "id": "pmid:33379703",
+      "title": "Reflectionless dual standing-wave microcavity resonator units for photonic integrated circuits."
+    },
+    {
+      "id": "pmid:42972821",
+      "title": "Broadband and low-power passive non-reciprocal photonic devices based on the mechanical Kerr effect."
+    },
+    {
+      "id": "pmid:43040732",
+      "title": "Loss-enabled bias-free broadband optical nonreciprocity."
+    },
+    {
+      "id": "pmid:43040775",
+      "title": "Limits of phase-controlled Floquet nonreciprocity in a dual-ring microcavity."
+    },
+    {
+      "id": "pmid:43118004",
+      "title": "Temporal coupled-mode theory for perfect retroreflection in periodic metagratings."
+    }
+  ]
+}
