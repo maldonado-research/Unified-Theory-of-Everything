@@ -1,0 +1,14 @@
+# What the donor studies tell us about material pressure
+
+Two HDblast studies appeared on the main branch after the [first-echo inventory](https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/53d8f16ebcfaacb9ab5418d895a24ebc4e8d7dd0/checkpoint_2026_12_12/first_echo/ARCHIVE.json).
+
+- [The moving switch](https://doi.org/10.5281/zenodo.25113503) compares two ways to store energy in the source. At fixed switch position and before an internal echo they give the same endpoint response. In motion, the internal wave adds a force on the switch. In one test that force changes whether the switch closes.
+- [The stretching channel](https://github.com/maldonado-research/HDblast/blob/482b83ac98013f5865ca781d42199a1226a86ff6/research/HDBLAST_DONOR_PRESSURE_20261212/README.md) uses a length factor $A=(R/R_0)^p$ inside the donor. The same wave action gives the travel clock $d\theta=ds/A$ and pressure $P_Y=p\rho_Y/3$. For the fixed mirror at 8,192 steps, changing $p$ from zero to one increased power at the final sample by **3.243%** and total emitted energy by **0.000507%**. These percentages were recomputed from the [published table](https://github.com/maldonado-research/HDblast/blob/482b83ac98013f5865ca781d42199a1226a86ff6/research/HDBLAST_DONOR_PRESSURE_20261212/results.json) for one launch.
+
+The donor endpoint has no explicit volume dependence. On the [receiving shell](https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/53d8f16ebcfaacb9ab5418d895a24ebc4e8d7dd0/checkpoint_2026_12_12/wave_capture/WALL.md), the free wave has radiation pressure, and the endpoint interaction contributes a separate pressure through the volume variation. Holding the volume fixed hides this distinction. The donor comparison gives a check on the wave clock and compression work. It leaves the receiver’s interaction pressure undetermined.
+
+## Public records checked on 12 December 2026
+
+At 06:46 UTC the [Zenodo query](https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C%20Ricardo%22&allversions=true&size=25&sort=mostrecent) returned 141 versions in nine concepts. All 139 earlier IDs remained. The two additions were [TOE 25113578](https://doi.org/10.5281/zenodo.25113578) and [HDblast 25113503](https://doi.org/10.5281/zenodo.25113503). The latter was created later despite its lower ID. Of the 141, 131 matched the recorded ORCID and ten matched by name alone.
+
+The [HDblast homepage](https://maldonado-research.github.io/HDblast/) matched its [source](https://github.com/maldonado-research/HDblast/blob/482b83ac98013f5865ca781d42199a1226a86ff6/site/index.html) byte for byte and linked the switch edition. The stretching study is a separate GitHub follow-up. [The receipt](ARCHIVE.json) includes all version IDs, eight public repository push times, source hashes and the percentage checks. This review covered metadata, selected notes and saved results. It did not rerun the donor simulations.

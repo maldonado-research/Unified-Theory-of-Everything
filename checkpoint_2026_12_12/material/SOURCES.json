@@ -1,0 +1,635 @@
+{
+  "date_utc": "2026-12-12",
+  "source": "Firecrawl Research paper search",
+  "scope": "Bounded relevance searches and one date-ranked update. Counts describe records by primary identifier, not independent papers. Screening used titles and relevant abstracts. Selected checks refer to specific passages in the linked arXiv PDFs. Journal DOIs come from arXiv metadata and do not establish identical numbering or wording.",
+  "hits": 101,
+  "distinct_primary_ids": 90,
+  "selected_pdf_checks": [
+    {
+      "id": "arxiv:1210.1561",
+      "version": "1210.1561v3",
+      "pdf": "https://arxiv.org/pdf/1210.1561v3",
+      "sha256": "13b3a4886056ece2b134f4ae12afd917bd5d7ad230137f8d0c7b23dac3d1c862",
+      "location": "Eqs. (2.5)–(2.19), (4.1)–(4.6), (4.9)–(4.12)",
+      "use": "Comoving labels, identically conserved current, metric variation, phonon action and conservation of transverse momentum. The reference current has the opposite overall sign.",
+      "doi": "10.1088/1475-7516/2013/04/001"
+    },
+    {
+      "id": "arxiv:1502.04030",
+      "version": "1502.04030v2",
+      "pdf": "https://arxiv.org/pdf/1502.04030v2",
+      "sha256": "9adc5de73375eff7ac8edaa141436211b8e18c2b906c1f9505f4348efa6457ba",
+      "location": "Eqs. (5)–(8), (20)–(22)",
+      "use": "A density-dependent coupling linear in a material derivative carries pressure and vanishing rest-frame energy. A current times an exact derivative differs by a boundary term.",
+      "doi": "10.1103/PhysRevD.91.123003"
+    },
+    {
+      "id": "arxiv:2005.13809",
+      "version": "2005.13809v2",
+      "pdf": "https://arxiv.org/pdf/2005.13809v2",
+      "sha256": "9c6c34c23822f40d770c85c5b316afeb5fd4c78ea758a4fc4a0a2175411cd13c",
+      "location": "Eqs. (2.1), (2.6), (3.57), (4.5)–(4.10)",
+      "use": "Derivative interactions shift the fluid kinetic coefficient. Off-diagonal terms enter propagation. Their normalized criterion assumes positive bare fluid enthalpy.",
+      "doi": "10.1088/1475-7516/2020/11/032"
+    },
+    {
+      "id": "arxiv:0908.3439",
+      "version": "0908.3439v2",
+      "pdf": "https://arxiv.org/pdf/0908.3439v2",
+      "sha256": "4a2f8529f7656952e3d4382e0c1891bd5964ca6b7ff8e2a6233359a0f0754bf7",
+      "location": "§IV B, Eqs. (28)–(29)",
+      "use": "A single perfect fluid in four-dimensional gravity has an enthalpy-dependent vector kinetic coefficient after auxiliary fields are eliminated.",
+      "doi": "10.1103/PhysRevD.81.063527"
+    },
+    {
+      "id": "arxiv:1011.6396",
+      "version": "1011.6396v1",
+      "pdf": "https://arxiv.org/pdf/1011.6396v1",
+      "sha256": "605a25f6117a6bc297d54cd14fb7b951de292dd9a2dfdafd8004434c5f39cbbf",
+      "location": "Eqs. (9)–(12) and discussion following Eq. (12)",
+      "use": "Transverse motions lack a gradient restoring term even when the kinetic coefficient is nonzero.",
+      "doi": "10.1007/JHEP04(2011)102"
+    },
+    {
+      "id": "arxiv:1712.04827",
+      "version": "1712.04827v2",
+      "pdf": "https://arxiv.org/pdf/1712.04827v2",
+      "sha256": "fe47b2a179963fc753ad1c496d1f2ab348982ca019b65b35ed66fbb781c37685",
+      "location": "§4, Eqs. (4.1)–(4.4)",
+      "use": "More general relativistic media can have additional kinetic and elastic coefficients. A vanishing kinetic term requires reassessing the degrees of freedom.",
+      "doi": "10.1088/1475-7516/2019/01/057"
+    },
+    {
+      "id": "arxiv:2512.23793",
+      "version": "2512.23793v3",
+      "pdf": "https://arxiv.org/pdf/2512.23793v3",
+      "sha256": "bc7066960aa1e07caae9ae6e57c4a39f7a5664a631bb1c634faf07f279d78410",
+      "location": "Eqs. (3)–(4), (20) and power counting immediately after Eq. (20)",
+      "use": "Finite-time treatment of vortex fluctuations relies on the initial state and a nonzero action scale. This does not compute a cutoff for the wall.",
+      "doi": "10.1103/yxpz-ymfh"
+    },
+    {
+      "id": "arxiv:2612.01120",
+      "version": "2612.01120v1",
+      "pdf": "https://arxiv.org/pdf/2612.01120v1",
+      "sha256": "b53aab9e45665cd0f0900c15c3019d6bf08b374893a311cbfd68b66cde01fe5d",
+      "location": "Setup, Eqs. (1)–(5)",
+      "use": "A semi-infinite initially empty string produces a local impedance term when the incoming wave is absent."
+    },
+    {
+      "id": "arxiv:math-ph/0608003",
+      "version": "math-ph/0608003v2",
+      "pdf": "https://arxiv.org/pdf/math-ph/0608003v2",
+      "sha256": "32cfb336f8a34d2e9b8292c893d638f15e5d8860d4ec99b6d4265652775758ec",
+      "location": "Theorem 1.1, Eqs. (1.13)–(1.15), (1.24)–(1.27)",
+      "use": "Hamiltonian realization of suitable causal linear response by auxiliary strings under symmetry, regularity and power-dissipation assumptions.",
+      "doi": "10.1007/s10955-007-9321-1"
+    }
+  ],
+  "queries": [
+    {
+      "sort": "relevance",
+      "query": "Perfect fluid effective action comoving fields number density b conserved vector current stress tensor phonon kinetic enthalpy Ballesteros Bellazzini Endlich",
+      "k": 12,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1210.1561",
+        "pmcid:PMC9842576",
+        "arxiv:gr-qc/9304026",
+        "arxiv:hep-ph/0302165",
+        "arxiv:2609.20742",
+        "arxiv:1109.1688",
+        "arxiv:1209.2754",
+        "arxiv:1103.5360",
+        "arxiv:0908.3439",
+        "arxiv:1504.07616",
+        "arxiv:0807.2652",
+        "arxiv:1301.7089"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Vanishing enthalpy fluid zero kinetic term strong coupling NEC ghost perturbations w=-1 perfect fluids relativistic fluid effective field theory",
+      "k": 12,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:hep-th/0606090",
+        "arxiv:hep-th/0612098",
+        "arxiv:1804.02987",
+        "arxiv:2609.20742",
+        "arxiv:0908.3439",
+        "arxiv:1011.6396",
+        "arxiv:0811.0827",
+        "arxiv:1210.1561",
+        "pmcid:PMC9842576",
+        "arxiv:1402.0553",
+        "arxiv:2203.10607",
+        "arxiv:1605.05304"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Derivative coupling scalar field to conserved particle number fluid current expansion pressure variational action Koivisto Boehmer Tamanini",
+      "k": 10,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1505.07556",
+        "arxiv:1502.04030",
+        "arxiv:1910.02699",
+        "arxiv:gr-qc/0501101",
+        "arxiv:1707.09246",
+        "arxiv:2206.12398",
+        "arxiv:2606.09819",
+        "arxiv:1911.02179",
+        "arxiv:astro-ph/9910483",
+        "arxiv:2209.11374"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Classical radiation damping oscillator coupled semi-infinite string outgoing waves effective friction boundary impedance Hamiltonian conservative extension hidden strings",
+      "k": 12,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:math-ph/0608003",
+        "arxiv:0807.1383",
+        "arxiv:2001.07568",
+        "arxiv:math-ph/0604001",
+        "arxiv:2612.01120",
+        "arxiv:0810.4729",
+        "arxiv:cond-mat/0701173",
+        "arxiv:2611.26821",
+        "pmid:10020174",
+        "pmid:9911411",
+        "arxiv:gr-qc/9801105",
+        "arxiv:1506.03937"
+      ]
+    },
+    {
+      "sort": "date_desc",
+      "query": "Effective field theory relativistic perfect fluid perturbations phonon kinetic zero sound speed strong coupling",
+      "k": 10,
+      "to": "2026-12-12",
+      "from": "2024-01-01",
+      "ranked_primary_ids": [
+        "arxiv:2611.36780",
+        "arxiv:2611.13102",
+        "arxiv:2610.23165",
+        "arxiv:2512.25053",
+        "arxiv:2609.23824",
+        "arxiv:2609.20742",
+        "arxiv:2609.11055",
+        "arxiv:2605.25329",
+        "arxiv:2609.05639",
+        "arxiv:2510.13942"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Scalar dark matter kinetically coupled perfect fluid action derivative couplings no ghost conditions fluid perturbations momentum transfer Q_s kinetic coefficient",
+      "k": 10,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1910.02699",
+        "arxiv:1505.07556",
+        "arxiv:1906.00730",
+        "arxiv:1402.0553",
+        "arxiv:2004.09384",
+        "arxiv:1002.4035",
+        "arxiv:2307.14861",
+        "arxiv:2005.13809",
+        "arxiv:2309.13946",
+        "arxiv:1907.12216"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Quantum mechanics relativistic ideal fluids strong coupling vortices transverse phonons canonical quantization zero gradient modes low cutoff pathologies",
+      "k": 9,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1011.6396",
+        "arxiv:2412.10344",
+        "arxiv:2512.23793",
+        "arxiv:cond-mat/9907457",
+        "arxiv:2211.09820",
+        "arxiv:1308.1535",
+        "arxiv:1705.08914",
+        "arxiv:1510.01982",
+        "arxiv:1108.2513"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Lamb oscillator half line wave equation boundary oscillator string point interaction Bertini Noja Posilicano Lax Phillips",
+      "k": 8,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:math-ph/0609017",
+        "arxiv:2001.07568",
+        "arxiv:0807.1383",
+        "arxiv:2101.09997",
+        "arxiv:2104.06745",
+        "arxiv:1407.4153",
+        "arxiv:1710.05814",
+        "arxiv:hep-th/0106275"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Vanishing enthalpy rho plus p crossing phantom divide w=-1 no kinetic term perfect fluid perturbation equations singular rest frame pressure",
+      "k": 9,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:astro-ph/0609040",
+        "pmcid:PMC5897888",
+        "arxiv:1303.2014",
+        "arxiv:0806.4368",
+        "arxiv:2508.01378",
+        "arxiv:2509.16155",
+        "arxiv:1607.04192",
+        "arxiv:astro-ph/0610092",
+        "arxiv:1907.12968"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Effective field theory self-gravitating media lambda media perturbations equation of state p rho zero enthalpy dark energy self-gravitating fluids strong coupling",
+      "k": 9,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1712.04827",
+        "arxiv:1603.02956",
+        "arxiv:1704.00322",
+        "arxiv:1506.03047",
+        "arxiv:1907.11784",
+        "arxiv:1206.2926",
+        "arxiv:astro-ph/0101568",
+        "arxiv:astro-ph/0305322",
+        "arxiv:1003.5751"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "arxiv:0806.4368",
+      "title": "Multiple kinetic k-essence, phantom barrier crossing and stability"
+    },
+    {
+      "id": "arxiv:0807.1383",
+      "title": "Interaction with a field: a simple integrable model with backreaction"
+    },
+    {
+      "id": "arxiv:0807.2652",
+      "title": "The Barbero-Immirzi Parameter as a Scalar Field: K-Inflation from Loop Quantum Gravity?"
+    },
+    {
+      "id": "arxiv:0810.4729",
+      "title": "Introduction to Quantum Noise, Measurement and Amplification"
+    },
+    {
+      "id": "arxiv:0811.0827",
+      "title": "The Effective Theory of Quintessence: the w<-1 Side Unveiled"
+    },
+    {
+      "id": "arxiv:0908.3439",
+      "title": "Cosmological perturbations of a perfect fluid and noncommutative variables"
+    },
+    {
+      "id": "arxiv:1002.4035",
+      "title": "When scalar field is kinetically coupled to the Einstein tensor"
+    },
+    {
+      "id": "arxiv:1003.5751",
+      "title": "Dust of Dark Energy"
+    },
+    {
+      "id": "arxiv:1011.6396",
+      "title": "The quantum mechanics of perfect fluids"
+    },
+    {
+      "id": "arxiv:1103.5360",
+      "title": "The Imperfect Fluid behind Kinetic Gravity Braiding"
+    },
+    {
+      "id": "arxiv:1108.2513",
+      "title": "Low-energy effective field theory for finite-temperature relativistic superfluids"
+    },
+    {
+      "id": "arxiv:1109.1688",
+      "title": "Noncommutative fluid dynamics in the K\"ahler parametrization"
+    },
+    {
+      "id": "arxiv:1206.2926",
+      "title": "The Effective Field Theory of Cosmological Large Scale Structures"
+    },
+    {
+      "id": "arxiv:1209.2754",
+      "title": "New derivation of the Lagrangian of a perfect fluid with a barotropic equation of state"
+    },
+    {
+      "id": "arxiv:1210.1561",
+      "title": "Effective perfect fluids in cosmology"
+    },
+    {
+      "id": "arxiv:1301.7089",
+      "title": "Construction of the Conserved Non-linear Zeta via the Effective Action for Perfect Fluids"
+    },
+    {
+      "id": "arxiv:1303.2014",
+      "title": "Fixed points and FLRW cosmologies: Flat case"
+    },
+    {
+      "id": "arxiv:1308.1535",
+      "title": "Vortices and Other Topological Solitons in Dense Quark Matter"
+    },
+    {
+      "id": "arxiv:1402.0553",
+      "title": "Effective field theory of modified gravity with two scalar fields: dark energy and dark matter"
+    },
+    {
+      "id": "arxiv:1407.4153",
+      "title": "The spectrum of a Harmonic Oscillator Operator Perturbed by Point Interactions"
+    },
+    {
+      "id": "arxiv:1502.04030",
+      "title": "Interacting quintessence from a variational approach Part II: derivative couplings"
+    },
+    {
+      "id": "arxiv:1504.07616",
+      "title": "Effective actions for relativistic fluids from holography"
+    },
+    {
+      "id": "arxiv:1505.07556",
+      "title": "Scalar-Fluid theories: cosmological perturbations and large-scale structure"
+    },
+    {
+      "id": "arxiv:1506.03047",
+      "title": "Phenomenology of dark energy: general features of large-scale perturbations"
+    },
+    {
+      "id": "arxiv:1506.03937",
+      "title": "Casimir Friction Between Polarizable Particle and Half-Space with Radiation Damping and Image Damping at Zero Temperature"
+    },
+    {
+      "id": "arxiv:1510.01982",
+      "title": "Instabilities in relativistic two-component (super)fluids"
+    },
+    {
+      "id": "arxiv:1603.02956",
+      "title": "Massive and modified gravity as self-gravitating media"
+    },
+    {
+      "id": "arxiv:1605.05304",
+      "title": "Thermodynamics of perfect fluids from scalar field theory"
+    },
+    {
+      "id": "arxiv:1607.04192",
+      "title": "Crossing the phantom divide with dissipative normal matter in the Israel-Stewart-Hiscock formalism"
+    },
+    {
+      "id": "arxiv:1704.00322",
+      "title": "Fluids, Superfluids and Supersolids: Dynamics and Cosmology of Self Gravitating Media"
+    },
+    {
+      "id": "arxiv:1705.08914",
+      "title": "Mutual Interactions of Phonons, Rotons, and Gravity"
+    },
+    {
+      "id": "arxiv:1707.09246",
+      "title": "Dark energy with a gradient coupling to the dark matter fluid: cosmological dynamics and structure formation"
+    },
+    {
+      "id": "arxiv:1710.05814",
+      "title": "Dispersive Lamb Systems"
+    },
+    {
+      "id": "arxiv:1712.04827",
+      "title": "Self-gravitating Λ-media"
+    },
+    {
+      "id": "arxiv:1804.02987",
+      "title": "The Viability of Phantom Dark Energy as a Quantum Field in 1st-Order FLRW Space"
+    },
+    {
+      "id": "arxiv:1906.00730",
+      "title": "Impact of kinetic and potential self-interactions on scalar dark matter"
+    },
+    {
+      "id": "arxiv:1907.11784",
+      "title": "Adiabatic Media Inflation"
+    },
+    {
+      "id": "arxiv:1907.12216",
+      "title": "Coupled vector dark energy"
+    },
+    {
+      "id": "arxiv:1907.12968",
+      "title": "Crossing the phantom divide line in universal extra dimensions"
+    },
+    {
+      "id": "arxiv:1910.02699",
+      "title": "Scalar-field dark energy nonminimally and kinetically coupled to dark matter"
+    },
+    {
+      "id": "arxiv:1911.02179",
+      "title": "Weak cosmic growth in coupled dark energy with a Lagrangian formulation"
+    },
+    {
+      "id": "arxiv:2001.07568",
+      "title": "The Lamb Problem with a Nonuniform String"
+    },
+    {
+      "id": "arxiv:2004.09384",
+      "title": "Suppressed cosmic growth in coupled vector-tensor theories"
+    },
+    {
+      "id": "arxiv:2005.13809",
+      "title": "General formulation of cosmological perturbations in scalar-tensor dark energy coupled to dark matter"
+    },
+    {
+      "id": "arxiv:2101.09997",
+      "title": "Lamb's problem for a half-space coupled to a generic distribution of oscillators at the surface"
+    },
+    {
+      "id": "arxiv:2104.06745",
+      "title": "The Schr\"odinger particle on the half-line with an attractive δ-interaction: bound states and resonances"
+    },
+    {
+      "id": "arxiv:2203.10607",
+      "title": "Ghost condensates and pure kinetic k-essence condensates in presence of field-fluid non-minimal coupling in the dark sector"
+    },
+    {
+      "id": "arxiv:2206.12398",
+      "title": "Dynamical Stability in presence of non-minimal derivative dependent coupling of k-essence field with a relativistic fluid"
+    },
+    {
+      "id": "arxiv:2209.11374",
+      "title": "Particle creation, clock variables, and relabelling symmetry in pull-back variational fluids"
+    },
+    {
+      "id": "arxiv:2211.09820",
+      "title": "The Quantum Perfect Fluid in 2D"
+    },
+    {
+      "id": "arxiv:2307.14861",
+      "title": "TDiff in the Dark: Gravity with a scalar field invariant under transverse diffeomorphisms"
+    },
+    {
+      "id": "arxiv:2309.13946",
+      "title": "Observational constraints on interactions between dark energy and dark matter with momentum and energy transfers"
+    },
+    {
+      "id": "arxiv:2412.10344",
+      "title": "Quantum vorticity: a not so effective field theory"
+    },
+    {
+      "id": "arxiv:2508.01378",
+      "title": "A General Model for Dark Energy Crossing the Phantom Divide"
+    },
+    {
+      "id": "arxiv:2509.16155",
+      "title": "Unified dark fluid with null sound speed as an alternative to phantom dark energy"
+    },
+    {
+      "id": "arxiv:2510.13942",
+      "title": "A new effective field theory for heavy quarks in the quark-gluon plasma"
+    },
+    {
+      "id": "arxiv:2512.23793",
+      "title": "Quantum dynamics of perfect fluids"
+    },
+    {
+      "id": "arxiv:2512.25053",
+      "title": "Fluid dynamics as intersection problem"
+    },
+    {
+      "id": "arxiv:2605.25329",
+      "title": "Quantum Field Approach to Relativistic Turbulence"
+    },
+    {
+      "id": "arxiv:2606.09819",
+      "title": "Limits of the Rastall--Einstein Equivalence: Matter-Action Compatibility, FLRW Dynamics, and Exceptional Sectors"
+    },
+    {
+      "id": "arxiv:2609.05639",
+      "title": "Effective Field Theory of Gravity in Relativistic Media"
+    },
+    {
+      "id": "arxiv:2609.11055",
+      "title": "A Tale of Two Gauges: Effective Field Theory for Relativistic Behavior of Cosmological Axions"
+    },
+    {
+      "id": "arxiv:2609.20742",
+      "title": "Environmental Effects in Post-Minkowskian Dynamics: Effective Field Theory, Feynman Rules, and Ward Identities for Compact Objects in Relativistic Fluids"
+    },
+    {
+      "id": "arxiv:2609.23824",
+      "title": "A Linear Instability and Damping in the Acoustic Dispersion Relation of Fluids Subject to Inverse Compton Drag"
+    },
+    {
+      "id": "arxiv:2610.23165",
+      "title": "Universal Long-distance Tail of Particle-number Density near a Wall in Superfluids"
+    },
+    {
+      "id": "arxiv:2611.13102",
+      "title": "Effective scalar-fluid description of thermal first-order phase transitions and their spinodal instabilities"
+    },
+    {
+      "id": "arxiv:2611.26821",
+      "title": "Feshbach Projection Formalism for Resonant Electrodynamics"
+    },
+    {
+      "id": "arxiv:2611.36780",
+      "title": "Heavy-quark dynamics in QGP using effective field theory"
+    },
+    {
+      "id": "arxiv:2612.01120",
+      "title": "High-Frequency Near-Trapping and Relaxation in an Open String"
+    },
+    {
+      "id": "arxiv:astro-ph/0101568",
+      "title": "Statistical Mechanics of the Self-Gravitating Gas: I. Thermodynamic Limit and Phase Diagram"
+    },
+    {
+      "id": "arxiv:astro-ph/0305322",
+      "title": "The self-gravitating gas in the presence of dark energy"
+    },
+    {
+      "id": "arxiv:astro-ph/0609040",
+      "title": "Crossing the Phantom Divide"
+    },
+    {
+      "id": "arxiv:astro-ph/0610092",
+      "title": "Crossing the Phantom Divide: Theoretical Implications and Observational Status"
+    },
+    {
+      "id": "arxiv:astro-ph/9910483",
+      "title": "Cosmological particle production, causal thermodynamics, and inflationary expansion"
+    },
+    {
+      "id": "arxiv:cond-mat/0701173",
+      "title": "Schrodinger-equation formalism for a dissipative quantum system"
+    },
+    {
+      "id": "arxiv:cond-mat/9907457",
+      "title": "Motion of Quantized Vortices as Elementary Objects"
+    },
+    {
+      "id": "arxiv:gr-qc/0501101",
+      "title": "Relativistic hydrodynamics with sources for cosmological K-fluids"
+    },
+    {
+      "id": "arxiv:gr-qc/9304026",
+      "title": "Action functionals for relativistic perfect fluids"
+    },
+    {
+      "id": "arxiv:gr-qc/9801105",
+      "title": "On the gravitational, dilatonic and axionic radiative damping of cosmic strings"
+    },
+    {
+      "id": "arxiv:hep-ph/0302165",
+      "title": "Transport coefficients in high temperature gauge theories: (II) Beyond leading log"
+    },
+    {
+      "id": "arxiv:hep-th/0106275",
+      "title": "Coupling integrable field theories to mechanical systems at the boundary"
+    },
+    {
+      "id": "arxiv:hep-th/0606090",
+      "title": "Starting the Universe: Stable Violation of the Null Energy Condition and Non-standard Cosmologies"
+    },
+    {
+      "id": "arxiv:hep-th/0612098",
+      "title": "On the Null Energy Condition and Cosmology"
+    },
+    {
+      "id": "arxiv:math-ph/0604001",
+      "title": "Hamiltonian extension and eigenfunctions for a time dispersive dissipative string"
+    },
+    {
+      "id": "arxiv:math-ph/0608003",
+      "title": "Hamiltonian structure for dispersive and dissipative dynamical systems"
+    },
+    {
+      "id": "arxiv:math-ph/0609017",
+      "title": "Dynamics and Lax-Phillips scattering for generalized Lamb models"
+    },
+    {
+      "id": "pmcid:PMC5897888",
+      "title": "Cosmology and fundamental physics with the Euclid satellite."
+    },
+    {
+      "id": "pmcid:PMC9842576",
+      "title": "Scalar field as a perfect fluid: thermodynamics of minimally coupled scalars and Einstein frame scalar-tensor gravity."
+    },
+    {
+      "id": "pmid:10020174",
+      "title": "Radiative back reaction on global strings."
+    },
+    {
+      "id": "pmid:9911411",
+      "title": "Quantum radiation of a harmonic oscillator near the planar dielectric-vacuum interface."
+    }
+  ]
+}

@@ -228,3 +228,7 @@ Two boundary interactions agree through the early turn yet allow opposite future
 ## December 12 — What happens after the first echo?
 
 Under explicit entry conditions the adjusted shell contracts even if the reflected energy excites a bulk reply. The first zero and onset of contraction are bounded using the integrated mass and pressure equations. The [follow-up](../checkpoint_2026_12_12/first_echo/00_READ_FIRST.md) also gives an engineered change in the dependence on material volume that prevents the echo. The existing particle and operator calculations do not select the physical pressure law.
+
+## December 12 — Heat, transverse motion and the first reflected pulse
+
+The [material calculation](../checkpoint_2026_12_12/material/00_READ_FIRST.md) finds negative transverse inertia during illumination if the original wave bath alone moves with the minimal current. A specified second line for frictional heat introduces pressure and a force that depends on earlier motion. It gives positive combined inertia on the positive-time samples, moves the first echo into the switching interval, and admits returns even for the base interaction. A separate density-slope bound retains the earlier heating prescription. Neither proof fixes the microscopic carrier or full spatial stability.
