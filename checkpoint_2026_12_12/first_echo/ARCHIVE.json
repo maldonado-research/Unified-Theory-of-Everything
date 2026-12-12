@@ -1,0 +1,356 @@
+{
+  "as_of_utc": "2026-12-12T05:34Z",
+  "scope": "Public creator-name metadata and latest record per concept, selected project notes, HDblast main branch and homepage, public GitHub repository push times. No full archive replication or claim of independent validation.",
+  "zenodo": {
+    "query": "metadata.creators.person_or_org.name:\"Maldonado, Ricardo\"",
+    "endpoint": "https://zenodo.org/api/records",
+    "retrieval": {
+      "sort": "mostrecent",
+      "page_size": 25,
+      "allversions_first": "https://zenodo.org/api/records?allversions=True&page=1&q=metadata.creators.person_or_org.name:%22Maldonado,+Ricardo%22&size=25&sort=mostrecent",
+      "latest": "https://zenodo.org/api/records?page=1&q=metadata.creators.person_or_org.name:%22Maldonado,+Ricardo%22&size=25&sort=mostrecent",
+      "allversions_pages": 6,
+      "allversions_page_lengths": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        14
+      ],
+      "latest_pages": 1,
+      "pagination": "Read pages 1 through 6 in the allversions query. Check last page, total counts, distinct IDs, creator fields, concept membership and latest records."
+    },
+    "author_name_matched_versions": 139,
+    "concept_count": 9,
+    "orcid": "0009-0009-3937-6527",
+    "matching_orcid_count": 129,
+    "name_only_version_ids": [
+      17872788,
+      17925419,
+      17934374,
+      17968738,
+      18048513,
+      18050020,
+      18050129,
+      18089007,
+      18103077,
+      18157426
+    ],
+    "version_url_template": "https://zenodo.org/records/{version_id}",
+    "prior": {
+      "url": "https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/8d4953eddac7b1ed0d207297f972c671f02cfa99/checkpoint_2026_12_12/wave_capture/ARCHIVE.json",
+      "sha256": "c25ed694214fa07b7df01b6a21d6952268fa0628f00f6b202f8253848d2ade56",
+      "versions": 137,
+      "concepts": 9,
+      "matching_orcid_count": 127,
+      "added_version_ids": [
+        25112620,
+        25113144
+      ],
+      "removed_version_ids": []
+    },
+    "anchor": {
+      "url": "https://doi.org/10.5281/zenodo.25113144",
+      "created": "2026-12-12T05:27:16.541571+00:00",
+      "versions_created_after": []
+    },
+    "concepts": [
+      {
+        "concept": 17872787,
+        "latest": 25113144,
+        "latest_url": "https://doi.org/10.5281/zenodo.25113144",
+        "title": "Unified Theory of Everything Research Program — Wave Capture on a Closed Shell and Particle Physics Calculations",
+        "version_count": 8,
+        "version_ids": [
+          17872788,
+          17925419,
+          18050020,
+          18165756,
+          18509529,
+          20241403,
+          22319172,
+          25113144
+        ]
+      },
+      {
+        "concept": 17088132,
+        "latest": 25112620,
+        "latest_url": "https://doi.org/10.5281/zenodo.25112620",
+        "title": "HDblast — How does returning radiation change the source and the expansion of the shell?",
+        "version_count": 90,
+        "version_ids": [
+          17968738,
+          18048513,
+          18089007,
+          18157426,
+          18158842,
+          18236838,
+          18341882,
+          18406745,
+          18807647,
+          19499967,
+          19747409,
+          20313949,
+          21367209,
+          21998599,
+          22285737,
+          22287013,
+          22347452,
+          23114217,
+          23225288,
+          23228395,
+          23244754,
+          23294979,
+          23335485,
+          24351089,
+          24351909,
+          24352252,
+          24352632,
+          24353248,
+          24353557,
+          24354293,
+          24354840,
+          24355584,
+          24355836,
+          24356257,
+          24356734,
+          24356875,
+          24357251,
+          24357388,
+          24358059,
+          24360096,
+          24361277,
+          24374531,
+          24375564,
+          24376497,
+          24377289,
+          24378057,
+          24378925,
+          24379598,
+          24380589,
+          24381850,
+          24382645,
+          24383815,
+          24385102,
+          24386416,
+          24387565,
+          24405438,
+          24406309,
+          24407401,
+          24407984,
+          24408924,
+          24409605,
+          24415138,
+          24423944,
+          24424913,
+          24426913,
+          24427724,
+          24429546,
+          24639135,
+          24738907,
+          24740500,
+          24754450,
+          24758091,
+          24761091,
+          24761858,
+          24762630,
+          24770231,
+          24787742,
+          24797763,
+          24816790,
+          24830916,
+          24840988,
+          24842019,
+          24844189,
+          24845501,
+          25040388,
+          25061640,
+          25109597,
+          25110042,
+          25110959,
+          25112620
+        ]
+      },
+      {
+        "concept": 23068055,
+        "latest": 24429958,
+        "latest_url": "https://doi.org/10.5281/zenodo.24429958",
+        "title": "Mutation by Natural Dominance — Can parental mosaicism predict transmission to offspring?",
+        "version_count": 16,
+        "version_ids": [
+          23068056,
+          23075312,
+          23113326,
+          23219776,
+          23970140,
+          24356344,
+          24356808,
+          24377555,
+          24377898,
+          24378187,
+          24379400,
+          24382132,
+          24409045,
+          24427132,
+          24427842,
+          24429958
+        ]
+      },
+      {
+        "concept": 22922927,
+        "latest": 23111008,
+        "latest_url": "https://doi.org/10.5281/zenodo.23111008",
+        "title": "HDBLAST: Scalar Junction Consistency and a Corrected Static de Sitter Branch",
+        "version_count": 2,
+        "version_ids": [
+          22922928,
+          23111008
+        ]
+      },
+      {
+        "concept": 17335714,
+        "latest": 22398093,
+        "latest_url": "https://doi.org/10.5281/zenodo.22398093",
+        "title": "Theory of Mutation by Natural Dominance (TMD) — v2.6.5: portable campaign execution and stricter result acceptance",
+        "version_count": 6,
+        "version_ids": [
+          17934374,
+          18133653,
+          18166188,
+          18501085,
+          20186340,
+          22398093
+        ]
+      },
+      {
+        "concept": 18193771,
+        "latest": 22400470,
+        "latest_url": "https://doi.org/10.5281/zenodo.22400470",
+        "title": "AntiMatter: Wilson-Line and Cosmology Audit - Efficiency-Dependent Energy Bounds and Reproducibility (v1.23.1)",
+        "version_count": 4,
+        "version_ids": [
+          18193772,
+          18489895,
+          20186901,
+          22400470
+        ]
+      },
+      {
+        "concept": 18135951,
+        "latest": 22399940,
+        "latest_url": "https://doi.org/10.5281/zenodo.22399940",
+        "title": "DMDE Triplepoint + CosmoGate: Five-Channel Weak-Rate Closure and Frozen-Pair Differential-Response Design (v0.9.20)",
+        "version_count": 5,
+        "version_ids": [
+          18135952,
+          18165708,
+          18613652,
+          20187862,
+          22399940
+        ]
+      },
+      {
+        "concept": 18050128,
+        "latest": 22400638,
+        "latest_url": "https://doi.org/10.5281/zenodo.22400638",
+        "title": "Quantized Horizon Response (HRF): Composite-Alternative Separation and Fixed-Conditioning GW250114 Replay - v5.3",
+        "version_count": 6,
+        "version_ids": [
+          18050129,
+          18103077,
+          18166094,
+          18806067,
+          20192925,
+          22400638
+        ]
+      },
+      {
+        "concept": 17726159,
+        "latest": 20218030,
+        "latest_url": "https://doi.org/10.5281/zenodo.20218030",
+        "title": "Einstein Audit for Faster-Than-Light Hidden Sectors (FTL-only): A2 Strict Protocol Freeze and Provider-Return Gate",
+        "version_count": 2,
+        "version_ids": [
+          18499411,
+          20218030
+        ]
+      }
+    ]
+  },
+  "hdblast": {
+    "site": "https://maldonado-research.github.io/HDblast/",
+    "site_sha256": "72ae15cf31b6a89c757ee18b75b874b172b96dbeea5f73e223aed0173dab7b25",
+    "matching_site_source": "https://github.com/maldonado-research/HDblast/blob/e95b8f3caf8c187771a505f5805d8692dda9ab7b/site/index.html",
+    "site_references_record": 25112620,
+    "site_references_coherent_return_path": false,
+    "commit": "e95b8f3caf8c187771a505f5805d8692dda9ab7b",
+    "latest_changes": [
+      {
+        "pr": "https://github.com/maldonado-research/HDblast/pull/229",
+        "merged_utc": "2026-12-12T05:28:23Z",
+        "title": "Test two ways a returning wave can drive the source and derive an energy limit with re-emission"
+      },
+      {
+        "pr": "https://github.com/maldonado-research/HDblast/pull/228",
+        "merged_utc": "2026-12-12T05:15:39Z",
+        "title": "Follow reflected radiation back to the source and test when the shell still expands"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/maldonado-research/HDblast/blob/e95b8f3caf8c187771a505f5805d8692dda9ab7b/research/HDBLAST_RETURN_FEEDBACK_20261212/README.md",
+        "sha256": "440a07b5408421f142e2506af0b307c188e2a08ac3514c5392bd055bed0f415e"
+      },
+      {
+        "url": "https://github.com/maldonado-research/HDblast/blob/e95b8f3caf8c187771a505f5805d8692dda9ab7b/research/HDBLAST_COHERENT_RETURN_20261212/README.md",
+        "sha256": "1f661233cb0805bb367fb4280ec6109d781018b6ab5475bb0c18b252d009cff0"
+      },
+      {
+        "url": "https://github.com/maldonado-research/HDblast/blob/e95b8f3caf8c187771a505f5805d8692dda9ab7b/research/HDBLAST_COHERENT_RETURN_20261212/general.md",
+        "sha256": "12c464fb9aeb6890b5c7508bdb03c405886a5d148c1f5dc381848644f4d7c5d5"
+      },
+      {
+        "url": "https://github.com/maldonado-research/HDblast/blob/e95b8f3caf8c187771a505f5805d8692dda9ab7b/research/HDBLAST_COHERENT_RETURN_20261212/mechanics.md",
+        "sha256": "941f6a116704b5a0d79a59066dca53dc646d88a0a032b333adc90b7e954c4a4e"
+      }
+    ]
+  },
+  "public_github": {
+    "endpoint": "https://api.github.com/users/maldonado-research/repos?per_page=100",
+    "repository_push_dates": [
+      {
+        "url": "https://github.com/maldonado-research/AntiMatter",
+        "pushed_at": "2026-10-03T01:38:31Z"
+      },
+      {
+        "url": "https://github.com/maldonado-research/black-holes-hrf",
+        "pushed_at": "2026-09-30T20:18:03Z"
+      },
+      {
+        "url": "https://github.com/maldonado-research/dmde-research",
+        "pushed_at": "2026-10-03T01:38:31Z"
+      },
+      {
+        "url": "https://github.com/maldonado-research/faster-than-light",
+        "pushed_at": "2026-10-03T03:36:10Z"
+      },
+      {
+        "url": "https://github.com/maldonado-research/HDblast",
+        "pushed_at": "2026-12-12T05:28:23Z"
+      },
+      {
+        "url": "https://github.com/maldonado-research/maldonado-research.github.io",
+        "pushed_at": "2026-12-12T05:29:46Z"
+      },
+      {
+        "url": "https://github.com/maldonado-research/TMD",
+        "pushed_at": "2026-11-21T22:49:59Z"
+      },
+      {
+        "url": "https://github.com/maldonado-research/Unified-Theory-of-Everything",
+        "pushed_at": "2026-12-12T05:31:25Z"
+      }
+    ]
+  }
+}

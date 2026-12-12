@@ -69,6 +69,6 @@ Reconstruct the smooth real two-loop terms at fixed renormalized inputs, includi
 
 Test other microscopic carrier assignments against the cold-state count, charge response and energy budget at the actual mobility switch. A reheating calculation would evolve their distribution and collisions with the gauge field and geometry. [Closed-wall benchmark](../checkpoint_2026_11_20/wall_fermions/00_READ_FIRST.md)
 
-## Close the energy budget after an echo
+## Determine the interaction pressure and test shorter delays
 
-Use the [finite-reservoir test](../checkpoint_2026_12_12/wave_capture/ECHO.md) to supply the delayed incoming amplitude. Evolve the two directions in the gap and their normal stress, the donor recoil and the shell together. Test perturbations of the negative-pressure state and derive the interaction with the volume from an explicit material model before identifying a cosmic expansion history.
+The [first echo calculation](../checkpoint_2026_12_12/first_echo/00_READ_FIRST.md) bounds late radial exchange including a bulk reply. Its [volume counterexample](../checkpoint_2026_12_12/first_echo/VOLUME.md) makes the microscopic pressure law a priority. Derive the coupling to a material density and test perturbations with spatial gradients. A mirror close enough for a return before the original bounce would require simultaneous transport, source recoil and a delayed boundary calculation outside the late-time proof.

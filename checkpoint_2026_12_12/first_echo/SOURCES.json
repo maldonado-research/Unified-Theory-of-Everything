@@ -1,0 +1,388 @@
+{
+  "date_utc": "2026-12-12",
+  "source": "Firecrawl Research paper search",
+  "scope": "Bounded searches by relevance and one recent date-ranked query. Counts are records by primary identifier, not independent papers. Screening used titles and relevant abstracts. Selected checks refer to specific passages in the linked arXiv PDFs. Journal DOIs are from linked arXiv abstract pages and do not establish identical numbering or wording.",
+  "hits": 64,
+  "distinct_primary_ids": 48,
+  "selected_pdf_checks": [
+    {
+      "id": "arxiv:hep-th/0206146",
+      "version": "hep-th/0206146v1",
+      "pdf": "https://arxiv.org/pdf/hep-th/0206146v1",
+      "sha256": "7b7233458d9c73faf6a66b916e1d0d7d63a901f6ba9f9b0f23708a0ed19900fd",
+      "location": "Eqs. (2), (4)–(10)",
+      "use": "Advanced time, positive derivative of bulk mass and negative brane energy transfer per identical pair of sides.",
+      "doi": "10.1103/PhysRevLett.89.171301"
+    },
+    {
+      "id": "arxiv:hep-th/0601217",
+      "version": "hep-th/0601217v1",
+      "pdf": "https://arxiv.org/pdf/hep-th/0601217v1",
+      "sha256": "9de9563c7a4a8203742ecda6c252fb3e9f9547633f55f9bd8c8866f0e7bd1c37",
+      "location": "§II, Eqs. (1)–(4), (7), (11)",
+      "use": "Retarded time and negative mass derivative for positive incident radiation. The mass parameter in the metric is 2m.",
+      "doi": "10.1088/1475-7516/2006/01/022"
+    },
+    {
+      "id": "arxiv:gr-qc/0312109",
+      "version": "gr-qc/0312109v3",
+      "pdf": "https://arxiv.org/pdf/gr-qc/0312109v3",
+      "sha256": "340f8aacc54d0ae88110ae8d9dc92eefc4e0aeaea2dac7ee6a9627c71cc0d89e",
+      "location": "Eqs. (2.12)–(2.14), (2.25), (2.30)–(2.37), (2.44)–(2.45), §III A–B",
+      "use": "Local mass and energy transfer for general curvature. Recompute the matter coefficient of the Friedmann equation from the jump condition. The null dust example specializes to one stream.",
+      "doi": "10.1103/PhysRevD.70.044021"
+    },
+    {
+      "id": "arxiv:0709.1199",
+      "version": "0709.1199v4",
+      "pdf": "https://arxiv.org/pdf/0709.1199v4",
+      "sha256": "7e666e22f487b5f4165b0c78949e69e70388bf42bde3b454ece2a3514c6f0493",
+      "location": "§II, Eqs. (2.7)–(2.10), (2.18)–(2.20)",
+      "use": "General mass derivatives in null coordinates, specialized to the Einstein limit in five dimensions.",
+      "doi": "10.1103/PhysRevD.77.064031"
+    },
+    {
+      "id": "arxiv:hep-th/0306281",
+      "version": "hep-th/0306281v2",
+      "pdf": "https://arxiv.org/pdf/hep-th/0306281v2",
+      "sha256": "cac6a8993221fd86a650a91225ba227345e81e116d73e22c1eb1249ec2094dc8",
+      "location": "Eqs. (11), (13), §5, §7.1 Eqs. (74)–(76)",
+      "use": "Flux and normal pressure enter separately. The reflected population changes the pressure term despite zero net reflected energy transfer.",
+      "doi": "10.1103/PhysRevD.68.084006"
+    },
+    {
+      "id": "arxiv:hep-th/0603223",
+      "version": "hep-th/0603223v1",
+      "pdf": "https://arxiv.org/pdf/hep-th/0603223v1",
+      "sha256": "0a54eb649f2d17f2835015aca9f00ef0c1e3bfa63d6c076f9e136bd9ae93dd95",
+      "location": "End of §I and §II, Eqs. (8)–(11)",
+      "use": "Asymmetric transmission to a different bulk region, with reflection explicitly omitted.",
+      "doi": "10.1088/1475-7516/2006/05/020"
+    },
+    {
+      "id": "arxiv:1704.08685",
+      "version": "1704.08685v1",
+      "pdf": "https://arxiv.org/pdf/1704.08685v1",
+      "sha256": "57bb2c3309195304b1efe97a0a4b50b7d62ff9afb461794d3a872e921ef90d69",
+      "location": "Eqs. (2.38)–(2.43), (2.48)–(2.51)",
+      "use": "Four-dimensional comparison with both radial dust streams. Its area factors do not apply to five dimensions."
+    },
+    {
+      "id": "arxiv:2608.22855",
+      "version": "2608.22855v1",
+      "pdf": "https://arxiv.org/pdf/2608.22855v1",
+      "sha256": "4d75eb6730cf851f46ff4f146b6f40603a51851f2e94ccc49a0fb82bdf1e1362",
+      "location": "Eqs. (8)–(10)",
+      "use": "Distinct charged shellworld mechanism. Its charge term is not sourced by neutral null dust."
+    }
+  ],
+  "queries": [
+    {
+      "sort": "relevance",
+      "query": "Radiating brane AdS Vaidya ingoing null dust dark radiation mass energy loss Langlois Sorbo Rodriguez Martinez",
+      "k": 12,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:hep-th/0306281",
+        "arxiv:hep-th/0206146",
+        "arxiv:hep-th/0601217",
+        "arxiv:hep-th/0412281",
+        "arxiv:hep-th/0509182",
+        "arxiv:gr-qc/0312109",
+        "arxiv:gr-qc/0504027",
+        "arxiv:hep-th/0603223",
+        "arxiv:hep-th/0109086",
+        "arxiv:hep-th/0007060",
+        "arxiv:1004.3962",
+        "arxiv:hep-th/0412083"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Brane radiating gravitons backflow into the bulk bounce dark radiation normal pressure Vaidya approximation Langlois Sorbo",
+      "k": 12,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:hep-th/0306281",
+        "arxiv:hep-th/0206146",
+        "arxiv:hep-th/0412281",
+        "arxiv:hep-th/0601217",
+        "arxiv:1502.01855",
+        "arxiv:hep-th/0412083",
+        "arxiv:gr-qc/0408084",
+        "arxiv:hep-th/0509182",
+        "arxiv:0704.0756",
+        "arxiv:hep-ph/0103214",
+        "pmid:17930884",
+        "arxiv:gr-qc/0312109"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Vaidya anti de Sitter brane world bulk energy exchange ingoing outgoing null radiation asymmetric gravitating brane Hawking black hole absorption Gergely",
+      "k": 12,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:hep-th/0601217",
+        "arxiv:hep-th/0412281",
+        "arxiv:hep-th/0306281",
+        "arxiv:hep-th/0603223",
+        "arxiv:1004.3962",
+        "arxiv:hep-th/0007060",
+        "arxiv:hep-th/0206146",
+        "arxiv:1309.7642",
+        "arxiv:hep-th/0412083",
+        "arxiv:hep-th/0011195",
+        "arxiv:gr-qc/0408084",
+        "arxiv:hep-th/0206155"
+      ]
+    },
+    {
+      "sort": "date_desc",
+      "query": "AdS Vaidya dark radiation non conservation energy exchange brane with bulk gravitons",
+      "k": 10,
+      "to": "2026-12-12",
+      "from": "2023-01-01",
+      "ranked_primary_ids": [
+        "arxiv:2611.11099",
+        "arxiv:2610.31760",
+        "arxiv:2610.04353",
+        "arxiv:2609.39039",
+        "arxiv:2609.23079",
+        "arxiv:2609.17342",
+        "arxiv:2609.13704",
+        "arxiv:2512.03662",
+        "arxiv:2608.22855",
+        "arxiv:2608.16772"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Double-null two crossing streams null dust ingoing outgoing AdS Einstein equations spherical symmetry renormalised Hawking mass Moschidis",
+      "k": 9,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1704.08685",
+        "arxiv:gr-qc/9809024",
+        "arxiv:1704.08681",
+        "arxiv:1812.04268",
+        "arxiv:gr-qc/0308013",
+        "pmcid:PMC11573873",
+        "arxiv:2009.08968",
+        "arxiv:1107.0898",
+        "arxiv:2408.02251"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Five dimensional spherical Einstein gravity generalized Misner Sharp mass AdS double null energy flux null dust brane local mass differential equation",
+      "k": 9,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:0709.1199",
+        "arxiv:gr-qc/0602109",
+        "arxiv:1103.4184",
+        "arxiv:2610.17273",
+        "arxiv:2609.32200",
+        "arxiv:1611.09042",
+        "arxiv:1403.2069",
+        "arxiv:1406.0577",
+        "arxiv:hep-th/9909134"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "arxiv:0704.0756",
+      "title": "The dynamical Casimir effect in braneworlds"
+    },
+    {
+      "id": "arxiv:0709.1199",
+      "title": "Generalized Misner-Sharp quasi-local mass in Einstein-Gauss-Bonnet gravity"
+    },
+    {
+      "id": "arxiv:1004.3962",
+      "title": "Brane-World Gravity"
+    },
+    {
+      "id": "arxiv:1103.4184",
+      "title": "Lovelock black holes with maximally symmetric horizons"
+    },
+    {
+      "id": "arxiv:1107.0898",
+      "title": "On the Local Existence for the Characteristic Initial Value Problem in General Relativity"
+    },
+    {
+      "id": "arxiv:1309.7642",
+      "title": "On the Localisation of 4-Dimensional Brane-World Black Holes"
+    },
+    {
+      "id": "arxiv:1403.2069",
+      "title": "Spherical gravitational collapse in 5D Einstein-Gauss-Bonnet gravity"
+    },
+    {
+      "id": "arxiv:1406.0577",
+      "title": "Misner-Sharp Mass in N-dimensional f(R) Gravity"
+    },
+    {
+      "id": "arxiv:1502.01855",
+      "title": "Energy-momentum tensor of bouncing gravitons"
+    },
+    {
+      "id": "arxiv:1611.09042",
+      "title": "Generalized Vaidya Solutions and Misner-Sharp mass for n-dimensional massive gravity"
+    },
+    {
+      "id": "arxiv:1704.08681",
+      "title": "A proof of the instability of AdS for the Einstein--null dust system with an inner mirror"
+    },
+    {
+      "id": "arxiv:1704.08685",
+      "title": "The Einstein--null dust system in spherical symmetry with an inner mirror: structure of the maximal development and Cauchy stability"
+    },
+    {
+      "id": "arxiv:1812.04268",
+      "title": "A proof of the instability of AdS for the Einstein--massless Vlasov system"
+    },
+    {
+      "id": "arxiv:2009.08968",
+      "title": "High-frequency limits and null dust shell solutions in general relativity"
+    },
+    {
+      "id": "arxiv:2408.02251",
+      "title": "Linear Stability of Schwarzschild-Anti-de Sitter spacetimes I: The system of gravitational perturbations"
+    },
+    {
+      "id": "arxiv:2512.03662",
+      "title": "Gravitational Decays of Secluded Scalars and Graviton Dark Radiation"
+    },
+    {
+      "id": "arxiv:2608.16772",
+      "title": "Linear Dilaton in Cosmology and Particle Physics"
+    },
+    {
+      "id": "arxiv:2608.22855",
+      "title": "Bouncing shellworld embedded in charged AdS spacetime"
+    },
+    {
+      "id": "arxiv:2609.13704",
+      "title": "Effective Matter Conversion in Gravitational Collapse and the Dynamical Formation of Regular Black Holes"
+    },
+    {
+      "id": "arxiv:2609.17342",
+      "title": "Low-energy brane decoupling in AdS flux vacua"
+    },
+    {
+      "id": "arxiv:2609.23079",
+      "title": "Toroidal Charged AdS Branes and Deformed Toda Equations"
+    },
+    {
+      "id": "arxiv:2609.32200",
+      "title": "Inhomogeneous dust collapse in five-dimensional AdS-Chern-Simons gravity"
+    },
+    {
+      "id": "arxiv:2609.39039",
+      "title": "Metastable Dark Energy on the Phantom Brane"
+    },
+    {
+      "id": "arxiv:2610.04353",
+      "title": "Bouncing Dust Collapse and Black-to-White Hole Transition on the Brane"
+    },
+    {
+      "id": "arxiv:2610.17273",
+      "title": "Null-Energy Bounds on Photon-Orbit Instability in Einstein-Gauss-Bonnet Gravity"
+    },
+    {
+      "id": "arxiv:2610.31760",
+      "title": "Generalized Thermodynamics and Phase Transitions of Vaidya-adS Black Holes"
+    },
+    {
+      "id": "arxiv:2611.11099",
+      "title": "Covariant Hamiltonian Gravity in Spherical Symmetry"
+    },
+    {
+      "id": "arxiv:gr-qc/0308013",
+      "title": "Canonical theory of spherically symmetric spacetimes with cross-streaming null dusts"
+    },
+    {
+      "id": "arxiv:gr-qc/0312109",
+      "title": "Local conservation law and dark radiation in cosmological braneworld"
+    },
+    {
+      "id": "arxiv:gr-qc/0408084",
+      "title": "Asymmetric radiating brane-world"
+    },
+    {
+      "id": "arxiv:gr-qc/0504027",
+      "title": "A Vaidya-type radiating solution in Einstein-Gauss-Bonnet gravity and its application to braneworld"
+    },
+    {
+      "id": "arxiv:gr-qc/0602109",
+      "title": "Final fate of spherically symmetric gravitational collapse of a dust cloud in Einstein-Gauss-Bonnet gravity"
+    },
+    {
+      "id": "arxiv:gr-qc/9809024",
+      "title": "Spherically symmetric static solution for colliding null dust"
+    },
+    {
+      "id": "arxiv:hep-ph/0103214",
+      "title": "Randall-Sundrum II Cosmology, AdS/CFT, and the Bulk Black Hole"
+    },
+    {
+      "id": "arxiv:hep-th/0007060",
+      "title": "Thermal Equilibration of Brane-Worlds"
+    },
+    {
+      "id": "arxiv:hep-th/0011195",
+      "title": "Brane Cosmology with Non-Static Bulk"
+    },
+    {
+      "id": "arxiv:hep-th/0109086",
+      "title": "Collapsing sphere on the brane radiates"
+    },
+    {
+      "id": "arxiv:hep-th/0206146",
+      "title": "Cosmology of a brane radiating gravitons into the extra dimension"
+    },
+    {
+      "id": "arxiv:hep-th/0206155",
+      "title": "Quantum Black Holes as Holograms in AdS Braneworlds"
+    },
+    {
+      "id": "arxiv:hep-th/0306281",
+      "title": "Bulk gravitons from a cosmological brane"
+    },
+    {
+      "id": "arxiv:hep-th/0412083",
+      "title": "Graviton Emission into Non-Z₂ Symmetric Brane World Spacetimes"
+    },
+    {
+      "id": "arxiv:hep-th/0412281",
+      "title": "Bulk black holes radiating in non-Z₂ brane-world spacetimes"
+    },
+    {
+      "id": "arxiv:hep-th/0509182",
+      "title": "The Generalized Dark Radiation and Accelerated Expansion in Brane Cosmology"
+    },
+    {
+      "id": "arxiv:hep-th/0601217",
+      "title": "Irradiated asymmetric Friedmann branes"
+    },
+    {
+      "id": "arxiv:hep-th/0603223",
+      "title": "Semi-transparent brane-worlds"
+    },
+    {
+      "id": "arxiv:hep-th/9909134",
+      "title": "Modeling the fifth dimension with scalars and gravity"
+    },
+    {
+      "id": "pmcid:PMC11573873",
+      "title": "On the Fourier Analysis of the Einstein-Klein-Gordon System: Growth and Decay of the Fourier Constants."
+    },
+    {
+      "id": "pmid:17930884",
+      "title": "Dynamical casimir effect in braneworlds."
+    }
+  ]
+}

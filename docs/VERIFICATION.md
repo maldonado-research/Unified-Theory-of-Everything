@@ -153,16 +153,20 @@ For checks 86–115 the runner writes a fresh JSON file and compares its full co
 116. Reciprocal wave ports, two wall modes, time reversal and the dual stress tensor.
 117. Variation of the internal reservoir interaction, power balance and estimates for late expansion.
 
+118. Local return fluxes, scaled timing response, pressure and selected analytic bounds.
+
 The full mode also includes the following numerical comparisons.
 
-118. Seventeen source mixtures, two archived controls and four late states with a conformal echo test.
+119. First echo and fourteen signed input histories.
+120. Independent reservoir energy and displacement calculation.
+121. Seventeen source mixtures, two archived controls and four late states with a conformal echo test.
 
-119. Six pulse cases with midpoint refinement and DOP853 comparison.
-120. A separate Hadamard-rotated Radau review, sign and zero-momentum controls, and weak-pulse comparison.
+122. Six pulse cases with midpoint refinement and DOP853 comparison.
+123. A separate Hadamard-rotated Radau review, sign and zero-momentum controls, and weak-pulse comparison.
 
 The baseline input-manifest check is an additional stage. The wrapper reports each stage and exits nonzero on any failure. Temporary outputs are not written over shipped receipts.
 
-Counting the root payload check gives 119 quick stages and 122 full stages. `verification/PUBLICATION_REPLAY.json` preserves the earlier September replay; `verification/OPERATOR_REPLAY_LINUX.json` records the October 1 edition. The root and numerical checkpoint commands must run without `-O`. The scientific derivations and limits are documented in `checkpoint_2026_10_01/`, `checkpoint_2026_10_15/` and `checkpoint_2026_10_16/`; case counts are implementation controls, not proof by sampling or proof of a complete operator basis. The two-B implementations also exhaust the 256 coefficients of their declared degree-one local momentum polynomial, bilinear in polarizations; this completeness statement relies on the proved UV degree bound.
+Counting the root payload check gives 120 quick stages and 125 full stages. `verification/PUBLICATION_REPLAY.json` preserves the earlier September replay; `verification/OPERATOR_REPLAY_LINUX.json` records the October 1 edition. The root and numerical checkpoint commands must run without `-O`. The scientific derivations and limits are documented in `checkpoint_2026_10_01/`, `checkpoint_2026_10_15/` and `checkpoint_2026_10_16/`; case counts are implementation controls, not proof by sampling or proof of a complete operator basis. The two-B implementations also exhaust the 256 coefficients of their declared degree-one local momentum polynomial, bilinear in polarizations; this completeness statement relies on the proved UV degree bound.
 
 An additional independent symbolic review is reproducible in the root pinned environment with `python -B checkpoint_2026_10_01/independent_clifford_checks.py`. Its four exact control groups include a noncommuting gauge connection and a physical-polarization trace. This optional review uses pinned SymPy/mpmath and is separate from the default replay. The same SymPy/mpmath pins are now root requirements because the selected source-packet stage requires them; the historical review requirements file remains unchanged.
 
@@ -234,3 +238,5 @@ The [closed-wall fermion calculation](../checkpoint_2026_11_20/wall_fermions/00_
 
 
 The [12 December wave calculation](../checkpoint_2026_12_12/wave_capture/00_READ_FIRST.md) adds two symbolic checks and one full numerical comparison. See [the 122-stage receipt](../verification/WAVE_CAPTURE_REPLAY_LINUX.json). The inherited computation ran on a fresh archive of the preceding commit. Its inputs and commands are unchanged. Three additional checks ran on a disposable copy of this edition. The receipt identifies both phases. The late theorems require the stated assumptions. A floating-point trajectory reaching the sufficient conditions is numerical evidence.
+
+The [first echo calculation](../checkpoint_2026_12_12/first_echo/00_READ_FIRST.md) adds three checks. The [125-stage receipt](../verification/FIRST_ECHO_REPLAY_LINUX.json) includes the current manifest check, 118 inherited subprocesses from the December 12 replay of the November parent and six wave and echo stages run on this edition. Every inherited computational file, the corresponding commands and the output comparison logic were checked against the parent. Run the full mode to repeat all stages in a single invocation. The exact bounds are conditional on entry assumptions. They are not error bars on the numerical trajectories.
