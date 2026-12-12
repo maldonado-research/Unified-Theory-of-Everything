@@ -1,18 +1,19 @@
 cff-version: 1.2.0
 message: "Cite the 12 December 2026 research edition archived on Zenodo. The repository contains the corresponding software, derivations and tests."
 type: software
-title: "Unified Theory of Everything Research Program — The First Echo and the Fate of a Closed Shell"
+title: "Unified Theory of Everything Research Program — Heat, Material Pressure and the First Reflected Pulse"
 authors:
   - family-names: Maldonado
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0009-3937-6527"
-version: "TOE-GitHub-2026.12.12-candidate.26"
-doi: "10.5281/zenodo.25113578"
+version: "TOE-GitHub-2026.12.12-candidate.27"
+doi: "10.5281/zenodo.25114856"
 date-released: "2026-12-12"
 url: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 repository-code: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 license: CC-BY-4.0
 keywords:
+  - material pressure
   - wave capture
   - boundary interactions
   - neutrino effective field theory

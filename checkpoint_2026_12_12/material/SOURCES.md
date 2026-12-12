@@ -1,0 +1,19 @@
+# Checks on the material current and wave bath
+
+Ten focused searches of the Firecrawl paper index on 12 December 2026 returned 101 hits across 90 distinct identifiers. The [ledger](SOURCES.json) records the queries, results and nine selected PDF checks. Equation numbers refer to the linked arXiv versions. The wall-specific conclusions depend on the [chosen material action](CURRENT.md).
+
+## Why an interaction with zero rest energy can change inertia
+
+[Ballesteros and Bellazzini](https://arxiv.org/pdf/1210.1561v3), Eqs. (2.5)–(2.19), construct a conserved current from three material coordinates. Their density $b$ corresponds to $n$ here and their current has the opposite overall sign. For a pure fluid Lagrangian $F(n)$ they find $\rho=-F$ and $\rho+p=-nF_{,n}$. Eqs. (4.1)–(4.6) and (4.9)–(4.12) give the transverse momentum $a^4(\rho+p)\partial_\eta\pi_\perp$ in conformal time. Since $\partial_\eta=a\partial_\tau$, this checks the power $a^5$ in proper time.
+
+[Böhmer, Tamanini and Wright](https://arxiv.org/pdf/1502.04030v2), Eqs. (5)–(8) and (20)–(22), study $f(n,s,\phi)\mathcal J^i\partial_i\phi$ with $\mathcal J^i=\sqrt{-\gamma}\,nU^i$. The interaction contributes zero rest energy and pressure $-n^2 f_{,n}\mathcal D\phi$. Setting $K=nf$ recovers $(K-nK_{,n})\mathcal D\phi$. This checks each coefficient after the wall action removes derivatives of the current by parts. In particular, $\theta X$ and $-\mathcal D X$ differ by a divergence for $\theta=\nabla_i U^i$. When $X=g(A+Y)$, the derivative acts on **all** factors including $Y=\sqrt n\,w_0$. Neither the material action nor these references imply that the separate frictional heat shares the same velocity.
+
+## What a small kinetic coefficient means
+
+- [Endlich et al.](https://arxiv.org/pdf/1011.6396v1), Eqs. (9)–(12), show that ideal transverse motion can lack a gradient restoring force even with positive inertia. Vanishing inertia is a different degeneracy. [De Felice, Gérard and Suyama](https://arxiv.org/pdf/0908.3439v2), §IV B, Eqs. (28)–(29), recover the enthalpy sign at large wavenumber after eliminating auxiliary vector fields for a perfect fluid in four-dimensional gravity. Their metric calculation does not include a moving junction.
+- [Kase and Tsujikawa](https://arxiv.org/pdf/2005.13809v2), Eqs. (2.1), (2.6), (3.57) and (4.5)–(4.10), obtain $q_c(\rho_c+P_c)=\rho_c+P_c+\dot\phi f_{,Z}-n_c f_{,n_c}$ for $Z=U^i\nabla_i\phi$. This $Z$ belongs to their scalar model. Their normalized $q_c$ assumes nonzero bare enthalpy. Their coupled mode equations illustrate why a compression coefficient divided by inertia alone cannot establish the longitudinal sound speed.
+- [Celoria, Comelli and Pilo](https://arxiv.org/pdf/1712.04827v2), §4, Eqs. (4.1)–(4.4), exhibit extra kinetic and elastic terms in more general media. They explicitly revisit the degree count when a kinetic term vanishes. [Goldberger and Tadić](https://arxiv.org/pdf/2512.23793v3), Eqs. (3)–(4), (20) and the ensuing power counting, treat vortex fluctuations over finite times with a prepared state and a nonzero action scale. No quantitative strong-coupling scale for the wall follows from either analysis.
+
+## Why the half-line can produce drag
+
+[Bizoń and Kluszczyński](https://arxiv.org/pdf/2612.01120v1), 1 December 2026 preprint, Eqs. (1)–(5), eliminate an initially empty semi-infinite string. Its outgoing solution gives endpoint slope $-\dot Q/c$, impedance $\rho c$ and a nonpositive subsystem energy derivative. A returning wave changes that boundary condition. [Figotin and Schenker](https://arxiv.org/pdf/math-ph/0608003v2), Theorem 1.1 and Eqs. (1.13)–(1.15), (1.24)–(1.27), construct auxiliary strings for a class of causal linear responses subject to symmetry, regularity and power dissipation. These models check how waves can carry energy away from an endpoint. The wall’s density powers, nonlinear couplings and heat production remain separate physical assumptions.

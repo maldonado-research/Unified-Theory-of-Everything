@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.12-candidate.27 — Heat, material pressure and the first reflected pulse
+
+An explicit heat carrier changes echo access in the base model while preserving all 17 initial classifications. A pressure derivative bound limits first-order wave couplings with local friction. The transverse kinetic coefficient can be negative if only the original bath moves with the material. The new histories are followed through the first reflected launch pulse, with their late outcome open. [Calculations](checkpoint_2026_12_12/material/00_READ_FIRST.md) · [Zenodo](https://doi.org/10.5281/zenodo.25114856)
+
 ## TOE-GitHub-2026.12.12-candidate.26 — The first echo and the fate of a closed shell
 
 The adjusted homogeneous model must enter contraction even after the first reservoir echo, for radial null stresses with a nonnegative mass budget and explicit entry conditions. A local two-stream calculation explains the cancellation between changes in bulk mass and surface energy. Two independent calculations check the early wave energy and scaled timing response. A separate volume interaction can prevent the echo altogether. The microscopic pressure law and the actual response of the source remain unknown. [Derivation, limits and reproducible calculations](checkpoint_2026_12_12/first_echo/00_READ_FIRST.md) · [Zenodo edition](https://doi.org/10.5281/zenodo.25113578)

@@ -72,3 +72,7 @@ Test other microscopic carrier assignments against the cold-state count, charge 
 ## Determine the interaction pressure and test shorter delays
 
 The [first echo calculation](../checkpoint_2026_12_12/first_echo/00_READ_FIRST.md) bounds late radial exchange including a bulk reply. Its [volume counterexample](../checkpoint_2026_12_12/first_echo/VOLUME.md) makes the microscopic pressure law a priority. Derive the coupling to a material density and test perturbations with spatial gradients. A mirror close enough for a return before the original bounce would require simultaneous transport, source recoil and a delayed boundary calculation outside the late-time proof.
+
+## Resolve compression and later returns
+
+[Heat and pressure](../checkpoint_2026_12_12/material/00_READ_FIRST.md) give a material model to test. Derive the coupled longitudinal mode equations with the two wave continua and their endpoint conditions. Continue the retarded shell solution past the reflected launch pulse with a specified exterior response. Recheck late entry conditions under the new force before using any earlier clock bound.
