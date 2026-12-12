@@ -244,3 +244,7 @@ The [new analysis](../checkpoint_2026_12_12/compression/00_READ_FIRST.md) limits
 ## December 12 — Coherent capture and finite expansion
 
 [The new receiver](../checkpoint_2026_12_12/coherent/00_READ_FIRST.md) stores energy coherently from first light. A staged damping law gives a first turn and an interval of accelerated expansion for every donor angle. If the quadratic potential, damping and isolation persist, curvature eventually reverses the expansion. The earlier exclusion for a different receiver remains valid. Both outcomes are conditional on the stress and exchange laws.
+
+## Autonomous energy transfer on a closed shell
+
+The [local trigger](../checkpoint_2026_12_12/autonomous/00_READ_FIRST.md) removes the prescribed rotation time. For the specified two-mode launches it leads to a first minimum within 4.604 model units of cutoff and eventual renewed contraction under continued isolation. The scaled interaction passes a reversible pressure test. Preparing its marker at zero excitation, supplying a causal microscopic response and controlling gravitational perturbations remain open. The [matched tests](../checkpoint_2026_12_12/autonomous/SENSITIVITY.md) concern early triggering alone.

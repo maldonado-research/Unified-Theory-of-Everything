@@ -1,0 +1,146 @@
+{
+  "scope": "Public author metadata and updates since coherent/ARCHIVE.json. GitHub snapshots list SHA-256 for selected files. Counts regrouped from published tables without repeating the source simulations.",
+  "metadata_start_utc": "2026-12-12T20:21:44Z",
+  "metadata_end_utc": "2026-12-12T20:22:01Z",
+  "zenodo": {
+    "baseline": "https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/189925894425012c60567c29edaa120b867eae6a/checkpoint_2026_12_12/coherent/ARCHIVE.json",
+    "baseline_sha256": "509b74cac026aa31fc7d9099f896f10339196a0a8ac98ffd8cbebeee84858610",
+    "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=25&sort=mostrecent",
+    "latest": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&page=1&size=25&sort=mostrecent",
+    "page_lengths": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      2
+    ],
+    "versions": 152,
+    "orcid": "0009-0009-3937-6527",
+    "orcid_match_count": 142,
+    "name_only_unchanged": 10,
+    "concepts": 9,
+    "latest_version_by_concept": {
+      "17872787": 25135184,
+      "23068055": 25135424,
+      "17088132": 25134675,
+      "22922927": 23111008,
+      "17335714": 22398093,
+      "18193771": 22400470,
+      "18135951": 22399940,
+      "18050128": 22400638,
+      "17726159": 20218030
+    },
+    "added": [
+      {
+        "version": 25135184,
+        "concept": 17872787,
+        "url": "https://doi.org/10.5281/zenodo.25135184",
+        "title": "Unified Theory of Everything Research Program — Coherent Capture, Accelerated Expansion and Recollapse"
+      },
+      {
+        "version": 25135424,
+        "concept": 23068055,
+        "url": "https://doi.org/10.5281/zenodo.25135424",
+        "title": "Mutation by Natural Dominance — Can early measurements predict which lineages contribute more later?"
+      },
+      {
+        "version": 25134675,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25134675",
+        "title": "HDblast — Waves, electric currents and the first climb on a closed shell"
+      }
+    ],
+    "removed_or_reassigned": []
+  },
+  "github": {
+    "HDblast": {
+      "previous": "6e7a7ef9b1f353a964423a36ce903fad0863358b",
+      "main_vs_previous": "ahead",
+      "ahead_by": 2,
+      "behind_by": 0,
+      "snapshot": "https://github.com/maldonado-research/HDblast/tree/907a75d3844060db95f30540b5227a7184ccfa42",
+      "files": {
+        "research/HDBLAST_WAVE_CURRENT_20261212/README.md": "77bafbdcf65c493f50ab2f2f9236f6506cd414b57aa4500e4b2ffd62916289a9",
+        "research/HDBLAST_WAVE_CURRENT_20261212/study/cases.csv": "8a41f8716f315d4b64ffe38e1f224096794b4a4ed20498c82b44ce6a00d2ac61",
+        "research/HDBLAST_WAVE_CURRENT_20261212/study/model.md": "7c56335bdb549373843c0dd8e03af8c228f94527fe0df706ae0d770062e5729e",
+        "research/HDBLAST_WAVE_CURRENT_20261212/study/response.json": "b145223dc4d64e8641ce38264d6ee487cf5a1b397f07431ad72f8a218c390b77",
+        "research/HDBLAST_WAVE_CURRENT_20261212/study/response.md": "4ff2c2c87dce85b041645333fbaea22feeaed5eb26d1fa7b0c7fbfb80186b6b5",
+        "research/HDBLAST_WAVE_CURRENT_20261212/study/split.md": "d38a693d68a7f48d74e4a8fb26cf202a3d6c54119e1e1aa69ab38342bfdb335d",
+        "research/HDBLAST_WAVE_CURRENT_20261212/study/timing.csv": "39fe05388ac3be17c539b560750048f19f9d97871440e9f53db524c26d3a69f6",
+        "site/index.html": "bf8ccc60e955a0de3090881f0f6e003c8dbd3848efaf88dc3222707ad8368811"
+      }
+    },
+    "AntiMatter": {
+      "previous": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "main_vs_previous": "identical",
+      "ahead_by": 0,
+      "behind_by": 0,
+      "snapshot": "https://github.com/maldonado-research/AntiMatter/tree/69c01f5e3fb6567933383cbaca8b1760371c34d8"
+    },
+    "dmde-research": {
+      "previous": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "main_vs_previous": "identical",
+      "ahead_by": 0,
+      "behind_by": 0,
+      "snapshot": "https://github.com/maldonado-research/dmde-research/tree/34c6347fab1018f9e4bd707c5270270bbabe5ba6"
+    },
+    "black-holes-hrf": {
+      "previous": "04436742ebc8c20f7e3ff201f1d9c98e8761a25f",
+      "main_vs_previous": "ahead",
+      "ahead_by": 1,
+      "behind_by": 0,
+      "snapshot": "https://github.com/maldonado-research/black-holes-hrf/tree/503c25f849cb7a837d96a281ba1780f99b6be7e2",
+      "files": {
+        "research/boundary/MODEL.md": "7cb853c19736ade4c2bfafc4a9417f5c135da772d05912952ad50dfa64e342b5",
+        "research/boundary/PROOF.md": "f4eb5107b732a004876e86ae6e77c02efa9209dac4bceac2c685e9f4f8e736fa",
+        "research/boundary/README.md": "b4279cf0a724f90c9d1d6e54b79044026e85b9003b3dd05eb16a01f98e76053f"
+      }
+    },
+    "faster-than-light": {
+      "previous": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "main_vs_previous": "identical",
+      "ahead_by": 0,
+      "behind_by": 0,
+      "snapshot": "https://github.com/maldonado-research/faster-than-light/tree/65c0e6b0ac60f20e43e3992584d73d27d77b13c3"
+    }
+  },
+  "hdblast_home": {
+    "url": "https://maldonado-research.github.io/HDblast/",
+    "matching_site_sha256": "bf8ccc60e955a0de3090881f0f6e003c8dbd3848efaf88dc3222707ad8368811"
+  },
+  "hdblast_counts": {
+    "growing_wave_target_then_reverse": 22,
+    "instantaneous": {
+      "total": 30,
+      "crest": 8,
+      "reservoir_target_at_cut": 8,
+      "both": 0
+    },
+    "finite": {
+      "total": 12,
+      "crest": 2,
+      "reservoir_target_at_cut": 4,
+      "both": 0
+    },
+    "launch_grids": [
+      4096,
+      8192
+    ],
+    "crest_by_pulse_at_switch_delay": {
+      "0.00225": [
+        true,
+        true
+      ],
+      "0.0023125": [
+        true,
+        false
+      ],
+      "0.002375": [
+        false,
+        false
+      ]
+    }
+  }
+}

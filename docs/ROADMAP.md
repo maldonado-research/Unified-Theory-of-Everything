@@ -88,3 +88,7 @@ The [driven material](../checkpoint_2026_12_12/drive/00_READ_FIRST.md) now evolv
 ## Remove the external clock and test spatial stability
 
 The [coherent receiver](../checkpoint_2026_12_12/coherent/MODEL.md) assumes access to a signed input and timed couplings. Derive an autonomous, local material that pays for sensing and switching. Check its pressure and propagation speeds, including at zero density. Then vary timing, initial velocities, spatial modes and returning flux before comparing any cosmological observables.
+
+## Test the limits of the local trigger
+
+The [local receiver](../checkpoint_2026_12_12/autonomous/MODEL.md) assumes instant response and a common material velocity. Introduce a finite response time with its energy cost and seek a bound that preserves the climb. Check small spatial perturbations with a physically specified incoming momentum and a regularized start at first light. Compare against [the onset obstructions](../checkpoint_2026_12_12/autonomous/SPATIAL.md) before coupling these perturbations to gravity.
