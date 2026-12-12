@@ -76,3 +76,7 @@ The [first echo calculation](../checkpoint_2026_12_12/first_echo/00_READ_FIRST.m
 ## Resolve compression and later returns
 
 [Heat and pressure](../checkpoint_2026_12_12/material/00_READ_FIRST.md) give a material model to test. Derive the coupled longitudinal mode equations with the two wave continua and their endpoint conditions. Continue the retarded shell solution past the reflected launch pulse with a specified exterior response. Recheck late entry conditions under the new force before using any earlier clock bound.
+
+## Determine the state created by the incoming pulse
+
+[Compression and the bounce](../checkpoint_2026_12_12/compression/00_READ_FIRST.md) show that the transfer time and response coordinates affect the outcome. Couple the finite-rate material to an incident field, derive the initial stored energy, and test the joint characteristics before fitting a background. A perturbation calculation with dynamical gravity and a physical cutoff remains open.

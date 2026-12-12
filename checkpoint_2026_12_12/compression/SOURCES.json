@@ -1,0 +1,767 @@
+{
+  "date_utc": "2026-12-12",
+  "source": "Firecrawl Research paper search",
+  "scope": "Bounded searches by relevance plus a date-ranked update. Primary identifiers count database records, including possible duplicates across indexes and versions. Titles and relevant abstracts guided selection. Selected PDF checks refer to the specified arXiv versions. Journal DOIs come from arXiv metadata and do not establish identical wording or equation numbers.",
+  "hits": 122,
+  "distinct_primary_ids": 109,
+  "selected_pdf_checks": [
+    {
+      "id": "arxiv:2612.01120",
+      "version": "2612.01120v1",
+      "pdf": "https://arxiv.org/pdf/2612.01120v1",
+      "sha256": "b53aab9e45665cd0f0900c15c3019d6bf08b374893a311cbfd68b66cde01fe5d",
+      "location": "Setup, Eqs. (1)–(5)",
+      "use": "A single outgoing half-line gives a local load with positive impedance. The endpoint energy loss is energy transported on that line."
+    },
+    {
+      "id": "arxiv:0807.1383",
+      "version": "0807.1383v1",
+      "pdf": "https://arxiv.org/pdf/0807.1383v1",
+      "sha256": "b254f68dc9aeac2e421476a0dabfc417332c2bbe2a0168fd6b035431af23afd4",
+      "location": "§4.1, Eqs. (30)–(33)",
+      "use": "A finite spring between the oscillator and a two-sided string adds an endpoint equation and gives a cubic after elimination.",
+      "doi": "10.1088/0143-0807/29/5/015"
+    },
+    {
+      "id": "arxiv:1211.6461",
+      "version": "1211.6461v1",
+      "pdf": "https://arxiv.org/pdf/1211.6461v1",
+      "sha256": "a8f113b5afc80f9de8311ac219f1a62aab114a79ebe2331e09e83f0ff4f27621",
+      "location": "Eqs. (67)–(72)",
+      "use": "Leading longitudinal attenuation in the long-wavelength, uncharged fluid calculation. Its range excludes an unrestricted high-wavenumber inference.",
+      "doi": "10.1103/PhysRevD.88.105001"
+    },
+    {
+      "id": "arxiv:1103.1328",
+      "version": "1103.1328v1",
+      "pdf": "https://arxiv.org/pdf/1103.1328v1",
+      "sha256": "4d84e21ec429a6ed2d825c39d4456ae8d76db01608269d5aece0b8f9d04a72d8",
+      "location": "Eqs. (2.6)–(2.9), (2.15)–(2.16)",
+      "use": "Algebraic, truncated and full bulk-pressure dynamics differ. The standard longitudinal characteristic bound involves the relaxation time.",
+      "doi": "10.1088/1475-7516/2011/05/029"
+    },
+    {
+      "id": "arxiv:1901.06701",
+      "version": "1901.06701v2",
+      "pdf": "https://arxiv.org/pdf/1901.06701v2",
+      "sha256": "d73191f22184127be4096de9c1211566a156da1d25a02ffd39fcdf48ff18fbf3",
+      "location": "Eqs. (1)–(5), Appendix Theorem 1",
+      "use": "Sufficient causal-cone condition including a conserved density and nonequilibrium pressure under the hypotheses of their bulk-only system.",
+      "doi": "10.1103/PhysRevLett.122.221602"
+    },
+    {
+      "id": "arxiv:1903.03814",
+      "version": "1903.03814v8",
+      "pdf": "https://arxiv.org/pdf/1903.03814v8",
+      "sha256": "8082a81364c181ee079786462b7634c3fcb8b642df9e46e73df4396e0ca5f958",
+      "location": "§3, Eqs. (9)–(12), (16) and discussion on p. 6",
+      "use": "A positive instantaneous viscosity in the stated viscoelastic class removes a finite front even when stress relaxation is also present.",
+      "doi": "10.1007/s00419-019-01620-2"
+    },
+    {
+      "id": "arxiv:2602.03897",
+      "version": "2602.03897v3",
+      "pdf": "https://arxiv.org/pdf/2602.03897v3",
+      "sha256": "2ec4f3f33ba55ebd7a05fa7a9d1eca73572eba09e640f0fc581baacd8e64f220",
+      "location": "§2, Eqs. (2.1)–(2.9)",
+      "use": "The Kelvin–Voigt half-line transfer for a quiescent medium contains a square-root denominator in Laplace frequency.",
+      "doi": "10.3390/math14030528"
+    },
+    {
+      "id": "arxiv:2307.05987",
+      "version": "2307.05987v2",
+      "pdf": "https://arxiv.org/pdf/2307.05987v2",
+      "sha256": "2c95cb3d5de514a95c783b581f8c980e81bbe476bfe5a3b93e0a5b26568c6fd5",
+      "location": "Eqs. (3), (6)–(8) and Theorem 1",
+      "use": "A support statement uses the full local evolution, local observables and all modes at complex wavenumber.",
+      "doi": "10.1103/PhysRevLett.132.162301"
+    },
+    {
+      "id": "arxiv:2612.02945",
+      "version": "2612.02945v1",
+      "pdf": "https://arxiv.org/pdf/2612.02945v1",
+      "sha256": "b94c5933648b3293b1db390069529fb2d5e18ca9c3694581d56eda216c5cc812",
+      "location": "§1, Eqs. (1.1)–(1.4), Theorem 1 and subsequent discussion",
+      "use": "The polynomial spectral-curve characterization applies to finite local linear response. It gives a realization, not a claim about the original variables."
+    },
+    {
+      "id": "arxiv:2604.07031",
+      "version": "2604.07031v2",
+      "pdf": "https://arxiv.org/pdf/2604.07031v2",
+      "sha256": "75151f16229f58933ebbda301366a44a86fd8b77e4963c008534e9d0e1579d58",
+      "location": "Eqs. (3)–(9), Fig. 2",
+      "use": "A continuum with an appropriately prepared hidden state can mimic apparently acausal dispersion in a projected observable at real wavenumbers.",
+      "doi": "10.1016/j.physletb.2026.141131"
+    }
+  ],
+  "queries": [
+    {
+      "sort": "relevance",
+      "query": "Relativistic hydrodynamics bulk viscosity linear perturbations dispersion relation sound mode relaxation time causality Israel Stewart Bemfica Disconzi Noronha",
+      "k": 11,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "pmid:9957632",
+        "arxiv:2411.16841",
+        "arxiv:2108.01114",
+        "arxiv:1010.4359",
+        "arxiv:2402.06776",
+        "arxiv:2209.09265",
+        "arxiv:2612.02945",
+        "arxiv:2105.01034",
+        "arxiv:2506.09149",
+        "arxiv:2007.05431",
+        "arxiv:0907.3906"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "bulk viscous cosmology cosmological perturbations causal Israel Stewart bulk relaxation sound speed phantom instability imaginary frequency de Sitter",
+      "k": 11,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1710.02607",
+        "arxiv:1103.1328",
+        "arxiv:astro-ph/9601189",
+        "arxiv:1604.05297",
+        "arxiv:1704.05625",
+        "arxiv:1607.04192",
+        "arxiv:1409.4918",
+        "arxiv:2205.03003",
+        "arxiv:hep-th/0506153",
+        "arxiv:1209.0712",
+        "arxiv:1608.01104"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Longitudinal sound modes relativistic effective action interacting perfect fluid linear perturbations kinetic mixing gradient instabilities dissipative pressure conservation",
+      "k": 10,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "pmid:9957632",
+        "arxiv:1210.1561",
+        "arxiv:1003.3636",
+        "arxiv:0907.3906",
+        "pmid:9955752",
+        "arxiv:2010.15782",
+        "arxiv:1108.2513",
+        "arxiv:astro-ph/0601271",
+        "arxiv:1710.06885",
+        "arxiv:1205.5040"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Exact radiation damping mass attached semi infinite string boundary memory friction impedance dissipative response waves speed of propagation dynamic boundary condition",
+      "k": 10,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:0807.1383",
+        "arxiv:2001.07568",
+        "pmcid:PMC3262849",
+        "pmid:10012852",
+        "pmid:38377598",
+        "arxiv:chao-dyn/9807003",
+        "arxiv:2112.11287",
+        "arxiv:2301.09086",
+        "arxiv:2503.22439",
+        "arxiv:1701.01013"
+      ]
+    },
+    {
+      "sort": "date_desc",
+      "query": "Recent causality bulk viscous relaxation longitudinal sound modes relativistic fluids linear stability relaxation time",
+      "k": 9,
+      "to": "2026-12-12",
+      "from": "2025-01-01",
+      "ranked_primary_ids": [
+        "arxiv:2612.02945",
+        "arxiv:2611.30831",
+        "arxiv:2611.06945",
+        "arxiv:2610.31408",
+        "arxiv:2610.33089",
+        "arxiv:2411.00291",
+        "arxiv:2610.26958",
+        "arxiv:2610.21966",
+        "arxiv:2609.35148"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Causality of the Einstein-Israel-Stewart theory with bulk viscosity nonlinear causality bound viscous pressure Bemfica Disconzi Noronha",
+      "k": 9,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "pmid:34152165",
+        "arxiv:1901.06701",
+        "arxiv:2512.16502",
+        "arxiv:2209.09265",
+        "arxiv:2104.00804",
+        "arxiv:2007.05431",
+        "pmid:35394325",
+        "arxiv:2607.05639",
+        "arxiv:1907.12695"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Higher gradient sound dispersion group velocity phase velocity causality damped sound modes telegrapher equation front velocity hydrodynamic poles Gavassino",
+      "k": 10,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "pmid:38701454",
+        "pmid:9957632",
+        "arxiv:0805.2570",
+        "arxiv:1710.00921",
+        "pmid:39688965",
+        "pmid:37683151",
+        "arxiv:0901.2772",
+        "arxiv:0907.3906",
+        "pmcid:PMC8755757",
+        "pmid:16606228"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Effective field theory for dissipative fluids couplings sound attenuation gapless correlation functions Goldstone Nicolis Endlich viscosity",
+      "k": 9,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1305.3670",
+        "arxiv:1211.6461",
+        "arxiv:1511.03646",
+        "arxiv:1908.01175",
+        "pmid:38701471",
+        "pmcid:PMC6494902",
+        "arxiv:1801.03199",
+        "arxiv:1504.07616",
+        "arxiv:2301.02680"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Energy dissipation boundary impedance passive wave string memory kernel finite propagation speed acoustics reflection nonreflecting boundary condition",
+      "k": 8,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "pmid:35364927",
+        "pmid:37092937",
+        "pmcid:PMC3967400",
+        "arxiv:1001.0319",
+        "arxiv:1109.5492",
+        "pmid:20329831",
+        "pmid:18238394",
+        "pmid:37566717"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "\"Dispersion Relations Alone Cannot Guarantee Causality\" Gavassino Disconzi Noronha covariant stability causality propagation dispersive systems local partial differential equations",
+      "k": 9,
+      "to": "2026-12-12",
+      "categories": [
+        "nucl-th"
+      ],
+      "ranked_primary_ids": [
+        "arxiv:2307.05987",
+        "arxiv:2604.07031",
+        "arxiv:2309.11703",
+        "arxiv:2301.06651",
+        "arxiv:2106.08510",
+        "arxiv:2311.07272",
+        "arxiv:nucl-th/9902003",
+        "arxiv:2209.09265",
+        "arxiv:2612.02945"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Kelvin Voigt damped sound wave equation instantaneous propagation infinite speed viscosity viscoelastic relaxation wave fronts exact Green function causality wave damping",
+      "k": 10,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:1203.2198",
+        "arxiv:2602.03897",
+        "pmid:33861116",
+        "pmid:21601139",
+        "arxiv:1904.08318",
+        "pmid:25324054",
+        "arxiv:1903.03814",
+        "pmcid:PMC10488484",
+        "pmid:10830366",
+        "arxiv:2007.12994"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "Muller Israel Stewart causal hydrodynamics bulk viscosity high wavenumber modes telegrapher equation sound attenuation relaxation minimal analytical roots 1+1",
+      "k": 10,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "pmid:9957632",
+        "arxiv:nucl-th/0510014",
+        "pmid:37450822",
+        "arxiv:2008.03841",
+        "arxiv:2612.02945",
+        "arxiv:2310.11765",
+        "arxiv:0907.2583",
+        "pmid:31283257",
+        "arxiv:2007.05431",
+        "arxiv:0712.2916"
+      ]
+    },
+    {
+      "sort": "relevance",
+      "query": "High Frequency Near Trapping and Relaxation in an Open String Bizon radiation damping exterior initially at rest coupling boundary reflection",
+      "k": 6,
+      "to": "2026-12-12",
+      "ranked_primary_ids": [
+        "arxiv:2612.01120",
+        "arxiv:0807.1383",
+        "arxiv:2211.10184",
+        "arxiv:astro-ph/9311017",
+        "arxiv:1011.3763",
+        "pmid:31702238"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "arxiv:0712.2916",
+      "title": "Causal hydrodynamics of gauge theory plasmas from AdS/CFT duality"
+    },
+    {
+      "id": "arxiv:0805.2570",
+      "title": "Hydrodynamics and beyond in the strongly coupled N=4 plasma"
+    },
+    {
+      "id": "arxiv:0807.1383",
+      "title": "Interaction with a field: a simple integrable model with backreaction"
+    },
+    {
+      "id": "arxiv:0901.2772",
+      "title": "Reverse Doppler Effect of Sound"
+    },
+    {
+      "id": "arxiv:0907.2583",
+      "title": "Numerical tests of causal relativistic dissipative fluid dynamics"
+    },
+    {
+      "id": "arxiv:0907.3906",
+      "title": "Does stability of relativistic dissipative fluid dynamics imply causality?"
+    },
+    {
+      "id": "arxiv:1001.0319",
+      "title": "Efficient PML for the wave equation"
+    },
+    {
+      "id": "arxiv:1003.3636",
+      "title": "Black Brane Viscosity and the Gregory-Laflamme Instability"
+    },
+    {
+      "id": "arxiv:1010.4359",
+      "title": "Bulk Viscosity and Relaxation Time of Causal Dissipative Relativistic Fluid Dynamics"
+    },
+    {
+      "id": "arxiv:1011.3763",
+      "title": "Aspects of the UV/IR correspondence : energy broadening and string fluctuations"
+    },
+    {
+      "id": "arxiv:1103.1328",
+      "title": "Bulk viscous cosmology with causal transport theory"
+    },
+    {
+      "id": "arxiv:1108.2513",
+      "title": "Low-energy effective field theory for finite-temperature relativistic superfluids"
+    },
+    {
+      "id": "arxiv:1109.5492",
+      "title": "Fast and Accurate Computation of Time-Domain Acoustic Scattering Problems with Exact Nonreflecting Boundary Conditions"
+    },
+    {
+      "id": "arxiv:1203.2198",
+      "title": "On fast and slow times in models with diffusion"
+    },
+    {
+      "id": "arxiv:1205.5040",
+      "title": "Lectures on hydrodynamic fluctuations in relativistic theories"
+    },
+    {
+      "id": "arxiv:1209.0712",
+      "title": "Stability analysis for the background equations for inflation with dissipation and in a viscous radiation bath"
+    },
+    {
+      "id": "arxiv:1210.1561",
+      "title": "Effective perfect fluids in cosmology"
+    },
+    {
+      "id": "arxiv:1211.6461",
+      "title": "Dissipation in the effective field theory for hydrodynamics: First order effects"
+    },
+    {
+      "id": "arxiv:1305.3670",
+      "title": "Viscosity and dissipative hydrodynamics from effective field theory"
+    },
+    {
+      "id": "arxiv:1409.4918",
+      "title": "A New Approach to Cosmological Bulk Viscosity"
+    },
+    {
+      "id": "arxiv:1504.07616",
+      "title": "Effective actions for relativistic fluids from holography"
+    },
+    {
+      "id": "arxiv:1511.03646",
+      "title": "Effective field theory of dissipative fluids"
+    },
+    {
+      "id": "arxiv:1604.05297",
+      "title": "Israel-Stewart approach to viscous dissipative extended holographic Ricci dark energy dominated universe"
+    },
+    {
+      "id": "arxiv:1607.04192",
+      "title": "Crossing the phantom divide with dissipative normal matter in the Israel-Stewart-Hiscock formalism"
+    },
+    {
+      "id": "arxiv:1608.01104",
+      "title": "Dark matter perturbations and viscosity: a causal approach"
+    },
+    {
+      "id": "arxiv:1701.01013",
+      "title": "On the decay rate for the wave equation with viscoelastic boundary damping"
+    },
+    {
+      "id": "arxiv:1704.05625",
+      "title": "Dynamics of viscous cosmologies in the full Israel-Stewart formalism"
+    },
+    {
+      "id": "arxiv:1710.00921",
+      "title": "Black hole scrambling from hydrodynamics"
+    },
+    {
+      "id": "arxiv:1710.02607",
+      "title": "Accelerated and decelerated expansion in a causal dissipative cosmology"
+    },
+    {
+      "id": "arxiv:1710.06885",
+      "title": "Hydrodynamic Modes of Homogeneous and Isotropic Fluids"
+    },
+    {
+      "id": "arxiv:1801.03199",
+      "title": "Generalised global symmetries in states with dynamical defects: the case of the transverse sound in field theory and holography"
+    },
+    {
+      "id": "arxiv:1901.06701",
+      "title": "Causality of the Einstein-Israel-Stewart Theory with Bulk Viscosity"
+    },
+    {
+      "id": "arxiv:1903.03814",
+      "title": "Effects of Newtonian viscosity and relaxation on linear viscoelastic wave propagation"
+    },
+    {
+      "id": "arxiv:1904.08318",
+      "title": "Decays for Kelvin-Voigt damped wave equations I : the black box perturbative method"
+    },
+    {
+      "id": "arxiv:1907.12695",
+      "title": "Nonlinear causality of general first-order relativistic viscous hydrodynamics"
+    },
+    {
+      "id": "arxiv:1908.01175",
+      "title": "Viscoelastic hydrodynamics and holography"
+    },
+    {
+      "id": "arxiv:2001.07568",
+      "title": "The Lamb Problem with a Nonuniform String"
+    },
+    {
+      "id": "arxiv:2007.05431",
+      "title": "Causality and stability in relativistic viscous non-resistive magneto-fluid dynamics"
+    },
+    {
+      "id": "arxiv:2007.12994",
+      "title": "Decay for the Kelvin-Voigt damped wave equation: Piecewise smooth damping"
+    },
+    {
+      "id": "arxiv:2008.03841",
+      "title": "Breakdown of smooth solutions to the M\"uller-Israel-Stewart equations of relativistic viscous fluids"
+    },
+    {
+      "id": "arxiv:2010.15782",
+      "title": "Effective field theory for hydrodynamics without boosts"
+    },
+    {
+      "id": "arxiv:2104.00804",
+      "title": "A numerical exploration of first-order relativistic hydrodynamics"
+    },
+    {
+      "id": "arxiv:2105.01034",
+      "title": "Transient Relativistic Fluid Dynamics in a General Hydrodynamic Frame"
+    },
+    {
+      "id": "arxiv:2106.08510",
+      "title": "Causality and stability analysis of first-order field redefinition in relativistic hydrodynamics from kinetic theory"
+    },
+    {
+      "id": "arxiv:2108.01114",
+      "title": "Linearized dispersion relations in viscous relativistic hydrodynamics"
+    },
+    {
+      "id": "arxiv:2112.11287",
+      "title": "ISS-Based Robustness to Various Neglected Damping Mechanisms for the 1-D Wave PDE"
+    },
+    {
+      "id": "arxiv:2205.03003",
+      "title": "Qualitative analysis for viscous cosmologies in a non linear regime of the Israel-Stewart formalism"
+    },
+    {
+      "id": "arxiv:2209.09265",
+      "title": "Causal, stable first-order viscous relativistic hydrodynamics with ideal gas microphysics"
+    },
+    {
+      "id": "arxiv:2211.10184",
+      "title": "Radiation from Global Topological Strings using Adaptive Mesh Refinement: Massive Modes"
+    },
+    {
+      "id": "arxiv:2301.02680",
+      "title": "Goldstone bosons and fluctuating hydrodynamics with dipole and momentum conservation"
+    },
+    {
+      "id": "arxiv:2301.06651",
+      "title": "Bounds on transport from hydrodynamic stability"
+    },
+    {
+      "id": "arxiv:2301.09086",
+      "title": "Boundary stabilization of a vibrating string with variable length"
+    },
+    {
+      "id": "arxiv:2307.05987",
+      "title": "Dispersion relations alone cannot guarantee causality"
+    },
+    {
+      "id": "arxiv:2309.11703",
+      "title": "Causality and classical dispersion relations"
+    },
+    {
+      "id": "arxiv:2310.11765",
+      "title": "Causal hydrodynamic fluctuations in a one-dimensional expanding system"
+    },
+    {
+      "id": "arxiv:2311.07272",
+      "title": "Hydrodynamic theories for a system of weakly self-interacting classical ultra-relativistic scalar particles: causality and stability"
+    },
+    {
+      "id": "arxiv:2402.06776",
+      "title": "Consistent inclusion of fluctuations in first-order causal and stable relativistic hydrodynamics"
+    },
+    {
+      "id": "arxiv:2411.00291",
+      "title": "The linearized Israel-Stewart equations with a physical vacuum boundary"
+    },
+    {
+      "id": "arxiv:2411.16841",
+      "title": "Perturbations of relativistic dissipative stars"
+    },
+    {
+      "id": "arxiv:2503.22439",
+      "title": "One dimensional wave equation with in-domain localized damping and Wentzell boundary conditions"
+    },
+    {
+      "id": "arxiv:2506.09149",
+      "title": "Neutron Star Radial Perturbations for Causal, Viscous, Relativistic Fluids"
+    },
+    {
+      "id": "arxiv:2512.16502",
+      "title": "Cosmology with non-linear barotropic Israel-Stewart fluid with causal relaxation time"
+    },
+    {
+      "id": "arxiv:2602.03897",
+      "title": "Pulse waves in the viscoelastic Kelvin-Voigt model: a revisited approach"
+    },
+    {
+      "id": "arxiv:2604.07031",
+      "title": "How acausal equations emerge from causal dynamics"
+    },
+    {
+      "id": "arxiv:2607.05639",
+      "title": "Nonlinear Causality and Strong Hyperbolicity of Einstein-Israel-Stewart Theories of Transient Relativistic Fluid Dynamics"
+    },
+    {
+      "id": "arxiv:2609.35148",
+      "title": "ShARK: A Stochastic Transport Framework for the Relativistic Relaxation Time Approximation Boltzmann Equation"
+    },
+    {
+      "id": "arxiv:2610.21966",
+      "title": "Breakdown of hydrodynamic universality in causal first-order viscous neutron star oscillations"
+    },
+    {
+      "id": "arxiv:2610.26958",
+      "title": "Linear Structure, Convergence and Resurgence of Hydrodynamic Transseries"
+    },
+    {
+      "id": "arxiv:2610.31408",
+      "title": "Anisotropic spin hydrodynamics in a magnetized medium: entropy-current formulation and minimal linear modes"
+    },
+    {
+      "id": "arxiv:2610.33089",
+      "title": "Exceptional points and cusp singularities in relativistic stellar oscillations with causal bulk relaxation"
+    },
+    {
+      "id": "arxiv:2611.06945",
+      "title": "Novel hydrodynamic features in dissipative spin-polarized fluids"
+    },
+    {
+      "id": "arxiv:2611.30831",
+      "title": "1+1 dimensional relativistic viscous magnetohydrodynamics with self-consistent longitudinal acceleration"
+    },
+    {
+      "id": "arxiv:2612.01120",
+      "title": "High-Frequency Near-Trapping and Relaxation in an Open String"
+    },
+    {
+      "id": "arxiv:2612.02945",
+      "title": "Rigorous bounds on transport for hydrodynamic models"
+    },
+    {
+      "id": "arxiv:astro-ph/0601271",
+      "title": "Nonlinear perturbations for dissipative and interacting relativistic fluids"
+    },
+    {
+      "id": "arxiv:astro-ph/9311017",
+      "title": "Global String Radiation"
+    },
+    {
+      "id": "arxiv:astro-ph/9601189",
+      "title": "Bulk Viscous Cosmology"
+    },
+    {
+      "id": "arxiv:chao-dyn/9807003",
+      "title": "Resonances, Radiation Damping and Instability in Hamiltonian Nonlinear Wave Equations"
+    },
+    {
+      "id": "arxiv:hep-th/0506153",
+      "title": "Viscous dark energy and phantom evolution"
+    },
+    {
+      "id": "arxiv:nucl-th/0510014",
+      "title": "Dissipative hydrodynamics for viscous relativistic fluids"
+    },
+    {
+      "id": "arxiv:nucl-th/9902003",
+      "title": "Causality in relativistic many body theory"
+    },
+    {
+      "id": "pmcid:PMC10488484",
+      "title": "Wave Propagation in the Viscoelastic Functionally Graded Cylindrical Shell Based on the First-Order Shear Deformation Theory."
+    },
+    {
+      "id": "pmcid:PMC3262849",
+      "title": "Forced wave motion with internal and boundary damping."
+    },
+    {
+      "id": "pmcid:PMC3967400",
+      "title": "Numerical absorbing boundary conditions based on a damped wave equation for pseudospectral time-domain acoustic simulations."
+    },
+    {
+      "id": "pmcid:PMC6494902",
+      "title": "Quantum dissipation in a scalar field theory with gapped momentum states."
+    },
+    {
+      "id": "pmcid:PMC8755757",
+      "title": "Observation of second sound in graphite over 200 K."
+    },
+    {
+      "id": "pmid:10012852",
+      "title": "Gravitational waves emitted from infinite strings."
+    },
+    {
+      "id": "pmid:10830366",
+      "title": "A model for longitudinal and shear wave propagation in viscoelastic media"
+    },
+    {
+      "id": "pmid:16606228",
+      "title": "Anomalous vibrational dispersion in holographically trapped colloidal arrays."
+    },
+    {
+      "id": "pmid:18238394",
+      "title": "Simulation of acoustic wave propagation in dispersive media with relaxation losses by using FDTD method with PML absorbing boundary condition."
+    },
+    {
+      "id": "pmid:20329831",
+      "title": "Convolutional perfectly matched layer for elastic second-order wave equation."
+    },
+    {
+      "id": "pmid:21601139",
+      "title": "Wave simulation in biologic media based on the Kelvin-Voigt fractional-derivative stress-strain relation."
+    },
+    {
+      "id": "pmid:25324054",
+      "title": "Modeling power law absorption and dispersion in viscoelastic solids using a split-field and the fractional Laplacian."
+    },
+    {
+      "id": "pmid:31283257",
+      "title": "Causality of the Einstein-Israel-Stewart Theory with Bulk Viscosity."
+    },
+    {
+      "id": "pmid:31702238",
+      "title": "Non-Hermitian Skin Effect and Chiral Damping in Open Quantum Systems."
+    },
+    {
+      "id": "pmid:33861116",
+      "title": "Active Viscoelasticity of Odd Materials."
+    },
+    {
+      "id": "pmid:34152165",
+      "title": "Nonlinear Constraints on Relativistic Fluids Far from Equilibrium."
+    },
+    {
+      "id": "pmid:35364927",
+      "title": "Immersed boundary methods in wave-based virtual acoustics."
+    },
+    {
+      "id": "pmid:35394325",
+      "title": "Hydrodynamic Gradient Expansion Diverges beyond Bjorken Flow."
+    },
+    {
+      "id": "pmid:37092937",
+      "title": "Modeling impedance boundary conditions and acoustic barriers using the immersed boundary method: The one-dimensional case."
+    },
+    {
+      "id": "pmid:37450822",
+      "title": "Rigorous Bounds on Transport from Causality."
+    },
+    {
+      "id": "pmid:37566717",
+      "title": "Modeling impedance boundary conditions and acoustic barriers using the immersed boundary method: The three-dimensional case."
+    },
+    {
+      "id": "pmid:37683151",
+      "title": "Confinement-Induced Diffusive Sound Transport in Nanoscale Fluidic Channels."
+    },
+    {
+      "id": "pmid:38377598",
+      "title": "Friction of a driven chain: role of momentum conservation, Goldstone and radiation modes."
+    },
+    {
+      "id": "pmid:38701454",
+      "title": "Dispersion Relations Alone Cannot Guarantee Causality."
+    },
+    {
+      "id": "pmid:38701471",
+      "title": "Carrollian Fluids and Spontaneous Breaking of Boost Symmetry."
+    },
+    {
+      "id": "pmid:39688965",
+      "title": "Group velocity dispersion curves estimation based on joint processing of sound pressure and vertical particle velocity."
+    },
+    {
+      "id": "pmid:9955752",
+      "title": "Generic instabilities in first-order dissipative relativistic fluid theories."
+    },
+    {
+      "id": "pmid:9957632",
+      "title": "Linear plane waves in dissipative relativistic fluids."
+    }
+  ]
+}
