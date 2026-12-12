@@ -236,3 +236,7 @@ The [material calculation](../checkpoint_2026_12_12/material/00_READ_FIRST.md) f
 ## December 12 — Compression and finite propagation
 
 The [new analysis](../checkpoint_2026_12_12/compression/00_READ_FIRST.md) limits the use of the ideal wave equations at arbitrarily short scales. A separate material law retains the zero-frequency response at rest and bounds the material characteristic speed on smooth branches. The 84 comparisons show that even the presence of a temporary bounce depends on the chosen transition. This does not select a microscopic theory or a cosmological history.
+
+## December 12 — Continuous preparation and contraction
+
+[Driving a closed shell from vacuum](../checkpoint_2026_12_12/drive/00_READ_FIRST.md) removes the arbitrary time of conversion from the actual launch. A stored-energy bound and the moving donor geometry exclude a turn for all mixtures of the stated two modes. The comparison with a hypothetical release gives necessary conditions on timing and energy. The conclusion depends on the receiver and the gravitational stress assumptions. The physical origin of a signed input and the spatial first-light interface remain unresolved.

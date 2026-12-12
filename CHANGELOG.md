@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.12-candidate.29 — Driving a closed shell from vacuum
+
+A continuous drive fills the response variables and an internal bath. An all-angle estimate excludes a bounce for the specified two-mode source, material and no-return continuation. An alternative release faces separate amount and rate requirements under an explicit gravity bound. Two solvers check the original 17 pulse mixtures. [Analysis and checks](checkpoint_2026_12_12/drive/00_READ_FIRST.md) · [Zenodo](https://doi.org/10.5281/zenodo.25128071)
+
 ## GitHub supplement to candidate.28 — 12 December 2026
 
 [Transfer bounds and calculations](checkpoint_2026_12_12/compression/TRANSFER.md). A necessary joint bound on pressure and scalar force excludes an instantaneous continuous match at all 23 sampled inputs with the chosen material parameters. Two numerical methods check the bounds. The existing Zenodo edition remains the source for the underlying model.
