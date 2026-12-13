@@ -92,3 +92,7 @@ The [coherent receiver](../checkpoint_2026_12_12/coherent/MODEL.md) assumes acce
 ## Test the limits of the local trigger
 
 The [local receiver](../checkpoint_2026_12_12/autonomous/MODEL.md) assumes instant response and a common material velocity. Introduce a finite response time with its energy cost and seek a bound that preserves the climb. Check small spatial perturbations with a physically specified incoming momentum and a regularized start at first light. Compare against [the onset obstructions](../checkpoint_2026_12_12/autonomous/SPATIAL.md) before coupling these perturbations to gravity.
+
+## Derive the response from a physical medium
+
+The [finite response study](../checkpoint_2026_12_13/response/00_READ_FIRST.md) leaves open which response times, amplitudes and damping rates one microscopic bath can supply together. Derive the retarded response and noise from the same constituents, check the work bound, then test perturbations on a dynamical metric. Enclose the numerical sensor split with verified integration before inferring a boundary in the space of inputs.

@@ -248,3 +248,7 @@ The [new analysis](../checkpoint_2026_12_12/compression/00_READ_FIRST.md) limits
 ## Autonomous energy transfer on a closed shell
 
 The [local trigger](../checkpoint_2026_12_12/autonomous/00_READ_FIRST.md) removes the prescribed rotation time. For the specified two-mode launches it leads to a first minimum within 4.604 model units of cutoff and eventual renewed contraction under continued isolation. The scaled interaction passes a reversible pressure test. Preparing its marker at zero excitation, supplying a causal microscopic response and controlling gravitational perturbations remain open. The [matched tests](../checkpoint_2026_12_12/autonomous/SENSITIVITY.md) concern early triggering alone.
+
+## Finite response times
+
+The [response study](../checkpoint_2026_12_13/response/00_READ_FIRST.md) establishes a first turn with a fast material response whose tracking errors carry energy and generate heat. When only the sensor is delayed, all mixtures clear the crest yet none bounce over a specified range. A separate numerical example splits the outcomes by incident mixture. The assumptions still include instantaneous capture and an imposed damping law.

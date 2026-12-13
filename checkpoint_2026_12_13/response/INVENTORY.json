@@ -1,0 +1,350 @@
+{
+  "scope": "Public metadata for the exact requested creator name. Grouped by concept, including ten name-only records without a confirmed ORCID. No attribution by name alone. Only selected associated texts and tables reviewed.",
+  "start_utc": "2026-12-13T18:35:47Z",
+  "end_utc": "2026-12-13T18:36:17Z",
+  "zenodo": {
+    "baseline": "https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/189925894425012c60567c29edaa120b867eae6a/checkpoint_2026_12_12/coherent/ARCHIVE.json",
+    "baseline_sha256": "509b74cac026aa31fc7d9099f896f10339196a0a8ac98ffd8cbebeee84858610",
+    "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=25&sort=mostrecent",
+    "latest": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&page=1&size=25&sort=mostrecent",
+    "page_lengths": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      15
+    ],
+    "versions": 165,
+    "orcid": "0009-0009-3937-6527",
+    "orcid_match_count": 155,
+    "name_only_unchanged": 10,
+    "concepts": 9,
+    "latest_version_by_concept": {
+      "17088132": 25160852,
+      "17872787": 25135889,
+      "23068055": 25135974,
+      "22922927": 23111008,
+      "17335714": 22398093,
+      "18193771": 22400470,
+      "18135951": 22399940,
+      "18050128": 22400638,
+      "17726159": 20218030
+    },
+    "removed_or_reassigned": [],
+    "added_since_autonomous": [
+      {
+        "version": 25160852,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25160852",
+        "title": "HDblast — When can a contracting shell start expanding?"
+      },
+      {
+        "version": 25150904,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25150904",
+        "title": "HDblast — Can more waves reverse the contraction?"
+      },
+      {
+        "version": 25149814,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25149814",
+        "title": "HDblast — Can the contracting shell amplify its own electric field?"
+      },
+      {
+        "version": 25144818,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25144818",
+        "title": "HDblast — How stable is the electric field after first contact?"
+      },
+      {
+        "version": 25142899,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25142899",
+        "title": "HDblast — Can interference erase the energy cost of an electric impulse?"
+      },
+      {
+        "version": 25141685,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25141685",
+        "title": "HDblast — How do spherical currents change energy transfer on a contracting shell?"
+      },
+      {
+        "version": 25140746,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25140746",
+        "title": "HDblast — Can two wavelengths share the energy of a contracting shell?"
+      },
+      {
+        "version": 25138060,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25138060",
+        "title": "HDblast — How much energy do the particles give back after the electric field reverses?"
+      },
+      {
+        "version": 25137494,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25137494",
+        "title": "HDblast — What stops the first electric surge on a contracting shell?"
+      },
+      {
+        "version": 25136221,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25136221",
+        "title": "HDblast — Can a quantum current fit the energy budget of a contracting shell?"
+      },
+      {
+        "version": 25135889,
+        "concept": 17872787,
+        "url": "https://doi.org/10.5281/zenodo.25135889",
+        "title": "Unified Theory of Everything Research Program — Autonomous Energy Transfer and the Conditions for a Bounce"
+      },
+      {
+        "version": 25135974,
+        "concept": 23068055,
+        "url": "https://doi.org/10.5281/zenodo.25135974",
+        "title": "Mutation by Natural Dominance — Does seed weight predict which plant families emerge within a region?"
+      },
+      {
+        "version": 25135595,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25135595",
+        "title": "HDblast — Quantum pair creation and energy return in a finite electric pulse"
+      }
+    ],
+    "concept_inventory": [
+      {
+        "concept": 17088132,
+        "title": "HDblast — When can a contracting shell start expanding?",
+        "versions": [
+          17968738,
+          18048513,
+          18089007,
+          18157426,
+          18158842,
+          18236838,
+          18341882,
+          18406745,
+          18807647,
+          19499967,
+          19747409,
+          20313949,
+          21367209,
+          21998599,
+          22285737,
+          22287013,
+          22347452,
+          23114217,
+          23225288,
+          23228395,
+          23244754,
+          23294979,
+          23335485,
+          24351089,
+          24351909,
+          24352252,
+          24352632,
+          24353248,
+          24353557,
+          24354293,
+          24354840,
+          24355584,
+          24355836,
+          24356257,
+          24356734,
+          24356875,
+          24357251,
+          24357388,
+          24358059,
+          24360096,
+          24361277,
+          24374531,
+          24375564,
+          24376497,
+          24377289,
+          24378057,
+          24378925,
+          24379598,
+          24380589,
+          24381850,
+          24382645,
+          24383815,
+          24385102,
+          24386416,
+          24387565,
+          24405438,
+          24406309,
+          24407401,
+          24407984,
+          24408924,
+          24409605,
+          24415138,
+          24423944,
+          24424913,
+          24426913,
+          24427724,
+          24429546,
+          24639135,
+          24738907,
+          24740500,
+          24754450,
+          24758091,
+          24761091,
+          24761858,
+          24762630,
+          24770231,
+          24787742,
+          24797763,
+          24816790,
+          24830916,
+          24840988,
+          24842019,
+          24844189,
+          24845501,
+          25040388,
+          25061640,
+          25109597,
+          25110042,
+          25110959,
+          25112620,
+          25113503,
+          25114652,
+          25128437,
+          25130128,
+          25132061,
+          25134675,
+          25135595,
+          25136221,
+          25137494,
+          25138060,
+          25140746,
+          25141685,
+          25142899,
+          25144818,
+          25149814,
+          25150904,
+          25160852
+        ]
+      },
+      {
+        "concept": 17872787,
+        "title": "Unified Theory of Everything Research Program — Autonomous Energy Transfer and the Conditions for a Bounce",
+        "versions": [
+          17872788,
+          17925419,
+          18050020,
+          18165756,
+          18509529,
+          20241403,
+          22319172,
+          25113144,
+          25113578,
+          25114856,
+          25115404,
+          25128071,
+          25135184,
+          25135889
+        ]
+      },
+      {
+        "concept": 23068055,
+        "title": "Mutation by Natural Dominance — Does seed weight predict which plant families emerge within a region?",
+        "versions": [
+          23068056,
+          23075312,
+          23113326,
+          23219776,
+          23970140,
+          24356344,
+          24356808,
+          24377555,
+          24377898,
+          24378187,
+          24379400,
+          24382132,
+          24409045,
+          24427132,
+          24427842,
+          24429958,
+          25115096,
+          25135424,
+          25135974
+        ]
+      },
+      {
+        "concept": 22922927,
+        "title": "HDBLAST: Scalar Junction Consistency and a Corrected Static de Sitter Branch",
+        "versions": [
+          22922928,
+          23111008
+        ]
+      },
+      {
+        "concept": 17335714,
+        "title": "Theory of Mutation by Natural Dominance (TMD) — v2.6.5: portable campaign execution and stricter result acceptance",
+        "versions": [
+          17934374,
+          18133653,
+          18166188,
+          18501085,
+          20186340,
+          22398093
+        ]
+      },
+      {
+        "concept": 18193771,
+        "title": "AntiMatter: Wilson-Line and Cosmology Audit - Efficiency-Dependent Energy Bounds and Reproducibility (v1.23.1)",
+        "versions": [
+          18193772,
+          18489895,
+          20186901,
+          22400470
+        ]
+      },
+      {
+        "concept": 18135951,
+        "title": "DMDE Triplepoint + CosmoGate: Five-Channel Weak-Rate Closure and Frozen-Pair Differential-Response Design (v0.9.20)",
+        "versions": [
+          18135952,
+          18165708,
+          18613652,
+          20187862,
+          22399940
+        ]
+      },
+      {
+        "concept": 18050128,
+        "title": "Quantized Horizon Response (HRF): Composite-Alternative Separation and Fixed-Conditioning GW250114 Replay - v5.3",
+        "versions": [
+          18050129,
+          18103077,
+          18166094,
+          18806067,
+          20192925,
+          22400638
+        ]
+      },
+      {
+        "concept": 17726159,
+        "title": "Einstein Audit for Faster-Than-Light Hidden Sectors (FTL-only): A2 Strict Protocol Freeze and Provider-Return Gate",
+        "versions": [
+          18499411,
+          20218030
+        ]
+      }
+    ],
+    "name_only_matches": [
+      17872788,
+      17925419,
+      17934374,
+      17968738,
+      18048513,
+      18050020,
+      18050129,
+      18089007,
+      18103077,
+      18157426
+    ]
+  }
+}
