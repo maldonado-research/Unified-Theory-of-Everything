@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.13-candidate.32 — Finite response times and the conditions for a bounce
+
+The [response study](checkpoint_2026_12_13/response/00_READ_FIRST.md) distinguishes a slow sensor from a slow force, charges energy for tracking error and derives a pressure limit on the time spent at rest. It gives an interval in which all mixtures clear the crest yet none bounce. The separate thermal example concerns an externally driven rotation. Twelve new checks bring the full count to 187.
+
 ## TOE-GitHub-2026.12.12-candidate.31 — Autonomous energy transfer and the conditions for a bounce
 
 A density trigger and a field-dependent coupling replace the scheduled release on the homogeneous shell. The [analysis](checkpoint_2026_12_12/autonomous/00_READ_FIRST.md) derives capture and turn bounds, tests small displacements, and identifies restrictions from pressure, first light and spatial propagation. Ten additional checks bring the full count to 175.

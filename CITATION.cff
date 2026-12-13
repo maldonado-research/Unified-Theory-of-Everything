@@ -1,18 +1,19 @@
 cff-version: 1.2.0
-message: "Cite the 12 December 2026 research edition archived on Zenodo. The conclusions depend on the specified homogeneous material law."
+message: "Cite the 13 December 2026 research edition archived on Zenodo. The conclusions depend on the specified homogeneous material law."
 type: software
-title: "Unified Theory of Everything Research Program — Autonomous Energy Transfer and the Conditions for a Bounce"
+title: "Unified Theory of Everything Research Program — Finite Response Times and the Conditions for a Bounce"
 authors:
   - family-names: Maldonado
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0009-3937-6527"
-version: "TOE-GitHub-2026.12.12-candidate.31"
-doi: "10.5281/zenodo.25135889"
-date-released: "2026-12-12"
+version: "TOE-GitHub-2026.12.13-candidate.32"
+doi: "10.5281/zenodo.25163715"
+date-released: "2026-12-13"
 url: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 repository-code: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 license: CC-BY-4.0
 keywords:
+  - finite response time
   - autonomous energy transfer
   - coherent capture
   - energy transfer

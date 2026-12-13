@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-13",
+  "scope": "Finite response, control, thermal noise and the cost of a prescribed rotation. Selective relevance and passage review only.",
+  "index": "Firecrawl research_search_papers",
+  "method": "Separate natural-language queries, ranked by default relevance. Dates in from/to apply to creation or update. IDs are primaryId strings, in returned order. Some sources were retrieved directly. The versioned PDF hashes record a short list retrieved for selective examination, including works not cited. Cond-mat/0701554 was located by citation tracing.",
+  "entry_count": 260,
+  "distinct_identifiers": 197,
+  "queries": [
+    {
+      "query": "Nonlocal dissipation finite relaxation time and memory kernels for inflaton scalar coupled to thermal radiation bath beyond Markovian approximation warm inflation",
+      "k": 10,
+      "returned": [
+        "arxiv:2603.11629",
+        "arxiv:1604.08838",
+        "arxiv:2108.00254",
+        "arxiv:2306.16190",
+        "arxiv:1209.0712",
+        "arxiv:gr-qc/9208005",
+        "arxiv:1907.13410",
+        "arxiv:1509.07604",
+        "arxiv:1207.0445",
+        "arxiv:2102.09913"
+      ]
+    },
+    {
+      "query": "Can a local friction term describe the dynamical damping of a relativistic scalar field interacting with other particles nonlocal equation of motion",
+      "k": 10,
+      "returned": [
+        "arxiv:hep-ph/0411130",
+        "arxiv:2108.00254",
+        "arxiv:1412.5489",
+        "arxiv:hep-ph/9408214",
+        "arxiv:2205.14166",
+        "arxiv:hep-ph/0209345",
+        "arxiv:1708.04865",
+        "arxiv:0706.2793",
+        "pmcid:PMC6494902",
+        "arxiv:2409.16076"
+      ]
+    },
+    {
+      "query": "Warm inflation non-Markovian finite relaxation transport coefficients memory dissipation Langevin fluctuation-dissipation relations",
+      "k": 10,
+      "returned": [
+        "arxiv:2603.11629",
+        "arxiv:2102.09913",
+        "pmid:15697672",
+        "arxiv:1008.1929",
+        "arxiv:0808.1855",
+        "arxiv:2306.16190",
+        "pmcid:PMC13114862",
+        "arxiv:0907.2791",
+        "arxiv:1808.07679",
+        "arxiv:0805.1852"
+      ]
+    },
+    {
+      "query": "Cosmology real time scalar field dissipation retarded correlators adiabatic limit relaxation time scale radiation plasma",
+      "k": 10,
+      "returned": [
+        "arxiv:1412.5489",
+        "arxiv:2102.09913",
+        "arxiv:2202.08218",
+        "arxiv:1904.12343",
+        "arxiv:2108.00254",
+        "arxiv:1008.1929",
+        "arxiv:2407.17074",
+        "arxiv:1808.02539",
+        "arxiv:hep-ph/0406072",
+        "arxiv:2611.13080"
+      ]
+    },
+    {
+      "query": "Relativistic hydrodynamics transient scalar relaxation variable equation entropy current causality slow nonhydrodynamic modes Hydro+",
+      "k": 10,
+      "returned": [
+        "arxiv:1712.10305",
+        "arxiv:2004.02719",
+        "pmid:34477404",
+        "pmid:37450822",
+        "arxiv:2108.01114",
+        "arxiv:2606.00649",
+        "arxiv:2610.02416",
+        "arxiv:2207.14778",
+        "arxiv:1908.08539",
+        "arxiv:2607.05639"
+      ]
+    },
+    {
+      "query": "Stability and causality of relativistic hydrodynamics with memory kernels and relaxation Maxwell-Cattaneo constitutive relations",
+      "k": 10,
+      "returned": [
+        "arxiv:2309.00511",
+        "pmcid:PMC13804401",
+        "arxiv:0907.3906",
+        "arxiv:1009.4643",
+        "arxiv:1104.0858",
+        "arxiv:1406.3666",
+        "arxiv:2202.08685",
+        "arxiv:2209.09265",
+        "arxiv:0807.3120",
+        "arxiv:2405.03105"
+      ]
+    },
+    {
+      "query": "Constraints on relaxation time Israel Stewart thermodynamic stability passive transport response relativistic fluids causality",
+      "k": 10,
+      "returned": [
+        "pmid:34152165",
+        "pmid:9955403",
+        "arxiv:2007.05431",
+        "pmcid:PMC10969289",
+        "arxiv:1010.4359",
+        "arxiv:0907.3906",
+        "arxiv:2508.19310",
+        "arxiv:2607.05639",
+        "pmcid:PMC13804401",
+        "arxiv:2403.04711"
+      ]
+    },
+    {
+      "query": "Prony exponential kernel auxiliary Ornstein Uhlenbeck dynamics generalized Langevin fluctuation dissipation extended system",
+      "k": 10,
+      "returned": [
+        "pmcid:PMC11120160",
+        "arxiv:2101.02657",
+        "pmid:40954742",
+        "pmid:23901960",
+        "arxiv:2109.07879",
+        "arxiv:1606.02596",
+        "arxiv:2005.13462",
+        "pmid:37548303",
+        "arxiv:1802.09848",
+        "arxiv:1905.10397"
+      ]
+    },
+    {
+      "query": "Exponential time memory friction damping kernel harmonic bath energy cyclic work passivity generalized Langevin kernel thermodynamic consistency",
+      "k": 10,
+      "returned": [
+        "pmid:40899935",
+        "pmcid:PMC12431924",
+        "pmid:38441269",
+        "pmcid:PMC7512616",
+        "pmid:40411044",
+        "pmid:33099707",
+        "arxiv:1312.4903",
+        "pmcid:PMC8154603",
+        "arxiv:2302.01280",
+        "arxiv:2410.08424"
+      ]
+    },
+    {
+      "query": "Stochastic thermodynamics autonomous control sensing energy dissipation speed accuracy constraints thermal noise measurement",
+      "k": 10,
+      "returned": [
+        "arxiv:1205.4176",
+        "arxiv:2002.10567",
+        "arxiv:1610.07960",
+        "pmcid:PMC13067933",
+        "arxiv:2409.12595",
+        "arxiv:2409.08606",
+        "pmcid:PMC12696107",
+        "arxiv:2604.26601",
+        "arxiv:1408.5128",
+        "arxiv:1206.2479"
+      ]
+    },
+    {
+      "query": "Thermodynamic cost relation response time autonomous biochemical sensors energy speed accuracy information dissipation",
+      "k": 10,
+      "returned": [
+        "pmcid:PMC4263364",
+        "arxiv:1502.05944",
+        "arxiv:1610.07960",
+        "arxiv:2002.10567",
+        "pmcid:PMC3378065",
+        "arxiv:2205.15356",
+        "arxiv:1408.5128",
+        "arxiv:2512.04877",
+        "arxiv:1308.1449",
+        "pmcid:PMC3758009"
+      ]
+    },
+    {
+      "query": "Work done by time dependent driving of system bath coupling counterterm generalized Langevin force heat",
+      "k": 10,
+      "returned": [
+        "arxiv:1705.07811",
+        "arxiv:1802.09848",
+        "pmid:21428648",
+        "arxiv:2505.05348",
+        "arxiv:2109.11893",
+        "arxiv:1712.02308",
+        "pmid:40411044",
+        "pmid:41250509",
+        "pmid:39160956",
+        "pmid:39916227"
+      ]
+    },
+    {
+      "query": "Coupling parameter modulated interaction thermodynamic cost non Markovian generalized Langevin dynamics time dependent Hamiltonian bath switching work",
+      "k": 10,
+      "returned": [
+        "pmid:38436445",
+        "arxiv:2109.11510",
+        "pmid:38441269",
+        "arxiv:1602.01340",
+        "pmid:40094234",
+        "pmid:39440758",
+        "arxiv:1703.05098",
+        "arxiv:1802.09848",
+        "arxiv:2607.01811",
+        "arxiv:1705.07811"
+      ]
+    },
+    {
+      "query": "Nonstationary memory kernel generalized Langevin nonlinear coupling state dependent fluctuation dissipation Hamiltonian oscillator bath",
+      "k": 10,
+      "returned": [
+        "arxiv:1802.09848",
+        "pmid:39160956",
+        "pmid:21428648",
+        "arxiv:2201.02457",
+        "pmid:39213577",
+        "pmid:29221405",
+        "pmid:42517474",
+        "arxiv:1706.00658",
+        "arxiv:2107.01111",
+        "arxiv:1108.1156"
+      ]
+    },
+    {
+      "query": "Axion inflaton nonlocal plasma damping scalar effective field theory memory finite dissipation time warm inflation",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "returned": [
+        "arxiv:2608.08345",
+        "arxiv:2611.31600",
+        "arxiv:2603.11629",
+        "arxiv:2601.10145",
+        "arxiv:2509.15125",
+        "arxiv:2609.19284",
+        "arxiv:2603.12856",
+        "arxiv:2601.09784",
+        "arxiv:2601.08221",
+        "arxiv:2604.15194"
+      ]
+    },
+    {
+      "query": "Finite relaxation entropy causality memory kernels relativistic hydrodynamics transient modes beyond Israel Stewart",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "returned": [
+        "pmcid:PMC13804401",
+        "arxiv:2609.35148",
+        "arxiv:2607.05639",
+        "arxiv:2111.05752",
+        "arxiv:2610.31408",
+        "arxiv:2605.21359",
+        "arxiv:2608.13542",
+        "arxiv:2607.15756",
+        "arxiv:2606.31327",
+        "arxiv:2606.00649"
+      ]
+    },
+    {
+      "query": "Gyroscopic forces parameter dependent skew symmetric interconnection port Hamiltonian passivity distributed systems magnetic Lorentz force power preserving Dirac structure",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "returned": [
+        "arxiv:2602.09144",
+        "arxiv:2609.07187",
+        "arxiv:2608.05143",
+        "pmcid:PMC13025555",
+        "arxiv:2609.39948",
+        "pmcid:PMC13605086",
+        "arxiv:2609.00598",
+        "arxiv:2610.11455",
+        "arxiv:2602.00908",
+        "arxiv:2611.06080"
+      ]
+    },
+    {
+      "query": "Relativistic hydrodynamics transient adiabatic causality entropy constraints slow variable variational derivative Israel-Stewart transport coefficients linear response time domain spectral function",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "returned": [
+        "arxiv:2607.05639",
+        "arxiv:2612.02945",
+        "pmcid:PMC13804401",
+        "arxiv:2607.15756",
+        "arxiv:2608.13542",
+        "arxiv:2111.05752",
+        "arxiv:2605.21359",
+        "arxiv:2610.31408",
+        "arxiv:2606.00649",
+        "arxiv:2605.12291"
+      ]
+    },
+    {
+      "query": "Time delayed source damping retarded axion gauge field backreaction oscillations strong backreaction regime inflation scalar instability",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "returned": [
+        "arxiv:2608.29244",
+        "arxiv:2601.08622",
+        "arxiv:2603.02570",
+        "arxiv:2608.02498",
+        "arxiv:2607.22893",
+        "arxiv:2607.28593",
+        "arxiv:2601.09784",
+        "arxiv:2607.23152",
+        "arxiv:2604.15194",
+        "arxiv:2607.20793"
+      ]
+    },
+    {
+      "query": "Warm inflation time delay response gauge fields axion gauge quanta oscillatory instabilities dissipation delayed backreaction",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "returned": [
+        "arxiv:2608.29244",
+        "arxiv:2601.09784",
+        "arxiv:2609.35756",
+        "arxiv:2509.15125",
+        "arxiv:2608.08345",
+        "arxiv:2603.02570",
+        "arxiv:2611.31600",
+        "arxiv:2611.41484",
+        "arxiv:2609.19284",
+        "arxiv:2607.28593"
+      ]
+    },
+    {
+      "query": "Axion-gauge field system energy transfer delayed damping gauge-field thermalization oscillations instability time lag inflation axion equations real time simulations",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "returned": [
+        "arxiv:2601.09784",
+        "arxiv:2608.29244",
+        "arxiv:2601.08221",
+        "arxiv:2608.08345",
+        "arxiv:2604.07256",
+        "arxiv:2607.20793",
+        "arxiv:2607.28593",
+        "arxiv:2603.02570",
+        "arxiv:2608.04990",
+        "arxiv:2606.25171"
+      ]
+    },
+    {
+      "query": "Cosmological scalar plasma weak coupling slow dynamics dissipation microscopic thermalization memory kernel effective potential Higgs damping rate finite temperature plasma",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "returned": [
+        "arxiv:2611.31600",
+        "arxiv:2611.13080",
+        "arxiv:2612.02563",
+        "arxiv:2512.16663",
+        "arxiv:2609.11747",
+        "arxiv:2608.04990",
+        "arxiv:2605.28724",
+        "arxiv:2602.04586",
+        "arxiv:2510.22346",
+        "arxiv:2608.08345"
+      ]
+    },
+    {
+      "query": "Optimal protocols moving harmonic trap minimum work jumps endpoints Schmiedl Seifert overdamped Brownian motion cost stochastic thermodynamics",
+      "k": 10,
+      "returned": [
+        "arxiv:1012.2037",
+        "arxiv:2209.05606",
+        "arxiv:1205.4176",
+        "arxiv:0803.0269",
+        "pmcid:PMC12696107",
+        "arxiv:2603.29804",
+        "pmid:41715751",
+        "arxiv:2501.18613",
+        "pmid:17358574",
+        "pmid:18517576"
+      ]
+    },
+    {
+      "query": "Brownian particle harmonic trap optimal control moving potential linear response quadratic time-integrated displacement constraint minimum work stochastic thermodynamics",
+      "k": 10,
+      "returned": [
+        "pmid:37723713",
+        "arxiv:2501.18613",
+        "arxiv:0803.0269",
+        "pmid:30780256",
+        "pmid:41715751",
+        "arxiv:2209.05606",
+        "pmid:40952215",
+        "arxiv:1012.2037",
+        "arxiv:1208.4553",
+        "arxiv:1205.4176"
+      ]
+    },
+    {
+      "query": "Optimal control variance thermodynamic cost precision classical noisy gate stochastic phase loss control angular diffusion coordinate time integrated Ornstein Uhlenbeck quantum clocks",
+      "k": 10,
+      "returned": [
+        "pmcid:PMC13205295",
+        "arxiv:2609.04957",
+        "arxiv:2602.22651",
+        "pmcid:PMC9741659",
+        "arxiv:2403.00679",
+        "arxiv:2609.00622",
+        "arxiv:2605.04681",
+        "pmcid:PMC12263443",
+        "arxiv:1107.5347",
+        "arxiv:2609.21380"
+      ]
+    },
+    {
+      "query": "Time integrated Ornstein Uhlenbeck phase fluctuations Gaussian dephasing frequency noise Kubo oscillator cosine exponential exact",
+      "k": 10,
+      "returned": [
+        "arxiv:2611.13979",
+        "arxiv:1905.12994",
+        "pmcid:PMC7514344",
+        "arxiv:1010.4330",
+        "arxiv:q-bio/0509036",
+        "pmcid:PMC4703605",
+        "arxiv:0811.4333",
+        "arxiv:1905.10098",
+        "arxiv:cond-mat/0608049",
+        "pmid:18233742"
+      ]
+    }
+  ],
+  "primary_pdfs": [
+    {
+      "version": "0803.0269v2",
+      "pdf": "https://arxiv.org/pdf/0803.0269v2",
+      "sha256": "f2f038a5eaa80ecf3fe12560c6c22efe3e024b6e2c9535f609d6640ad88bdbe4",
+      "cited": false
+    },
+    {
+      "version": "1012.2037v1",
+      "pdf": "https://arxiv.org/pdf/1012.2037v1",
+      "sha256": "f2924c10923b39987563ce92f0de9971eac112f4442bf63d13e2d3b4f7832820",
+      "cited": false
+    },
+    {
+      "version": "1412.5489v2",
+      "pdf": "https://arxiv.org/pdf/1412.5489v2",
+      "sha256": "8bc43e3dac0ac425b0bff948d7e1cd5ccfda99acf5a6bef70f133fb72a3a1028",
+      "cited": false
+    },
+    {
+      "version": "1705.07811v1",
+      "pdf": "https://arxiv.org/pdf/1705.07811v1",
+      "sha256": "faeaac5a9ea37eb47221ebc1bd2ace66b037d38b2e8f132f29ada08fa8bfce0e",
+      "cited": true
+    },
+    {
+      "version": "1712.10305v1",
+      "pdf": "https://arxiv.org/pdf/1712.10305v1",
+      "sha256": "acc37f01c315cfd129d52b0226b26b1402726ab2e8c62f1b0c3dbed8230773fb",
+      "cited": true
+    },
+    {
+      "version": "2102.09913v2",
+      "pdf": "https://arxiv.org/pdf/2102.09913v2",
+      "sha256": "b92be06b1366129340c1328dad6e73349fb77b6278cc1b5a35f03d3ee058c82c",
+      "cited": true
+    },
+    {
+      "version": "2108.00254v1",
+      "pdf": "https://arxiv.org/pdf/2108.00254v1",
+      "sha256": "9762ca62f7c1364b11c068815435125ebca7e09b0452386ebf3b8b0abe6e287f",
+      "cited": false
+    },
+    {
+      "version": "2109.07879v2",
+      "pdf": "https://arxiv.org/pdf/2109.07879v2",
+      "sha256": "f76ec2009878ba97f4764698e3b3cda3346a91f147bd6c54a5c6cf35395c8399",
+      "cited": true
+    },
+    {
+      "version": "2201.02457v3",
+      "pdf": "https://arxiv.org/pdf/2201.02457v3",
+      "sha256": "a540dc8355f03f5cea8aaee6aca12935dfd6dd8c956daeefbdd87e484636125d",
+      "cited": false
+    },
+    {
+      "version": "2209.05606v3",
+      "pdf": "https://arxiv.org/pdf/2209.05606v3",
+      "sha256": "55cf3b4d44748956fe0f0abab4e656826e63444ad487b106b9606543b58cae8a",
+      "cited": false
+    },
+    {
+      "version": "2309.00511v1",
+      "pdf": "https://arxiv.org/pdf/2309.00511v1",
+      "sha256": "199ac3b5cb1fb133c74470d56daf1715f9f7378710407a7d6c68ffa855b219a3",
+      "cited": false
+    },
+    {
+      "version": "2601.09784v2",
+      "pdf": "https://arxiv.org/pdf/2601.09784v2",
+      "sha256": "a2b5b876121ae92f68e8fccc8f5b974304744dab99903cdc23ad5e0de540c900",
+      "cited": false
+    },
+    {
+      "version": "2602.09144v2",
+      "pdf": "https://arxiv.org/pdf/2602.09144v2",
+      "sha256": "ef66337580115f2666caf7ba7b9abc26428e9121f96c599d7ceb3544fbdac29b",
+      "cited": true
+    },
+    {
+      "version": "2603.11629v2",
+      "pdf": "https://arxiv.org/pdf/2603.11629v2",
+      "sha256": "0783ca7b416612ee9953a9e1f8c40b3dd0b69fd900726870ba6d1a753d913f9c",
+      "cited": true
+    },
+    {
+      "version": "2607.05639v2",
+      "pdf": "https://arxiv.org/pdf/2607.05639v2",
+      "sha256": "e8969d902f71a9fd4093f27ef1eeda379f1cc529c629d4f8dc8004260e992638",
+      "cited": false
+    },
+    {
+      "version": "2608.08345v2",
+      "pdf": "https://arxiv.org/pdf/2608.08345v2",
+      "sha256": "25524346d57fc18c1060b80b7ad712d727921885a900c06869ab317afb14a0e9",
+      "cited": false
+    },
+    {
+      "version": "2608.29244v2",
+      "pdf": "https://arxiv.org/pdf/2608.29244v2",
+      "sha256": "caca47a92cb6957a8464681758b4673aaa36140a843241cb4aefbe54b47fea4a",
+      "cited": true
+    },
+    {
+      "version": "2609.35756v1",
+      "pdf": "https://arxiv.org/pdf/2609.35756v1",
+      "sha256": "dcad5d582dfa4cdd9964db44b02653fb3d69dcc445ff075fbe5e6c2c8fe05491",
+      "cited": true
+    },
+    {
+      "version": "2611.31600v1",
+      "pdf": "https://arxiv.org/pdf/2611.31600v1",
+      "sha256": "fd99cbc7a7511faceea10d5c0a99c3441b0b2b137cb085b13e6a68f0095d201f",
+      "cited": false
+    },
+    {
+      "version": "2612.02945v1",
+      "pdf": "https://arxiv.org/pdf/2612.02945v1",
+      "sha256": "b94c5933648b3293b1db390069529fb2d5e18ca9c3694581d56eda216c5cc812",
+      "cited": true
+    },
+    {
+      "version": "cond-mat/0701554v1",
+      "pdf": "https://arxiv.org/pdf/cond-mat/0701554v1",
+      "sha256": "ada4c0f589f90bb1ca84963a4b6711969190452bceed46cb40483d78276b983a",
+      "cited": true
+    },
+    {
+      "version": "hep-ph/0411130v1",
+      "pdf": "https://arxiv.org/pdf/hep-ph/0411130v1",
+      "sha256": "94f3d97b51740b96f3368d689e253fc1b2e247778fe1b07636da0c7028d9ed4f",
+      "cited": false
+    }
+  ]
+}
