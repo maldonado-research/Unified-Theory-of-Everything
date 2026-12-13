@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.13-candidate.33 — Can a reversible reservoir support a bounce?
+
+The [oscillator study](checkpoint_2026_12_13/bath/00_READ_FIRST.md) replaces scalar drag with energy exchange, proves a first turn for a finite internal spectrum and tests a distinct field interpretation with the same homogeneous motion. All six nonzero center cases examined violate the latter model’s material speed limit. Eleven new checks bring the full count to 198.
+
 ## TOE-GitHub-2026.12.13-candidate.32 — Finite response times and the conditions for a bounce
 
 The [response study](checkpoint_2026_12_13/response/00_READ_FIRST.md) distinguishes a slow sensor from a slow force, charges energy for tracking error and derives a pressure limit on the time spent at rest. It gives an interval in which all mixtures clear the crest yet none bounce. The separate thermal example concerns an externally driven rotation. Twelve new checks bring the full count to 187.

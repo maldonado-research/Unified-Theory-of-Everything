@@ -1,0 +1,683 @@
+{
+  "date": "2026-12-13",
+  "scope": "Causal scalar drag, bath realizations, finite spectra, homogeneous coupling and quantum work. Targeted comparison only.",
+  "index": "Firecrawl research_search_papers",
+  "method": "Ranked primaryId values in returned order. Dates restrict creation or update, and sorting defaults to relevance. Counts cover the paper index only. The primary_pdfs list includes direct lookups of earlier sources and a web lookup of arXiv:0803.2808. Hashes are for the versioned PDF bytes. Only selected passages were reviewed.",
+  "entry_count": 270,
+  "distinct_identifiers": 220,
+  "queries": [
+    {
+      "query": "Classical nonlinear coupling state dependent friction generalized Langevin equation Zwanzig shifted harmonic oscillator bath counterterm",
+      "k": 10,
+      "returned": [
+        "pmid:35706310",
+        "arxiv:2202.01922",
+        "pmid:40411044",
+        "pmid:43119915",
+        "pmid:35778101",
+        "arxiv:1108.1156",
+        "arxiv:1802.09848",
+        "pmid:35922348",
+        "arxiv:2606.28426",
+        "arxiv:cond-mat/0612193"
+      ]
+    },
+    {
+      "query": "Quantum Brownian motion Drude Lorentz spectral density exponential damping kernel fluctuation dissipation initial slip",
+      "k": 10,
+      "returned": [
+        "pmcid:PMC7512616",
+        "pmcid:PMC6208383",
+        "arxiv:2006.14637",
+        "pmcid:PMC8700725",
+        "pmcid:PMC9394344",
+        "arxiv:2503.10379",
+        "arxiv:1708.03685",
+        "arxiv:1904.07555",
+        "arxiv:1004.1603",
+        "arxiv:2105.07036"
+      ]
+    },
+    {
+      "query": "finite harmonic oscillator bath discrete spectral density memory kernel recurrence time Caldeira Leggett",
+      "k": 10,
+      "returned": [
+        "arxiv:1211.6042",
+        "pmcid:PMC13602904",
+        "pmcid:PMC6208383",
+        "arxiv:1904.07555",
+        "pmid:22181374",
+        "arxiv:1008.5190",
+        "pmid:15281868",
+        "pmid:30110760",
+        "arxiv:1212.3538",
+        "pmcid:PMC11120583"
+      ]
+    },
+    {
+      "query": "finite mode truncation reservoir discretization bosonic spectral density error bounds recurrence time open systems",
+      "k": 10,
+      "returned": [
+        "pmid:35029429",
+        "arxiv:1504.01531",
+        "arxiv:cond-mat/0407559",
+        "arxiv:2110.06942",
+        "arxiv:2610.29372",
+        "arxiv:2412.13793",
+        "arxiv:1611.03377",
+        "arxiv:1006.4507",
+        "arxiv:2108.10793",
+        "arxiv:2411.08741"
+      ]
+    },
+    {
+      "query": "Inflaton scalar friction retarded kernel harmonic oscillator bath expanding universe energy conservation reheating",
+      "k": 10,
+      "returned": [
+        "arxiv:hep-ph/9704452",
+        "arxiv:2306.16190",
+        "arxiv:hep-th/9405187",
+        "arxiv:1910.07525",
+        "arxiv:2503.19980",
+        "arxiv:hep-ph/9706207",
+        "arxiv:hep-ph/9709267",
+        "arxiv:hep-ph/0701205",
+        "arxiv:1406.6243",
+        "arxiv:hep-ph/9407247"
+      ]
+    },
+    {
+      "query": "charged oscillator coupled scalar field Einstein universe spatially closed radiation reaction compact universe echoes",
+      "k": 10,
+      "returned": [
+        "arxiv:2101.12196",
+        "arxiv:1908.09684",
+        "arxiv:1904.12312",
+        "pmid:10018896",
+        "arxiv:2011.05133",
+        "arxiv:2612.15761",
+        "arxiv:1307.2383",
+        "arxiv:2506.04550",
+        "arxiv:gr-qc/0505085",
+        "arxiv:1707.03439"
+      ]
+    },
+    {
+      "query": "Hydrodynamic radiation damping scalar field nonlinear dissipative couplings multiplicative noise in inflation",
+      "k": 10,
+      "returned": [
+        "arxiv:2306.16190",
+        "arxiv:1511.06649",
+        "arxiv:1109.4192",
+        "arxiv:2407.17808",
+        "arxiv:1401.1149",
+        "arxiv:2108.00254",
+        "arxiv:gr-qc/9208005",
+        "pmid:10017878",
+        "arxiv:2603.11629",
+        "arxiv:1412.5489"
+      ]
+    },
+    {
+      "query": "Response function nonlocal scalar field damping dissipation rate de Sitter expanding universe fluctuation dissipation relation",
+      "k": 10,
+      "returned": [
+        "arxiv:1412.5489",
+        "pmid:10012936",
+        "arxiv:1305.0229",
+        "arxiv:0807.4238",
+        "arxiv:1912.05358",
+        "arxiv:gr-qc/0102080",
+        "pmid:9959904",
+        "arxiv:1708.00493",
+        "arxiv:hep-ph/9408214",
+        "arxiv:2410.12296"
+      ]
+    },
+    {
+      "query": "Caldeira Leggett nonlinear system bath coupling multiplicative noise oscillator bath nonlocal dissipation function derivative of coupling Hasegawa",
+      "k": 10,
+      "returned": [
+        "arxiv:1108.1156",
+        "arxiv:1203.0770",
+        "pmid:10015735",
+        "arxiv:2510.25133",
+        "arxiv:2605.08021",
+        "arxiv:hep-th/9406024",
+        "arxiv:2612.15550",
+        "arxiv:1706.04706",
+        "arxiv:2307.10795",
+        "arxiv:2509.13856"
+      ]
+    },
+    {
+      "query": "Generalized Langevin equation for space dependent friction nonlinear coordinate coupling harmonic oscillator bath spectral density",
+      "k": 10,
+      "returned": [
+        "pmid:35706310",
+        "arxiv:cond-mat/0612193",
+        "pmid:17280050",
+        "pmid:40411044",
+        "arxiv:hep-th/9406024",
+        "arxiv:2202.01922",
+        "pmid:35778101",
+        "arxiv:1802.09848",
+        "pmid:39160956",
+        "pmid:36397504"
+      ]
+    },
+    {
+      "query": "Cosmological scalar fields expansion random force heat bath memory relativistic generalized Langevin equation conformal time",
+      "k": 10,
+      "returned": [
+        "arxiv:1412.5489",
+        "arxiv:gr-qc/9208005",
+        "arxiv:hep-ph/0406072",
+        "arxiv:gr-qc/9403043",
+        "arxiv:1508.07877",
+        "arxiv:gr-qc/9511078",
+        "arxiv:2401.08530",
+        "pmid:10013470",
+        "arxiv:1609.05548",
+        "arxiv:1603.06206"
+      ]
+    },
+    {
+      "query": "echoes of radiation reaction in multiply connected spatially compact spacetime harmonic oscillator topology",
+      "k": 10,
+      "returned": [
+        "arxiv:gr-qc/9903037",
+        "arxiv:1909.01765",
+        "arxiv:2411.19612",
+        "arxiv:1706.06155",
+        "arxiv:1608.08637",
+        "arxiv:1012.3085",
+        "pmcid:PMC10415272",
+        "arxiv:2309.07290",
+        "arxiv:quant-ph/0507179",
+        "arxiv:1307.2847"
+      ]
+    },
+    {
+      "query": "An exponential memory kernel Drude cutoff Rubin model Brownian oscillator Ohmic spectrum counterterm friction",
+      "k": 10,
+      "returned": [
+        "arxiv:2006.14637",
+        "pmcid:PMC6208383",
+        "pmcid:PMC7512616",
+        "pmid:21218988",
+        "arxiv:1010.4718",
+        "pmid:23249087",
+        "pmcid:PMC8700725",
+        "arxiv:1707.04135",
+        "arxiv:1004.1603",
+        "pmid:33099707"
+      ]
+    },
+    {
+      "query": "Gradient terms in Langevin dynamics collective scalar fields thermal field theory memory kernels nonlocal dissipative terms",
+      "k": 10,
+      "returned": [
+        "arxiv:hep-ph/9408214",
+        "arxiv:hep-ph/0406072",
+        "arxiv:1308.4794",
+        "arxiv:1302.6361",
+        "arxiv:2108.00254",
+        "arxiv:hep-ph/9311278",
+        "arxiv:1209.1827",
+        "arxiv:1304.7249",
+        "arxiv:hep-ph/9304272",
+        "arxiv:0908.3009"
+      ]
+    },
+    {
+      "query": "Dissipative scalar friction effective action warm inflation memory kernel equations fluctuations in a cosmological scalar field background",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "sort": "date_desc",
+      "returned": [
+        "arxiv:2612.08191",
+        "arxiv:2611.35959",
+        "arxiv:2611.31600",
+        "arxiv:2611.27986",
+        "arxiv:2601.22644",
+        "arxiv:2611.26225",
+        "arxiv:2611.15050",
+        "arxiv:2512.21234",
+        "arxiv:2611.07193",
+        "arxiv:2611.06329"
+      ]
+    },
+    {
+      "query": "Recurrence finite baths quantum Brownian motion harmonic bath memory time spectral damping environment discretization",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "sort": "date_desc",
+      "returned": [
+        "arxiv:2612.16345",
+        "arxiv:2612.15891",
+        "arxiv:2612.10645",
+        "arxiv:2611.40503",
+        "arxiv:2610.29372",
+        "arxiv:2610.27167",
+        "arxiv:2610.01521",
+        "arxiv:2609.35484",
+        "arxiv:2609.30000",
+        "arxiv:2609.28318"
+      ]
+    },
+    {
+      "query": "Non-linear couplings Hamiltonian of environment bath multiplicative noise fluctuation dissipation generalized Langevin equations",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "sort": "date_desc",
+      "returned": [
+        "arxiv:2611.31978",
+        "doi:10.64898/2026.11.18.767449",
+        "arxiv:2603.09850",
+        "arxiv:2611.15632",
+        "arxiv:2611.15198",
+        "arxiv:2011.11476",
+        "arxiv:2610.31406",
+        "arxiv:2307.08143",
+        "arxiv:1802.09848",
+        "arxiv:2610.08247"
+      ]
+    },
+    {
+      "query": "Counterterm renormalization Caldeira Leggett interaction energy equilibrium quantum thermodynamics",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "sort": "date_desc",
+      "returned": [
+        "arxiv:2612.14761",
+        "arxiv:2611.15349",
+        "arxiv:2506.02888",
+        "arxiv:2602.09074",
+        "arxiv:2610.21475",
+        "arxiv:2610.08423",
+        "arxiv:2609.25206",
+        "arxiv:2609.18593",
+        "arxiv:2609.15829",
+        "arxiv:2612.15550"
+      ]
+    },
+    {
+      "query": "Drude spectral density dissipation non-Markovian quantum thermal bath",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "sort": "date_desc",
+      "returned": [
+        "arxiv:2612.14560",
+        "arxiv:2612.14679",
+        "arxiv:2612.10645",
+        "pmid:43038141",
+        "arxiv:2512.07378",
+        "pmcid:PMC13679082",
+        "arxiv:1802.09848",
+        "arxiv:2610.01521",
+        "arxiv:2609.28318",
+        "arxiv:2609.14341"
+      ]
+    },
+    {
+      "query": "Spectral density discretization non-Markovian memory mode bath model error bounds finite times",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "sort": "date_desc",
+      "returned": [
+        "arxiv:2612.16345",
+        "arxiv:2612.14303",
+        "arxiv:2612.14560",
+        "arxiv:2612.10645",
+        "arxiv:2611.41678",
+        "arxiv:2611.40503",
+        "pmcid:PMC13803972",
+        "arxiv:2610.29372",
+        "pmcid:PMC13679082",
+        "arxiv:2610.16351"
+      ]
+    },
+    {
+      "query": "Dissipative kernel spectral density scalar field retarded response thermal friction noise density inflation scalar",
+      "k": 10,
+      "from": "2026-01-01",
+      "to": "2026-12-13",
+      "sort": "date_desc",
+      "returned": [
+        "arxiv:2611.35959",
+        "arxiv:2611.31600",
+        "arxiv:2512.21234",
+        "arxiv:2611.13080",
+        "arxiv:2611.07492",
+        "arxiv:2611.07193",
+        "arxiv:2611.06329",
+        "arxiv:2611.00545",
+        "arxiv:2610.40159",
+        "arxiv:2610.39243"
+      ]
+    },
+    {
+      "query": "Einstein static universe closed S3 conformally coupled massless scalar modes spectrum frequencies Casimir energy",
+      "k": 10,
+      "returned": [
+        "arxiv:gr-qc/0106082",
+        "arxiv:2210.06128",
+        "arxiv:hep-th/0510052",
+        "arxiv:0711.4564",
+        "arxiv:gr-qc/0103014",
+        "arxiv:quant-ph/0106045",
+        "arxiv:2612.15761",
+        "arxiv:1110.4504",
+        "arxiv:gr-qc/0605112",
+        "arxiv:hep-th/0404093"
+      ]
+    },
+    {
+      "query": "harmonic oscillator detector Einstein static universe Wightman function null geodesics echoes periodic conformal vacuum scalar field closed Robertson Walker",
+      "k": 10,
+      "returned": [
+        "arxiv:1905.10554",
+        "arxiv:2111.12724",
+        "arxiv:1408.3420",
+        "arxiv:1407.3907",
+        "arxiv:1003.3630",
+        "arxiv:0705.4372",
+        "arxiv:2202.04084",
+        "arxiv:1910.08746",
+        "arxiv:1406.2688",
+        "arxiv:2506.04550"
+      ]
+    },
+    {
+      "query": "cosmological backreaction harmonic oscillator memory dissipation field theory expanding conformal bath nonlinear noise",
+      "k": 10,
+      "returned": [
+        "arxiv:gr-qc/9208005",
+        "arxiv:1412.5489",
+        "arxiv:hep-ph/0406072",
+        "arxiv:gr-qc/9511078",
+        "arxiv:gr-qc/9403043",
+        "arxiv:gr-qc/9403054",
+        "arxiv:2506.23193",
+        "pmid:10018626",
+        "arxiv:astro-ph/9312012",
+        "pmid:10012936"
+      ]
+    },
+    {
+      "query": "modeling dissipation using lossless transmission lines harmonic bath quasiperiodic echoes finite recurrence theorem",
+      "k": 10,
+      "returned": [
+        "pmcid:PMC11120583",
+        "pmid:31163883",
+        "pmid:41855669",
+        "pmid:41329054",
+        "arxiv:1211.6042",
+        "arxiv:2111.14436",
+        "arxiv:cond-mat/0406748",
+        "arxiv:2410.21941",
+        "arxiv:1601.00531",
+        "arxiv:1602.00560"
+      ]
+    },
+    {
+      "query": "classical conservative transparent boundary wave propagation impedance memory friction on a semi-infinite string",
+      "k": 10,
+      "returned": [
+        "arxiv:2112.11287",
+        "arxiv:2001.07568",
+        "arxiv:2210.14044",
+        "arxiv:2301.09086",
+        "arxiv:0807.1383",
+        "arxiv:1204.5731",
+        "pmid:20035301",
+        "pmid:40548800",
+        "arxiv:math-ph/0609017",
+        "pmid:22559342"
+      ]
+    },
+    {
+      "query": "Statistics of work performed on a forced quantum oscillator Talkner Burada Hänggi harmonic oscillator erratum",
+      "k": 10,
+      "returned": [
+        "pmid:18763927",
+        "pmid:21599122",
+        "pmid:22587041",
+        "arxiv:0707.2307",
+        "pmid:31962496",
+        "pmid:19113111",
+        "arxiv:0711.3914",
+        "arxiv:cond-mat/0603349",
+        "pmid:30110842",
+        "arxiv:0907.1590"
+      ]
+    }
+  ],
+  "primary_pdfs": [
+    {
+      "version": "0711.4564v2",
+      "pdf": "https://arxiv.org/pdf/0711.4564v2",
+      "sha256": "954b0c8b05da20ecdd3a1e95fa6ed56235e2ab3868d6f325e67c4cb9480d9485",
+      "cited": true,
+      "location": "Equations (11)–(13)",
+      "evidence": "Einstein cylinder scalar spectrum and degeneracy. The homogeneous overlap follows here by orthogonality."
+    },
+    {
+      "version": "0803.2808v1",
+      "pdf": "https://arxiv.org/pdf/0803.2808v1",
+      "sha256": "5ce32e1a36f41c73b5068606ab6295c8e28cffc095b4a61de8230735b725a19c",
+      "cited": true,
+      "location": "Equations (21)–(24) with the 2009 correction",
+      "evidence": "Work cumulants and displacement for a prescribed force. The shell counterterm cancels the corrected shift."
+    },
+    {
+      "version": "1108.1156v2",
+      "pdf": "https://arxiv.org/pdf/1108.1156v2",
+      "sha256": "f7886f3820ba9222ea20b06c513f86eee5e0f2e0767237841d7fd2677b487c0e",
+      "cited": true,
+      "location": "Equations (7)–(12), (17)–(21)",
+      "evidence": "Nonlinear shifted oscillator coupling, two-time derivatives, preparation and memory."
+    },
+    {
+      "version": "1203.0770v6",
+      "pdf": "https://arxiv.org/pdf/1203.0770v6",
+      "sha256": "7ffbe36c0bbb974dc40e70b1fa503bd9d2b45d300e73bc0aa68470d1df68450d",
+      "cited": false
+    },
+    {
+      "version": "1211.6042v1",
+      "pdf": "https://arxiv.org/pdf/1211.6042v1",
+      "sha256": "40adafdca6a780a3558abe78c0e09c96bb9d007050c11a5d9245c49846d43213",
+      "cited": true,
+      "location": "Equations (9)–(16)",
+      "evidence": "Recurrence cycles in an equally spaced resonant model."
+    },
+    {
+      "version": "1407.3907v1",
+      "pdf": "https://arxiv.org/pdf/1407.3907v1",
+      "sha256": "ee3cccfc3c3c3476032afa2aa6a1b356e3d993e51a44eb1704947c8dbb2dfac6",
+      "cited": false
+    },
+    {
+      "version": "1412.5489v2",
+      "pdf": "https://arxiv.org/pdf/1412.5489v2",
+      "sha256": "8bc43e3dac0ac425b0bff948d7e1cd5ccfda99acf5a6bef70f133fb72a3a1028",
+      "cited": false
+    },
+    {
+      "version": "1504.01531v1",
+      "pdf": "https://arxiv.org/pdf/1504.01531v1",
+      "sha256": "fda4f1af426d31573f59203a4d670071ab4c9f8e3a4d1418721d66955e2cc407",
+      "cited": false
+    },
+    {
+      "version": "1705.07811v1",
+      "pdf": "https://arxiv.org/pdf/1705.07811v1",
+      "sha256": "faeaac5a9ea37eb47221ebc1bd2ace66b037d38b2e8f132f29ada08fa8bfce0e",
+      "cited": false
+    },
+    {
+      "version": "1707.04135v2",
+      "pdf": "https://arxiv.org/pdf/1707.04135v2",
+      "sha256": "ce7d77f3cc7860c3c9b466f8d350696621e681922439ba2a8d09aacb8f84e458",
+      "cited": true,
+      "location": "Equations (II.26), (II.28), (B.10)",
+      "evidence": "Drude spectral function and quantum noise correlator."
+    },
+    {
+      "version": "2006.14637v2",
+      "pdf": "https://arxiv.org/pdf/2006.14637v2",
+      "sha256": "1ac837936c0243eea28fd7c159b70659996c905a0887a943e40de68ba993355f",
+      "cited": true,
+      "location": "Equations (20)–(21)",
+      "evidence": "Continuum elastic bath, Drude response and Ohmic limit."
+    },
+    {
+      "version": "2102.09913v2",
+      "pdf": "https://arxiv.org/pdf/2102.09913v2",
+      "sha256": "b92be06b1366129340c1328dad6e73349fb77b6278cc1b5a35f03d3ee058c82c",
+      "cited": true,
+      "location": "Equations (3.5)–(3.7), (3.17)–(3.19)",
+      "evidence": "Thermal retarded response, counterterms and low-frequency friction."
+    },
+    {
+      "version": "2108.00254v1",
+      "pdf": "https://arxiv.org/pdf/2108.00254v1",
+      "sha256": "9762ca62f7c1364b11c068815435125ebca7e09b0452386ebf3b8b0abe6e287f",
+      "cited": false
+    },
+    {
+      "version": "2202.01922v1",
+      "pdf": "https://arxiv.org/pdf/2202.01922v1",
+      "sha256": "975e6cdbf14416160a5c376ea069620f99a15737f8ba573882996be4d0947a37",
+      "cited": false
+    },
+    {
+      "version": "2410.21941v2",
+      "pdf": "https://arxiv.org/pdf/2410.21941v2",
+      "sha256": "ddd466d6c6887d15220705bb5b6facea68689887eaaaad86d8fcd5cbdc7acef7",
+      "cited": false
+    },
+    {
+      "version": "2601.22644v2",
+      "pdf": "https://arxiv.org/pdf/2601.22644v2",
+      "sha256": "2c3ba0ff48b676835947c2436cb37d23fb3e356af8bd152c254d02a6be1aee94",
+      "cited": false
+    },
+    {
+      "version": "2610.29372v1",
+      "pdf": "https://arxiv.org/pdf/2610.29372v1",
+      "sha256": "5db7a914ff125e75253463e689d9c0410d97b94c1627fd4cd45bf85995a1fa48",
+      "cited": true,
+      "location": "Theorems 2–3",
+      "evidence": "Finite-time bounds for Gaussian correlations and rank truncation under boundedness assumptions."
+    },
+    {
+      "version": "2611.27986v1",
+      "pdf": "https://arxiv.org/pdf/2611.27986v1",
+      "sha256": "caf326e45166307897a1ade63bc3ad79d64aad45f6db5ed7f0f3d558c78b66bb",
+      "cited": false
+    },
+    {
+      "version": "2611.35959v1",
+      "pdf": "https://arxiv.org/pdf/2611.35959v1",
+      "sha256": "15f1c9ceae209ddbe9b43324f4d3b8bb049670abe08ff379fe6e3fdd631fef2a",
+      "cited": true,
+      "location": "Section 2.3",
+      "evidence": "Thermodynamic constraints in a warm-inflation effective theory."
+    },
+    {
+      "version": "2612.08191v1",
+      "pdf": "https://arxiv.org/pdf/2612.08191v1",
+      "sha256": "a944e2deaf344a0f4191dbbf0594c26eac04dabfc13296202209f64075ec2d03",
+      "cited": false
+    },
+    {
+      "version": "2612.10645v1",
+      "pdf": "https://arxiv.org/pdf/2612.10645v1",
+      "sha256": "7922a0e33125a9fc678a651bf6d1d7d18814a630d53c1063892cd6f8b2f2541f",
+      "cited": false
+    },
+    {
+      "version": "2612.14761v1",
+      "pdf": "https://arxiv.org/pdf/2612.14761v1",
+      "sha256": "9c4b57e077fdf052ba8934da85329e88f639b6b6340876d49c62c64c8361a6d9",
+      "cited": true,
+      "location": "Equations (108)–(112)",
+      "evidence": "Quadratic matching choices and initial force around Minkowski space."
+    },
+    {
+      "version": "2612.16345v1",
+      "pdf": "https://arxiv.org/pdf/2612.16345v1",
+      "sha256": "d75e29b12b9169885e3efe95aaade64428c305c076ba7735a56d0fcf8f47fae6",
+      "cited": false
+    },
+    {
+      "version": "gr-qc/0106082v1",
+      "pdf": "https://arxiv.org/pdf/gr-qc/0106082v1",
+      "sha256": "946574bc7a4e4ce12adac62d4396837b82ede5c381282fe0bcd9abaf06ea2f5d",
+      "cited": false
+    },
+    {
+      "version": "gr-qc/9208005v1",
+      "pdf": "https://arxiv.org/pdf/gr-qc/9208005v1",
+      "sha256": "96a5f94f4c3cc90784e2b32514f3d1615e0ee1265045f532f9ac0924967f6a8d",
+      "cited": false
+    },
+    {
+      "version": "gr-qc/9903037v2",
+      "pdf": "https://arxiv.org/pdf/gr-qc/9903037v2",
+      "sha256": "1a23da49ea00bd6f06d66f49291973aeef0c6e5a602320ac308c67fc68642ad6",
+      "cited": false
+    },
+    {
+      "version": "hep-th/0510052v1",
+      "pdf": "https://arxiv.org/pdf/hep-th/0510052v1",
+      "sha256": "e36377b50d8d9a22f4b42417835fd534f51d67d59a06c6fae44a5841ad1dbcf2",
+      "cited": false
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "\"Statistics of work performed on a forced quantum oscillator\" erratum arxiv",
+      "limit": 8,
+      "returned": [
+        "https://arxiv.org/abs/0803.2808",
+        "https://link.aps.org/doi/10.1103/PhysRevE.78.011115",
+        "https://arxiv.org/html/1701.07603v3",
+        "https://www.physik.uni-augsburg.de/theo1/hanggi/Papers/507.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/18763927/",
+        "https://arxiv.org/html/1409.0739v2",
+        "https://arxiv.org/pdf/1708.05113",
+        "https://www.researchgate.net/profile/Peter-Talkner"
+      ]
+    },
+    {
+      "query": "\"Erratum: Statistics of work performed on a forced quantum oscillator\" Talkner 2009",
+      "limit": 8,
+      "returned": [
+        "https://link.aps.org/doi/10.1103/PhysRevE.78.011115",
+        "https://www.physik.uni-augsburg.de/theo1/hanggi/Papers/507.pdf",
+        "https://scispace.com/pdf/erratum-statistics-of-work-performed-on-a-forced-quantum-4ugejy0m4u.pdf",
+        "https://arxiv.org/html/1003.1052v1",
+        "https://www.researchgate.net/profile/Peter-Talkner",
+        "https://www.ae-info.org/attach/User/Hanggi_Peter/hanggi_peter_publications.pdf",
+        "https://iopscience.iop.org/article/10.1088/1367-2630/18/2/023007/pdf",
+        "https://www.physik.uni-augsburg.de/theo1/hanggi/publikationen/html/mechanics.shtml"
+      ]
+    }
+  ],
+  "erratum": {
+    "doi": "10.1103/PhysRevE.79.039902",
+    "original_doi": "10.1103/PhysRevE.78.011115",
+    "text_checked_at": "https://scispace.com/pdf/erratum-statistics-of-work-performed-on-a-forced-quantum-4ugejy0m4u.pdf",
+    "evidence": "Equation (B9) and the final force squared term in (21), (23) and related equations change sign. The variance (24) is unaffected."
+  }
+}

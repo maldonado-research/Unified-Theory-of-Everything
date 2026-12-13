@@ -96,3 +96,7 @@ The [local receiver](../checkpoint_2026_12_12/autonomous/MODEL.md) assumes insta
 ## Derive the response from a physical medium
 
 The [finite response study](../checkpoint_2026_12_13/response/00_READ_FIRST.md) leaves open which response times, amplitudes and damping rates one microscopic bath can supply together. Derive the retarded response and noise from the same constituents, check the work bound, then test perturbations on a dynamical metric. Enclose the numerical sensor split with verified integration before inferring a boundary in the space of inputs.
+
+## Couple the spatial test to gravity
+
+The [conformal field example](../checkpoint_2026_12_13/bath/FIELD.md) demonstrates why matching a homogeneous force does not suffice. Derive the constrained perturbation equations for the internal oscillators, bending and the metric with explicit bulk boundary conditions. Test kinetic signs and growing modes through the minimum. Separately test sensitivity to initial oscillator excitations and late recurrences.
