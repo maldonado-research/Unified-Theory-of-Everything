@@ -252,3 +252,7 @@ The [local trigger](../checkpoint_2026_12_12/autonomous/00_READ_FIRST.md) remove
 ## Finite response times
 
 The [response study](../checkpoint_2026_12_13/response/00_READ_FIRST.md) establishes a first turn with a fast material response whose tracking errors carry energy and generate heat. When only the sensor is delayed, all mixtures clear the crest yet none bounce over a specified range. A separate numerical example splits the outcomes by incident mixture. The assumptions still include instantaneous capture and an imposed damping law.
+
+## A reservoir that returns energy
+
+The [oscillator calculation](../checkpoint_2026_12_13/bath/00_READ_FIRST.md) establishes a first turn for all specified launch angles with a finite reversible scalar reservoir. An independent conformal wave with the same homogeneous one-mode evolution fails a local speed test on the sampled center histories. The internal material model passes that particular test at positive enthalpy. Perturbations including gravity remain open.

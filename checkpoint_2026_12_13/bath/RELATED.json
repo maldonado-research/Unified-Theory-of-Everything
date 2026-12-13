@@ -1,0 +1,489 @@
+{
+  "scope": "Public main-branch snapshots and selected HDblast sources. The other four public heads matched the preceding review. No external interval computation was rerun.",
+  "retrieved_utc_date": "2026-12-13",
+  "baseline": "https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/8b58ab6441a969ed65366b24c33c1abad835b7e5/checkpoint_2026_12_13/response/RELATED.json",
+  "baseline_sha256": "8ff9321447b7110154e1e5dd043448d01961f9f2a5cfaafcb1ea9e53449cd360",
+  "repositories": {
+    "AntiMatter": "https://github.com/maldonado-research/AntiMatter/tree/69c01f5e3fb6567933383cbaca8b1760371c34d8",
+    "HDblast": "https://github.com/maldonado-research/HDblast/tree/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c",
+    "black-holes-hrf": "https://github.com/maldonado-research/black-holes-hrf/tree/503c25f849cb7a837d96a281ba1780f99b6be7e2",
+    "dmde-research": "https://github.com/maldonado-research/dmde-research/tree/34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+    "faster-than-light": "https://github.com/maldonado-research/faster-than-light/tree/65c0e6b0ac60f20e43e3992584d73d27d77b13c3"
+  },
+  "doi": "10.5281/zenodo.25163479",
+  "site": {
+    "url": "https://maldonado-research.github.io/HDblast/",
+    "sha256": "bc0dedc3986bcda3396d8d25cab8dc46e5f3b51f3fecb4375ae885a59dbb9656"
+  },
+  "hdblast": {
+    "research/HDBLAST_FINITE_CHANNEL_20261213/README.md": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/README.md",
+      "sha256": "56e6460fad26127577f4616cfb37f7cf1ad65bbb048310066f3a3bf460b01a76"
+    },
+    "research/HDBLAST_FINITE_CHANNEL_20261213/channel.md": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/channel.md",
+      "sha256": "150df44d499bb666c4585e24bdefa73bc640e860ea24739ab30ee23bd9c1424e"
+    },
+    "research/HDBLAST_FINITE_CHANNEL_20261213/context.md": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/context.md",
+      "sha256": "3ffd7b63314ff1accf0b428887506b39248acf496f62bbb121910b708e2923fa"
+    },
+    "research/HDBLAST_FINITE_CHANNEL_20261213/cutoff.md": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/cutoff.md",
+      "sha256": "6cbe42b88f84a8b62c3825befd451ea1b9adb3d0e1bb8b46d48bf9326e11dbf4"
+    },
+    "research/HDBLAST_FINITE_CHANNEL_20261213/enclosures.md": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/enclosures.md",
+      "sha256": "c0ecc599cb26ea0d0d061de8277c260516eff54856ff3f098caaf9bad5a9e13f"
+    },
+    "research/HDBLAST_FINITE_CHANNEL_20261213/events.csv": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/events.csv",
+      "sha256": "118e43ca1b62f224047f6eaa129603cd49c12f85505c1d50f6586860d1ad8c30"
+    },
+    "research/HDBLAST_FINITE_CHANNEL_20261213/line.md": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/line.md",
+      "sha256": "f578a5e3bc42c36e905640a5cb6566f42463e1cc41b19d72d9b9728879cff543"
+    },
+    "research/HDBLAST_FINITE_CHANNEL_20261213/modes.py": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/modes.py",
+      "sha256": "95f55f340a3869cf9d38be3375cfdea8c44e3bb05ad4634ad9905a6cba36bd2d"
+    },
+    "research/HDBLAST_FINITE_CHANNEL_20261213/signature.md": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/signature.md",
+      "sha256": "1b1442e01c7644fe49fb4e8c2bdb7c9c0d7b4e6e31b0e1930e2545b44322a020"
+    },
+    "research/HDBLAST_FINITE_CHANNEL_20261213/snapshots.csv": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/snapshots.csv",
+      "sha256": "2967f1b90f6b0856454d73f7da4ccb8fcf6b9ac08bd68cd735fe4794ad6f5a11"
+    },
+    "research/HDBLAST_FINITE_CHANNEL_20261213/strain.md": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/research/HDBLAST_FINITE_CHANNEL_20261213/strain.md",
+      "sha256": "b04f3f1624580fef862ec6902a4132cdc8a9e8a8a34350d97d00eda63dc7f836"
+    },
+    "site/index.html": {
+      "url": "https://github.com/maldonado-research/HDblast/blob/4007a7371ce9f761177281ea1f18c2a2ce7cbb3c/site/index.html",
+      "sha256": "bc0dedc3986bcda3396d8d25cab8dc46e5f3b51f3fecb4375ae885a59dbb9656"
+    }
+  },
+  "excerpt": "Join events.csv to snapshots.csv on (test, case, channel) at s=0.25 and retain the fixed and free short channels. D is the conformal round trip, z the impedance and s_min the lower endpoint of the event window. E and phi are at s=0.25.",
+  "events": 48,
+  "samples": 240,
+  "short_channel_rows": [
+    {
+      "test": "gentle",
+      "case": "0-16384",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "0.999",
+      "z_max": "1.001",
+      "s_min": "3.600463",
+      "outcome": "turn",
+      "phi_min": "0.004867",
+      "E_min": "0.000179",
+      "E_max": "0.000180"
+    },
+    {
+      "test": "gentle",
+      "case": "0-8192",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "0.999",
+      "z_max": "1.001",
+      "s_min": "3.596069",
+      "outcome": "turn",
+      "phi_min": "0.004866",
+      "E_min": "0.000179",
+      "E_max": "0.000181"
+    },
+    {
+      "test": "gentle",
+      "case": "1-16384",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "0.999",
+      "z_max": "1.001",
+      "s_min": "3.603392",
+      "outcome": "turn",
+      "phi_min": "0.004464",
+      "E_min": "0.000166",
+      "E_max": "0.000168"
+    },
+    {
+      "test": "gentle",
+      "case": "1-8192",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "0.999",
+      "z_max": "1.001",
+      "s_min": "3.599242",
+      "outcome": "turn",
+      "phi_min": "0.004463",
+      "E_min": "0.000166",
+      "E_max": "0.000168"
+    },
+    {
+      "test": "gentle",
+      "case": "0-16384",
+      "channel": "free",
+      "D": "2",
+      "z_min": "0.999",
+      "z_max": "1.001",
+      "s_min": "8.264037",
+      "outcome": "blocked",
+      "phi_min": "0.004867",
+      "E_min": "0.000179",
+      "E_max": "0.000180"
+    },
+    {
+      "test": "gentle",
+      "case": "0-8192",
+      "channel": "free",
+      "D": "2",
+      "z_min": "0.999",
+      "z_max": "1.001",
+      "s_min": "8.286742",
+      "outcome": "blocked",
+      "phi_min": "0.004866",
+      "E_min": "0.000179",
+      "E_max": "0.000181"
+    },
+    {
+      "test": "gentle",
+      "case": "1-16384",
+      "channel": "free",
+      "D": "2",
+      "z_min": "0.999",
+      "z_max": "1.001",
+      "s_min": "8.635863",
+      "outcome": "blocked",
+      "phi_min": "0.004464",
+      "E_min": "0.000166",
+      "E_max": "0.000168"
+    },
+    {
+      "test": "gentle",
+      "case": "1-8192",
+      "channel": "free",
+      "D": "2",
+      "z_min": "0.999",
+      "z_max": "1.001",
+      "s_min": "8.659789",
+      "outcome": "blocked",
+      "phi_min": "0.004463",
+      "E_min": "0.000166",
+      "E_max": "0.000168"
+    },
+    {
+      "test": "steeper",
+      "case": "0-16384",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "0.99",
+      "z_max": "1.01",
+      "s_min": "4.438842",
+      "outcome": "turn",
+      "phi_min": "0.004955",
+      "E_min": "0.000180",
+      "E_max": "0.000187"
+    },
+    {
+      "test": "steeper",
+      "case": "0-8192",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "0.99",
+      "z_max": "1.01",
+      "s_min": "4.431762",
+      "outcome": "turn",
+      "phi_min": "0.004953",
+      "E_min": "0.000180",
+      "E_max": "0.000187"
+    },
+    {
+      "test": "steeper",
+      "case": "1-16384",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "0.99",
+      "z_max": "1.01",
+      "s_min": "4.410277",
+      "outcome": "turn",
+      "phi_min": "0.004548",
+      "E_min": "0.000167",
+      "E_max": "0.000174"
+    },
+    {
+      "test": "steeper",
+      "case": "1-8192",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "0.99",
+      "z_max": "1.01",
+      "s_min": "4.403197",
+      "outcome": "turn",
+      "phi_min": "0.004547",
+      "E_min": "0.000167",
+      "E_max": "0.000174"
+    },
+    {
+      "test": "steeper",
+      "case": "0-16384",
+      "channel": "free",
+      "D": "2",
+      "z_min": "0.99",
+      "z_max": "1.01",
+      "s_min": "4.897826",
+      "outcome": "blocked",
+      "phi_min": "0.004955",
+      "E_min": "0.000180",
+      "E_max": "0.000187"
+    },
+    {
+      "test": "steeper",
+      "case": "0-8192",
+      "channel": "free",
+      "D": "2",
+      "z_min": "0.99",
+      "z_max": "1.01",
+      "s_min": "4.904906",
+      "outcome": "blocked",
+      "phi_min": "0.004953",
+      "E_min": "0.000180",
+      "E_max": "0.000187"
+    },
+    {
+      "test": "steeper",
+      "case": "1-16384",
+      "channel": "free",
+      "D": "2",
+      "z_min": "0.99",
+      "z_max": "1.01",
+      "s_min": "5.038207",
+      "outcome": "blocked",
+      "phi_min": "0.004548",
+      "E_min": "0.000167",
+      "E_max": "0.000174"
+    },
+    {
+      "test": "steeper",
+      "case": "1-8192",
+      "channel": "free",
+      "D": "2",
+      "z_min": "0.99",
+      "z_max": "1.01",
+      "s_min": "5.045531",
+      "outcome": "blocked",
+      "phi_min": "0.004547",
+      "E_min": "0.000167",
+      "E_max": "0.000174"
+    },
+    {
+      "test": "point50",
+      "case": "0-16384",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "3.602172",
+      "outcome": "turn",
+      "phi_min": "0.004870",
+      "E_min": "0.000179",
+      "E_max": "0.000180"
+    },
+    {
+      "test": "point50",
+      "case": "0-8192",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "3.597778",
+      "outcome": "turn",
+      "phi_min": "0.004869",
+      "E_min": "0.000179",
+      "E_max": "0.000180"
+    },
+    {
+      "test": "point50",
+      "case": "1-16384",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "3.605101",
+      "outcome": "turn",
+      "phi_min": "0.004468",
+      "E_min": "0.000166",
+      "E_max": "0.000167"
+    },
+    {
+      "test": "point50",
+      "case": "1-8192",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "3.600707",
+      "outcome": "turn",
+      "phi_min": "0.004466",
+      "E_min": "0.000166",
+      "E_max": "0.000167"
+    },
+    {
+      "test": "point50",
+      "case": "0-16384",
+      "channel": "free",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "8.226195",
+      "outcome": "blocked",
+      "phi_min": "0.004870",
+      "E_min": "0.000179",
+      "E_max": "0.000180"
+    },
+    {
+      "test": "point50",
+      "case": "0-8192",
+      "channel": "free",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "8.248412",
+      "outcome": "blocked",
+      "phi_min": "0.004869",
+      "E_min": "0.000179",
+      "E_max": "0.000180"
+    },
+    {
+      "test": "point50",
+      "case": "1-16384",
+      "channel": "free",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "8.594847",
+      "outcome": "blocked",
+      "phi_min": "0.004468",
+      "E_min": "0.000166",
+      "E_max": "0.000167"
+    },
+    {
+      "test": "point50",
+      "case": "1-8192",
+      "channel": "free",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "8.618529",
+      "outcome": "blocked",
+      "phi_min": "0.004466",
+      "E_min": "0.000166",
+      "E_max": "0.000167"
+    },
+    {
+      "test": "point80",
+      "case": "0-16384",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "4.561156",
+      "outcome": "turn",
+      "phi_min": "0.004989",
+      "E_min": "0.000183",
+      "E_max": "0.000184"
+    },
+    {
+      "test": "point80",
+      "case": "0-8192",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "4.553588",
+      "outcome": "turn",
+      "phi_min": "0.004987",
+      "E_min": "0.000183",
+      "E_max": "0.000184"
+    },
+    {
+      "test": "point80",
+      "case": "1-16384",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "4.527953",
+      "outcome": "turn",
+      "phi_min": "0.004586",
+      "E_min": "0.000170",
+      "E_max": "0.000171"
+    },
+    {
+      "test": "point80",
+      "case": "1-8192",
+      "channel": "fixed",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "4.520385",
+      "outcome": "turn",
+      "phi_min": "0.004584",
+      "E_min": "0.000170",
+      "E_max": "0.000171"
+    },
+    {
+      "test": "point80",
+      "case": "0-16384",
+      "channel": "free",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "4.757690",
+      "outcome": "blocked",
+      "phi_min": "0.004989",
+      "E_min": "0.000183",
+      "E_max": "0.000184"
+    },
+    {
+      "test": "point80",
+      "case": "0-8192",
+      "channel": "free",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "4.764281",
+      "outcome": "blocked",
+      "phi_min": "0.004987",
+      "E_min": "0.000183",
+      "E_max": "0.000184"
+    },
+    {
+      "test": "point80",
+      "case": "1-16384",
+      "channel": "free",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "4.890502",
+      "outcome": "blocked",
+      "phi_min": "0.004586",
+      "E_min": "0.000170",
+      "E_max": "0.000171"
+    },
+    {
+      "test": "point80",
+      "case": "1-8192",
+      "channel": "free",
+      "D": "2",
+      "z_min": "1.0",
+      "z_max": "1.0",
+      "s_min": "4.897338",
+      "outcome": "blocked",
+      "phi_min": "0.004584",
+      "E_min": "0.000170",
+      "E_max": "0.000171"
+    }
+  ]
+}
