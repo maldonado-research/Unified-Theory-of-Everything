@@ -1,18 +1,20 @@
 cff-version: 1.2.0
 message: "Cite the 14 December 2026 research edition archived on Zenodo. The conclusions depend on the specified shell and perturbation laws."
 type: software
-title: "Unified Theory of Everything Research Program — Tensor Waves Through a Bounce and the First Energy Return"
+title: "Unified Theory of Everything Research Program — Net Energy Return Without a Common Oscillator Period"
 authors:
   - family-names: Maldonado
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0009-3937-6527"
-version: "TOE-GitHub-2026.12.14-candidate.34"
-doi: "10.5281/zenodo.25215354"
+version: "TOE-GitHub-2026.12.14-candidate.35"
+doi: "10.5281/zenodo.25216000"
 date-released: "2026-12-14"
 url: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 repository-code: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 license: CC-BY-4.0
 keywords:
+  - energy exchange
+  - incommensurate frequencies
   - gravitational perturbations
   - transmission conditions
   - oscillator reservoirs
