@@ -1,0 +1,104 @@
+{
+  "scope": "Selected public main-branch material. Git blob identifiers come from the GitHub API. Article and index snapshots are listed separately from the live website. Only selected texts were read.",
+  "retrieval_date_utc": "2026-12-14",
+  "website": {
+    "url": "https://maldonado-research.github.io/HDblast/",
+    "readout": "Firecrawl markdown included the shell-spectrum update with the 0.213% limit."
+  },
+  "repositories": {
+    "HDblast": {
+      "commit": "5ed7cf793c06fdb22229beb7e59499dfdc96c535",
+      "url": "https://github.com/maldonado-research/HDblast/tree/5ed7cf793c06fdb22229beb7e59499dfdc96c535",
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "656a3436db9af83c8a62d278f942fa8104037fcd"
+        },
+        {
+          "path": "research/HDBLAST_FRONT_DETECTION_20261214/energy.md",
+          "git_blob_sha1": "4155820ac446ddd21e81264bc6e0bd4101400e49"
+        },
+        {
+          "path": "research/HDBLAST_FIRST_SIGNAL_20261214/signal.md",
+          "git_blob_sha1": "88245a2536ab871bca926a4226312b9dc526383b"
+        },
+        {
+          "path": "research/HDBLAST_TENSOR_ECHO_20261212/README.md",
+          "git_blob_sha1": "a42e267eab9c45c958e11ea7a34ba812e1a598c6"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_SPECTRUM_20261214/afterturn.md",
+          "git_blob_sha1": "6e58776d308a2ca8e0f0dbecec97ac091368c24d"
+        },
+        {
+          "path": "research/HDBLAST_ANGULAR_RESOLUTION_20261214/README.md",
+          "git_blob_sha1": "9e777a34968aecfeb501477cc859b1b5b14bec83"
+        },
+        {
+          "path": "site/index.html",
+          "git_blob_sha1": "b0cbab5ee683117722f600d8ed5faf48e2ad5704"
+        },
+        {
+          "path": "research/HDBLAST_TENSOR_ECHO_20261212/equations.md",
+          "git_blob_sha1": "d05c7a6edc5af252f05b3a93b48da3daf9d9dc27"
+        },
+        {
+          "path": "research/HDBLAST_COMPACT_PULSE_20261214/source.md",
+          "git_blob_sha1": "c8d5913f2c17c2837c7a8b657f059a7352327a18"
+        },
+        {
+          "path": "research/HDBLAST_ECHO_GEOMETRY_20261213/gr.md",
+          "git_blob_sha1": "f9c1029d1a4a83cb658153edb4ecd712d2f798ed"
+        },
+        {
+          "path": "research/HDBLAST_COMPACT_PULSE_20261214/order.md",
+          "git_blob_sha1": "e3a67359e1315a943336a79fb2fb512c06285510"
+        }
+      ]
+    },
+    "AntiMatter": {
+      "commit": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "url": "https://github.com/maldonado-research/AntiMatter/tree/69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "3354272d6ed0fbcdaa0a6cf2c68d0d312b2aaaa5"
+        }
+      ]
+    },
+    "dmde-research": {
+      "commit": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "url": "https://github.com/maldonado-research/dmde-research/tree/34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "cee2209bd0de762ffcf5d0598455c9c9ff8b0aef"
+        }
+      ]
+    },
+    "black-holes-hrf": {
+      "commit": "e5961d73871c9f17437cc6cc73b5a78dfea0d7c1",
+      "url": "https://github.com/maldonado-research/black-holes-hrf/tree/e5961d73871c9f17437cc6cc73b5a78dfea0d7c1",
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "c8bbf8a2d86182c102e11877596e516a41a122ca"
+        },
+        {
+          "path": "research/causal/ANGULAR.md",
+          "git_blob_sha1": "cbefc832f88caa28201fe915f0d728783f81c0c4"
+        }
+      ]
+    },
+    "faster-than-light": {
+      "commit": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "url": "https://github.com/maldonado-research/faster-than-light/tree/65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "120646fae5ef915fa135e2aa8926795bd4ecae90"
+        }
+      ]
+    }
+  }
+}

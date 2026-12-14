@@ -100,3 +100,7 @@ The [finite response study](../checkpoint_2026_12_13/response/00_READ_FIRST.md) 
 ## Couple the spatial test to gravity
 
 The [conformal field example](../checkpoint_2026_12_13/bath/FIELD.md) demonstrates why matching a homogeneous force does not suffice. Derive the constrained perturbation equations for the internal oscillators, bending and the metric with explicit bulk boundary conditions. Test kinetic signs and growing modes through the minimum. Separately test sensitivity to initial oscillator excitations and late recurrences.
+
+## Test the scalar perturbations
+
+The [tensor energy bound](../checkpoint_2026_12_14/tensor/DUST.md) relies on zero linear volume change. For a scalar harmonic the material compression, perturbation of the clock and normal shell displacement enter together. Derive their constrained transmission conditions, include the bulk metric and test the kinetic form at the bounce without dividing by the expansion rate. Check any apparent singularity in two regular gauges.

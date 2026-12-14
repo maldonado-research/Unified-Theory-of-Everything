@@ -1,6 +1,6 @@
 {
   "schema": "toe-github-public-sha256-v1",
-  "release": "TOE-GitHub-2026.12.13-candidate.33",
+  "release": "TOE-GitHub-2026.12.14-candidate.34",
   "excluded_self_and_receipts": [
     "PUBLIC_MANIFEST.json",
     "SHA256SUMS.txt",
@@ -38,7 +38,8 @@
     "verification/COHERENT_REPLAY_LINUX.json",
     "verification/AUTONOMOUS_REPLAY_LINUX.json",
     "verification/RESPONSE_REPLAY_LINUX.json",
-    "verification/BATH_REPLAY_LINUX.json"
+    "verification/BATH_REPLAY_LINUX.json",
+    "verification/TENSOR_REPLAY_LINUX.json"
   ],
   "files": [
     {
@@ -48,13 +49,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 42298,
-      "sha256": "24e64ad3cf362be088087a261974cd409d3212c91706601dcaf0725fda457efc"
+      "bytes": 42727,
+      "sha256": "784419afd1091e209c650dde0fe0a849533ebe001907a428a3eb18d2a7a80e59"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1018,
-      "sha256": "a810d84958010f0300a835e435bdfcc8523c3a285f1e23578c3dc124e024cb96"
+      "bytes": 1094,
+      "sha256": "348880d4173e2390c905fb4ebaccff6351543da5ac8ab58ac583e8dd85d3cf60"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -68,8 +69,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 30312,
-      "sha256": "ae5491fac6b58b6cf42210b2c3a7f002d16a5a3ca9c8788737ec7313eca440f3"
+      "bytes": 30836,
+      "sha256": "3fa3d12f541052195f97969bd1b2a047beb5ca07f94296383b71157a65fb3ffb"
     },
     {
       "path": "baseline/TOE_N00AK_r1_PUBLIC/00_READ_FIRST.md",
@@ -3652,6 +3653,141 @@
       "sha256": "31b63f0535458d5caba335cf37bf5bb724cd0023985b92c2c6ddf60b770f49da"
     },
     {
+      "path": "checkpoint_2026_12_14/tensor/00_READ_FIRST.md",
+      "bytes": 5014,
+      "sha256": "40a3ba68a03c4b61f5dbe31049bebd031471b6f21ba50ddb3d3960ab0d8ee544"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/DIAGNOSTIC.md",
+      "bytes": 9386,
+      "sha256": "33f9f3c18a9c25bf2ce742790ae5246abedf05100c0a3290ee66a403b89da0f9"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/DUST.md",
+      "bytes": 8506,
+      "sha256": "f0437094c661507ac545dea7e4d595d7124e4dd6f9de3d3efb363d51f6ffb2b7"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/ECHO.md",
+      "bytes": 6016,
+      "sha256": "f84cc1a7f588214b6e8e942ff1b8819a08744f9c0a3a2e819a36cf2c7f4233c3"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/ENERGY.md",
+      "bytes": 6740,
+      "sha256": "be1435b57286ca7a658f35c6f4f7cd5291a9ada1239e5220b0f3bbc409855f38"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/INVENTORY.json",
+      "bytes": 8207,
+      "sha256": "e11222015c494bd64a892863665af34dd769f230028dd6a3f8fe489fec30d2b6"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/JUNCTION.md",
+      "bytes": 11966,
+      "sha256": "1b6d679f19a154a297066bd3f50214adb355a0beda4973ee9d8c568b1c4187b2"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/PACKETS.json",
+      "bytes": 2503,
+      "sha256": "e6b252a2b0bee2a9bc0709ecf2f14b943e1e32c5915ba031c2eff73ca778715f"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/PACKETS.md",
+      "bytes": 3753,
+      "sha256": "3e0285152b8c11c1647ad50e975d05fc91e94390deb6e414243652f286892376"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/PATHS.json",
+      "bytes": 14187,
+      "sha256": "d3a509c26a832cbede25562e1bbeb526112bbad9d5c259b749ec60e2453ef162"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/PATHS.md",
+      "bytes": 7703,
+      "sha256": "9998bd278382610e4affbb4ce745edca87106092a1a81174e0884995fc2a2c95"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/RELATED.json",
+      "bytes": 3915,
+      "sha256": "7b1277981e2691e9117a7a710e3609b46d248d63f5978d285f03b9a58a9bf80a"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/RELATED.md",
+      "bytes": 8505,
+      "sha256": "167b60427026963d77a0763f8021c08c4e51e457edd833de36db0187d036a228"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/RETURN_WORK.md",
+      "bytes": 3013,
+      "sha256": "e9ca2fa47d5c692d42cc8b03a9fb2ab8cd87871896ef883b6911ec7fc0c56b22"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/SOURCES.json",
+      "bytes": 22866,
+      "sha256": "e46468bc557771fb574cfbbef8b581a89ff9c762f038081119c3bb6bface6ce3"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/SOURCES.md",
+      "bytes": 6504,
+      "sha256": "acd324b398cc0ba690de3d5a28079fcd6832b87fbed764d7ce12bbb725830b74"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/check_angular.py",
+      "bytes": 3099,
+      "sha256": "1b8a94bacff91cd65091b2899500be0478aae28e410d7f8d998eccde923938c5"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/check_diagnostic.py",
+      "bytes": 2974,
+      "sha256": "86aeb764a32a6d214ee57798fb829a2180b87475e2ed76ca49a1317d0fa23af3"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/check_dust.py",
+      "bytes": 4188,
+      "sha256": "82240247536d8f6c0fd623ddcc44630adc405cfce6ae27db36bd024806913ae3"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/check_energy.py",
+      "bytes": 3297,
+      "sha256": "6e061c8b24d72f66f3bf5dc3d5d0b738c99a3f99b14f79e3f4f31955181ae8fe"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/check_junction.py",
+      "bytes": 5251,
+      "sha256": "2295a963f7547ecc20ee675ec42486de713ba0da9fab61178ea8804b6f020f65"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/check_return.py",
+      "bytes": 2435,
+      "sha256": "eafd59d47dd0aa74561801e9c81ac338351532167e5661aa3bb545eed05cf735"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/check_work.py",
+      "bytes": 1451,
+      "sha256": "c27905f77cf1a96ef31c07416d70089e6d48917f29c558e1a4f62aa66c7a8c54"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/figure.py",
+      "bytes": 2878,
+      "sha256": "d9a0f169e607ac8be9d0afcf43ca931423ba6a893ac07eb04001395d99c5f102"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/packets.png",
+      "bytes": 185048,
+      "sha256": "0134383f2290b2c4a0b7ff18317264104651424ce97f0e52692152f9b65a6fca"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/packets.py",
+      "bytes": 4708,
+      "sha256": "d16d728f5c44c210e3cca48bb1cd6f2466193fa12bef74a2b462df16a7c4c700"
+    },
+    {
+      "path": "checkpoint_2026_12_14/tensor/paths.py",
+      "bytes": 11955,
+      "sha256": "58ad3d00bad48e85432a3a9c9db9a24cfdd44c8082030972f856fc2297ce7425"
+    },
+    {
       "path": "docs/GITHUB_RELEASE_NOTES.md",
       "bytes": 2266,
       "sha256": "6e5acce518053af1d2644b853d6be40a772a0a0fc4d5ac6ad4f8346eccfb09ea"
@@ -3663,18 +3799,18 @@
     },
     {
       "path": "docs/RESEARCH_STATUS.md",
-      "bytes": 52718,
-      "sha256": "4e817408c0411c7c810d84ed50397d6058bdde7fdc60574795d1de1405fa56f3"
+      "bytes": 53103,
+      "sha256": "da38bf1cb7740bd8d860a5e157d5d1501f20e1b4915fcde1544a53f3582ab91e"
     },
     {
       "path": "docs/ROADMAP.md",
-      "bytes": 19746,
-      "sha256": "f99c3904c7a1e76b8834a147a5dec2c9b36246de9925436faa0dee3191eca593"
+      "bytes": 20213,
+      "sha256": "ad81f0cc38ef679ac1a847b78e1d00e939beaf18b556a442e358664b811ea851"
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 48272,
-      "sha256": "d80f53550aee8499cb7538855d40ef3dfa8af77fb46278b71f364ed85e466f52"
+      "bytes": 49317,
+      "sha256": "19c7852cb899957dae59c0a7a01ff22c1218a9aba0bc18a38991f9b6a961ff9c"
     },
     {
       "path": "docs/ZENODO_OPERATOR_UPDATE.md",
@@ -3693,8 +3829,8 @@
     },
     {
       "path": "verify.py",
-      "bytes": 41728,
-      "sha256": "9a0c3c59d0fe92c3e991461b4846d026bed45a663c0a2d73cfe46e5f9c5b0f57"
+      "bytes": 42926,
+      "sha256": "28f52d109bed03f8335daf0e37a0b1f4f31559c96f96769b5d28b4914c8328cf"
     }
   ]
 }

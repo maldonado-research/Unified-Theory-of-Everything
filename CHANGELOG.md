@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.14-candidate.34 — Tensor waves through a bounce and the first energy return
+
+The [tensor study](checkpoint_2026_12_14/tensor/00_READ_FIRST.md) bounds transmission between two moving shells, gives examples of finite wave amplification and derives a deadline for causal contact. The specified oscillator backgrounds continue expanding through the first return. Nine new checks bring the full count to 207.
+
 ## TOE-GitHub-2026.12.13-candidate.33 — Can a reversible reservoir support a bounce?
 
 The [oscillator study](checkpoint_2026_12_13/bath/00_READ_FIRST.md) replaces scalar drag with energy exchange, proves a first turn for a finite internal spectrum and tests a distinct field interpretation with the same homogeneous motion. All six nonzero center cases examined violate the latter model’s material speed limit. Eleven new checks bring the full count to 198.

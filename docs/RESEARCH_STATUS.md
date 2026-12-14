@@ -256,3 +256,7 @@ The [response study](../checkpoint_2026_12_13/response/00_READ_FIRST.md) establi
 ## A reservoir that returns energy
 
 The [oscillator calculation](../checkpoint_2026_12_13/bath/00_READ_FIRST.md) establishes a first turn for all specified launch angles with a finite reversible scalar reservoir. An independent conformal wave with the same homogeneous one-mode evolution fails a local speed test on the sampled center histories. The internal material model passes that particular test at positive enthalpy. Perturbations including gravity remain open.
+
+## Tensor waves through the first return
+
+The [two-shell study](../checkpoint_2026_12_14/tensor/00_READ_FIRST.md) matches tensor energy flux through a pressureless donor. Its bounds are uniform in angular degree. Volume coupling decouples material perturbations in this sector. Independent initial waves are required. The scalar and vector sectors and nonlinear feedback remain open.
