@@ -260,3 +260,7 @@ The [oscillator calculation](../checkpoint_2026_12_13/bath/00_READ_FIRST.md) est
 ## Tensor waves through the first return
 
 The [two-shell study](../checkpoint_2026_12_14/tensor/00_READ_FIRST.md) matches tensor energy flux through a pressureless donor. Its bounds are uniform in angular degree. Volume coupling decouples material perturbations in this sector. Independent initial waves are required. The scalar and vector sectors and nonlinear feedback remain open.
+
+## Net work during the first return
+
+The [work bound](../checkpoint_2026_12_14/net/NET.md) proves positive net energy transfer to the scalar during conformal times 5.9 to 6.056 in the specified model. [Mixtures of finite spectra](../checkpoint_2026_12_14/net/SPECTRA.md) show that exact periodicity is unnecessary. The existence of such spectra in any physical material remains open.

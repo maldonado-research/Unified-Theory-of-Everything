@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.14-candidate.35 — Net energy return without a common oscillator period
+
+The [net work estimate](checkpoint_2026_12_14/net/00_READ_FIRST.md) counts both absorption and return. A backward inequality proves a positive balance on a fixed interval. The [spectrum extension](checkpoint_2026_12_14/net/SPECTRA.md) allows groups with incommensurate return times and small independent shifts. Two new checks bring the full count to 209.
+
 ## TOE-GitHub-2026.12.14-candidate.34 — Tensor waves through a bounce and the first energy return
 
 The [tensor study](checkpoint_2026_12_14/tensor/00_READ_FIRST.md) bounds transmission between two moving shells, gives examples of finite wave amplification and derives a deadline for causal contact. The specified oscillator backgrounds continue expanding through the first return. Nine new checks bring the full count to 207.
