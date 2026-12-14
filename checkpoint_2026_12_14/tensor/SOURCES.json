@@ -1,0 +1,691 @@
+{
+  "date_utc": "2026-12-14",
+  "source": "Firecrawl research paper index",
+  "scope": "Ordered primary identifiers from targeted ranked queries. Date filters apply to creation or update. No deduplication across unlike identifiers. PDF inventory includes additional direct comparisons. Text reviewed selectively.",
+  "queries": 26,
+  "date_filtered": 7,
+  "rows": 312,
+  "distinct_identifiers": 217,
+  "searches": [
+    {
+      "query": "Tensor perturbations moving brane Schwarzschild anti de Sitter gravitational waves Neumann boundary conditions black hole",
+      "k": 12,
+      "results": [
+        "arxiv:gr-qc/0505145",
+        "arxiv:1611.03534",
+        "arxiv:gr-qc/0105103",
+        "arxiv:2307.10141",
+        "arxiv:2408.02251",
+        "arxiv:gr-qc/0510066",
+        "arxiv:0906.0064",
+        "arxiv:1812.09236",
+        "arxiv:hep-th/0310282",
+        "arxiv:hep-th/0108017",
+        "arxiv:gr-qc/0305037",
+        "arxiv:0901.3683"
+      ]
+    },
+    {
+      "query": "Braneworld resonances tensor perturbations Einstein static universe bulk black hole Seahra",
+      "k": 12,
+      "results": [
+        "arxiv:gr-qc/0505145",
+        "arxiv:1004.3962",
+        "arxiv:1401.7638",
+        "arxiv:gr-qc/0504023",
+        "arxiv:hep-th/0602194",
+        "arxiv:hep-th/0501175",
+        "arxiv:0807.4238",
+        "arxiv:1605.02058",
+        "arxiv:1501.02624",
+        "arxiv:2609.17077",
+        "arxiv:2403.06867",
+        "arxiv:hep-th/0004160"
+      ]
+    },
+    {
+      "query": "Kodama Ishibashi Seto tensor perturbations gauge invariant junction condition brane world",
+      "k": 12,
+      "results": [
+        "arxiv:hep-th/0004160",
+        "arxiv:1306.4927",
+        "arxiv:astro-ph/0107245",
+        "arxiv:hep-th/0006146",
+        "arxiv:hep-th/0104185",
+        "arxiv:hep-th/0012132",
+        "arxiv:1809.05144",
+        "arxiv:hep-th/0005032",
+        "arxiv:2410.23545",
+        "arxiv:2006.05735",
+        "arxiv:hep-th/0005025",
+        "arxiv:1302.1580"
+      ]
+    },
+    {
+      "query": "time dependent brane cosmological tensor modes dynamical Casimir moving brane Neumann",
+      "k": 12,
+      "results": [
+        "arxiv:0901.3683",
+        "arxiv:hep-th/0004166",
+        "arxiv:astro-ph/0407263",
+        "pmid:17930884",
+        "arxiv:0704.0756",
+        "arxiv:0902.0872",
+        "arxiv:0704.0790",
+        "arxiv:hep-th/0108017",
+        "arxiv:hep-th/0005025",
+        "arxiv:hep-th/0410007",
+        "arxiv:hep-th/0004126",
+        "arxiv:hep-th/0511186"
+      ]
+    },
+    {
+      "query": "tensor gravitational radiation finite energy brane anti de Sitter moving boundary Bachelot",
+      "k": 12,
+      "results": [
+        "arxiv:hep-th/0602194",
+        "arxiv:hep-th/0206146",
+        "arxiv:hep-th/0410247",
+        "arxiv:hep-th/0308078",
+        "arxiv:hep-th/0306281",
+        "arxiv:hep-th/0407162",
+        "arxiv:0901.3683",
+        "arxiv:gr-qc/9910076",
+        "arxiv:hep-th/0108017",
+        "arxiv:hep-th/0504201",
+        "arxiv:gr-qc/0505145",
+        "arxiv:hep-th/0006007"
+      ]
+    },
+    {
+      "query": "closed brane cosmology Schwarzschild-AdS black hole perturbations stability",
+      "from": "2026-01-01",
+      "to": "2026-12-14",
+      "k": 12,
+      "results": [
+        "arxiv:2610.40778",
+        "arxiv:2612.13401",
+        "pmcid:PMC13588838",
+        "arxiv:2605.18978",
+        "arxiv:2410.04750",
+        "arxiv:2611.00853",
+        "arxiv:2607.06100",
+        "arxiv:2601.10350",
+        "arxiv:2604.12118",
+        "arxiv:2607.15731",
+        "arxiv:2605.18947",
+        "arxiv:2609.20382"
+      ]
+    },
+    {
+      "query": "tensor modes moving brane Neumann cosmological gravitational waves",
+      "from": "2026-01-01",
+      "to": "2026-12-14",
+      "k": 12,
+      "results": [
+        "arxiv:2509.13958",
+        "arxiv:2611.05504",
+        "arxiv:2508.08481",
+        "arxiv:2601.01028",
+        "arxiv:2609.17077",
+        "arxiv:2501.00477",
+        "arxiv:2607.20567",
+        "arxiv:2610.14430",
+        "arxiv:2610.35096",
+        "arxiv:2605.25466",
+        "arxiv:2608.19392",
+        "arxiv:2608.09814"
+      ]
+    },
+    {
+      "query": "brane gravitational wave quasi normal resonances end of world black hole cosmology",
+      "from": "2025-01-01",
+      "to": "2026-12-14",
+      "k": 12,
+      "results": [
+        "arxiv:2508.20937",
+        "arxiv:2504.12570",
+        "arxiv:2501.00477",
+        "arxiv:2609.03683",
+        "arxiv:2605.03659",
+        "arxiv:2604.23364",
+        "arxiv:2505.23895",
+        "arxiv:2506.10814",
+        "arxiv:2504.09323",
+        "arxiv:2610.14430",
+        "pmid:40279588",
+        "arxiv:2501.16134"
+      ]
+    },
+    {
+      "query": "Bachelot wave equation Neumann brane de Sitter universe AdS energy identity gravitons moving boundary",
+      "k": 12,
+      "results": [
+        "arxiv:1004.3962",
+        "arxiv:hep-th/0306281",
+        "arxiv:hep-th/0005239",
+        "arxiv:2501.05036",
+        "arxiv:0901.3683",
+        "arxiv:hep-th/9909130",
+        "arxiv:hep-th/0105160",
+        "arxiv:hep-th/0510072",
+        "arxiv:2312.17549",
+        "arxiv:hep-th/0006115",
+        "arxiv:hep-th/0612202",
+        "arxiv:1402.1071"
+      ]
+    },
+    {
+      "query": "wave equation timelike boundary energy estimate moving domain Neumann conditions multiplier timelike wave",
+      "k": 12,
+      "results": [
+        "arxiv:1805.07859",
+        "arxiv:2602.14019",
+        "arxiv:1202.3445",
+        "arxiv:1611.03534",
+        "arxiv:2103.13631",
+        "arxiv:1010.1201",
+        "arxiv:0710.1959",
+        "arxiv:2612.15869",
+        "arxiv:2404.06213",
+        "arxiv:1804.03434",
+        "arxiv:2103.08110",
+        "arxiv:1801.02795"
+      ]
+    },
+    {
+      "query": "Ishibashi Kodama stability of higher dimensional Schwarzschild tensor perturbations gravitational anti-de Sitter black holes energy S deformation",
+      "k": 12,
+      "results": [
+        "arxiv:0709.2388",
+        "arxiv:1812.11742",
+        "arxiv:hep-th/0703231",
+        "arxiv:1809.05144",
+        "arxiv:hep-th/0411267",
+        "arxiv:hep-th/0308128",
+        "arxiv:1909.04049",
+        "arxiv:hep-th/0605001",
+        "arxiv:hep-th/0305147",
+        "arxiv:1611.03534",
+        "arxiv:2408.02251",
+        "arxiv:2410.23545"
+      ]
+    },
+    {
+      "query": "gravitational localization closed FLRW end of world brane charged black hole Antonini Swingle graviton boundary",
+      "k": 12,
+      "results": [
+        "arxiv:2106.14376",
+        "arxiv:hep-th/0308088",
+        "arxiv:1907.06667",
+        "arxiv:2105.06915",
+        "arxiv:1912.11319",
+        "arxiv:hep-th/0502223",
+        "arxiv:2404.07192",
+        "arxiv:2501.05036",
+        "arxiv:2105.02912",
+        "arxiv:hep-th/0201051",
+        "arxiv:2610.04353",
+        "arxiv:1501.00007"
+      ]
+    },
+    {
+      "query": "graviton localization cosmological brane black hole Neumann condition quasinormal modes end-of-the-world",
+      "k": 12,
+      "results": [
+        "arxiv:2610.14430",
+        "arxiv:gr-qc/0504023",
+        "arxiv:2410.06945",
+        "arxiv:2609.17077",
+        "arxiv:hep-th/0501175",
+        "arxiv:2508.20937",
+        "arxiv:1102.4014",
+        "arxiv:hep-th/0512257",
+        "arxiv:1004.3962",
+        "arxiv:2403.06867",
+        "arxiv:0803.3317",
+        "arxiv:1508.02611"
+      ]
+    },
+    {
+      "query": "braneworld resonances end of the world brane bounce localized gravity radiation AdS Schwarzschild black hole",
+      "from": "2025-01-01",
+      "to": "2026-12-14",
+      "k": 12,
+      "results": [
+        "arxiv:2601.10350",
+        "arxiv:2608.22855",
+        "arxiv:2508.20937",
+        "arxiv:2501.05036",
+        "arxiv:2503.17968",
+        "arxiv:2610.14430",
+        "arxiv:2504.12570",
+        "arxiv:2609.21421",
+        "arxiv:2606.26152",
+        "arxiv:2609.03683",
+        "arxiv:2610.04353",
+        "arxiv:2501.00477"
+      ]
+    },
+    {
+      "query": "time like boundary energy estimates moving Neumann waves timelike boundary wave equation",
+      "from": "2025-01-01",
+      "to": "2026-12-14",
+      "k": 12,
+      "results": [
+        "arxiv:2609.31928",
+        "arxiv:2602.14019",
+        "arxiv:2609.40114",
+        "arxiv:2612.15869",
+        "arxiv:2512.19167",
+        "arxiv:2507.20661",
+        "arxiv:2611.19102",
+        "arxiv:2611.20532",
+        "arxiv:2608.30208",
+        "arxiv:2601.15976",
+        "arxiv:2610.09378",
+        "arxiv:2606.28008"
+      ]
+    },
+    {
+      "query": "cosmological gravitational waves closed Friedmann brane Schwarzschild AdS Vaidya-Seahra angular tensor mode",
+      "k": 12,
+      "results": [
+        "arxiv:gr-qc/0505145",
+        "arxiv:hep-th/0602194",
+        "arxiv:hep-th/0410247",
+        "arxiv:hep-th/0511186",
+        "arxiv:1004.3962",
+        "arxiv:hep-th/0006007",
+        "arxiv:hep-th/0407162",
+        "arxiv:hep-th/0601217",
+        "arxiv:hep-th/0004067",
+        "arxiv:astro-ph/0406606",
+        "arxiv:hep-th/0308078",
+        "arxiv:hep-th/0509182"
+      ]
+    },
+    {
+      "query": "Lindblom tensor harmonics on the three sphere transverse tracefree eigenvalue",
+      "k": 12,
+      "results": [
+        "arxiv:1709.08020",
+        "pmid:10018307",
+        "arxiv:1901.09724",
+        "arxiv:2612.17557",
+        "arxiv:math/0401153",
+        "arxiv:hep-th/0407030",
+        "arxiv:1910.00543",
+        "arxiv:2609.12088",
+        "arxiv:0909.3380",
+        "arxiv:astro-ph/0501419",
+        "arxiv:2010.09433",
+        "arxiv:1909.13687"
+      ]
+    },
+    {
+      "query": "scalar waves anti-de Sitter Bachelot brane Neumann Klein Gordon gravitational fluctuations Cauchy",
+      "k": 12,
+      "results": [
+        "arxiv:hep-th/9909134",
+        "arxiv:1508.03820",
+        "arxiv:1010.1925",
+        "arxiv:hep-th/0004067",
+        "arxiv:hep-th/0607068",
+        "arxiv:hep-th/0504201",
+        "arxiv:0901.3683",
+        "arxiv:hep-th/0001033",
+        "arxiv:2410.04750",
+        "arxiv:0906.0064",
+        "arxiv:1402.1071",
+        "arxiv:2410.04758"
+      ]
+    },
+    {
+      "query": "tensor perturbations moving domain energy inequality timelike multiplier expanding contracting brane massless scalar AdS Schwarzschild",
+      "k": 12,
+      "results": [
+        "arxiv:hep-th/0206147",
+        "arxiv:2609.21421",
+        "arxiv:1403.6471",
+        "arxiv:0807.4238",
+        "arxiv:2011.11886",
+        "arxiv:hep-th/0108003",
+        "arxiv:hep-th/0005239",
+        "arxiv:hep-th/0309001",
+        "arxiv:hep-th/9910149",
+        "arxiv:2610.40778",
+        "arxiv:0707.4181",
+        "arxiv:hep-ph/0003173"
+      ]
+    },
+    {
+      "query": "quasilinear wave equations timelike boundary conditions Neumann energy well posedness gravitational perturbations",
+      "k": 12,
+      "results": [
+        "arxiv:0807.3207",
+        "arxiv:0707.4188",
+        "arxiv:0707.2797",
+        "arxiv:1202.3445",
+        "arxiv:2602.14019",
+        "arxiv:1010.1201",
+        "arxiv:gr-qc/0412101",
+        "arxiv:1611.03534",
+        "arxiv:math/0509326",
+        "arxiv:2210.06383",
+        "arxiv:2006.01498",
+        "arxiv:1408.3780"
+      ]
+    },
+    {
+      "query": "nonstationary compact brane perturbation junction tensor stability",
+      "from": "2026-01-01",
+      "to": "2026-12-14",
+      "k": 12,
+      "results": [
+        "arxiv:2609.17077",
+        "arxiv:2609.21421",
+        "arxiv:2610.14430",
+        "arxiv:2607.20567",
+        "arxiv:2604.23364",
+        "arxiv:2606.03414",
+        "arxiv:2501.00477",
+        "arxiv:2601.21206",
+        "arxiv:2609.35862",
+        "arxiv:2606.04424",
+        "arxiv:2606.31330",
+        "arxiv:2605.18403"
+      ]
+    },
+    {
+      "query": "bouncing cosmology gravitational waves Kaluza Klein brane boundary perturbation",
+      "from": "2026-01-01",
+      "to": "2026-12-14",
+      "k": 12,
+      "results": [
+        "arxiv:2609.06485",
+        "arxiv:2507.12968",
+        "arxiv:2501.00477",
+        "arxiv:2603.13924",
+        "arxiv:2602.17702",
+        "arxiv:2609.21421",
+        "arxiv:2608.22855",
+        "arxiv:2604.23364",
+        "arxiv:2611.31279",
+        "arxiv:2608.01762",
+        "arxiv:2602.08974",
+        "arxiv:2606.31561"
+      ]
+    },
+    {
+      "query": "wave equation with timelike boundary initial boundary value problem globally hyperbolic spacetimes Neumann energy estimate Ginoux Murro",
+      "k": 12,
+      "results": [
+        "arxiv:2007.02544",
+        "arxiv:1202.3445",
+        "arxiv:2609.24465",
+        "arxiv:2609.31928",
+        "arxiv:1804.03434",
+        "arxiv:1010.1201",
+        "arxiv:2404.06213",
+        "arxiv:2609.40114",
+        "arxiv:1408.4995",
+        "arxiv:1802.10057",
+        "arxiv:1801.02795",
+        "arxiv:0711.0275"
+      ]
+    },
+    {
+      "query": "Klein Gordon brane Bachelot de Sitter radiation energy finite energy Cauchy problem Randall Sundrum timelike moving brane",
+      "k": 12,
+      "results": [
+        "arxiv:hep-th/0504201",
+        "arxiv:1010.1925",
+        "arxiv:1402.1071",
+        "arxiv:gr-qc/9910076",
+        "arxiv:hep-th/0511186",
+        "arxiv:hep-th/9912233",
+        "arxiv:hep-th/0602194",
+        "arxiv:hep-th/0207173",
+        "arxiv:hep-th/0212143",
+        "arxiv:1201.5672",
+        "arxiv:1312.3760",
+        "arxiv:1708.00987"
+      ]
+    },
+    {
+      "query": "gravitational fluctuations cosmological brane Bachelot de Sitter Klein Gordon Neumann boundary finite energy",
+      "k": 12,
+      "results": [
+        "arxiv:1010.1925",
+        "arxiv:1402.1071",
+        "arxiv:hep-th/9909134",
+        "arxiv:1004.3962",
+        "arxiv:2501.00477",
+        "arxiv:hep-th/0003052",
+        "arxiv:hep-th/0607068",
+        "arxiv:hep-th/0204113",
+        "arxiv:1704.05075",
+        "arxiv:2609.11643",
+        "arxiv:hep-th/0602194",
+        "arxiv:hep-th/0006007"
+      ]
+    },
+    {
+      "query": "gravitational wave equation moving domains energy Neumann boundary conditions contracting timelike multiplier",
+      "k": 12,
+      "results": [
+        "arxiv:hep-th/0602194",
+        "arxiv:2006.01498",
+        "arxiv:gr-qc/0601039",
+        "arxiv:1611.03534",
+        "arxiv:1912.07338",
+        "arxiv:gr-qc/0205044",
+        "arxiv:gr-qc/9909070",
+        "arxiv:1202.3445",
+        "arxiv:2409.07625",
+        "arxiv:1802.00095",
+        "arxiv:1512.05663",
+        "arxiv:gr-qc/0601032"
+      ]
+    }
+  ],
+  "versioned_arxiv_pdfs": [
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0004160v3",
+      "version_date": "7 Aug 2000",
+      "title": "Brane World Cosmology - Gauge-Invariant Formalism for Perturbation",
+      "sha256": "6e1a73c892f605a60b58d4f4bf553a2c7896cd5dee6237da10c9e02a1907dc04",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0305147v3",
+      "version_date": "30 Sep 2003",
+      "title": "A master equation for gravitational perturbations of maximally symmetric black holes in higher dimensions",
+      "sha256": "e1f58faac2dcad3759d9aa092eccc1ba9d0fc857b44bc4025fb5b62af5706c6e",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0305185v3",
+      "version_date": "23 Oct 2003",
+      "title": "Stability of Higher-Dimensional Schwarzschild Black Holes",
+      "sha256": "a8790b4d8d137945ea3d4978890d2081b1cea0fe4590f2dcef8d056d8e96f4d0",
+      "origin": "direct comparison"
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0308088v2",
+      "version_date": "20 Sep 2003",
+      "title": "Bouncing Braneworlds Go Crunch!",
+      "sha256": "44ee7bee3f5f3ac1a9de473188b626fc6f182edf8e6708169a261037faccda4f",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0308128v4",
+      "version_date": "2 Mar 2004",
+      "title": "Master equations for perturbations of generalised static black holes with charge in higher dimensions",
+      "sha256": "317219dcee4b2195b0a4c06c9d984daeb5f594f403235b653c6771a5beedcaf6",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/gr-qc/0504023v1",
+      "version_date": "6 Apr 2005",
+      "title": "Delocalization of brane gravity by a bulk black hole",
+      "sha256": "c3294183d8a165fc6f45cd8ddb8e797975441690499871a1baf9b370817819c9",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/gr-qc/0505145v1",
+      "version_date": "29 May 2005",
+      "title": "Braneworld resonances",
+      "sha256": "a8428e7d1f3df1dfb6255b5e7ecca32987da36bf2d4a0503c722e5712b512bf6",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0602194v2",
+      "version_date": "17 Jul 2006",
+      "title": "Gravitational waves and cosmological braneworlds: a characteristic evolution scheme",
+      "sha256": "7c16cb381b36260f25d286c5b3e78c787675f0ee3bb89cc686dd87abd89b26f3",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0707.4188v2",
+      "version_date": "15 Oct 2007",
+      "title": "Well-posed initial-boundary value problem for the harmonic Einstein equations using energy estimates",
+      "sha256": "ed15b0b61514ba08df0e8ba14d632fcfe40e18a1baf7395699f7c8ed7a9b8be5",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0807.3207v1",
+      "version_date": "21 Jul 2008",
+      "title": "Boundary conditions for coupled quasilinear wave equations with application to isolated systems",
+      "sha256": "9f8d18fa0f4213ecbd2bc0d3960ebadf74723cb108b33ff5ac4063b909d17bdc",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0807.4238v2",
+      "version_date": "18 Feb 2009",
+      "title": "Dissipation and nonlocality in a general expanding braneworld universe",
+      "sha256": "12d0589e5cbc6c5acc9f695ebe630c393f6b136002bcb6f4b0389a3f8ea01c5c",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0901.3683v3",
+      "version_date": "16 Jul 2009",
+      "title": "Graviton production in anti-de Sitter braneworld cosmology: A fully consistent treatment of the boundary condition",
+      "sha256": "c22a142da70506e82860e30c72727eb3a1a16324f4bcb566ff2e6f72b3921d8b",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1010.1925v1",
+      "version_date": "10 Oct 2010",
+      "title": "The Klein-Gordon Equation in Anti-de Sitter Cosmology",
+      "sha256": "c243da9017c7cee4b5e68c46e226de45eb2808e792297021ddaca77e764d2a5a",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1202.3445v3",
+      "version_date": "28 Jul 2014",
+      "title": "The massive wave equation in asymptotically AdS spacetimes",
+      "sha256": "9b0a4a8726dcef0e76d9a3557657113fa0705474ae1262e66151bef3fb88c39d",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1402.1071v3",
+      "version_date": "29 Jun 2014",
+      "title": "On the Klein-Gordon equation near a De Sitter brane in an Anti-de Sitter bulk",
+      "sha256": "2cae7a077217da2d0355f828e1fc8208cd565af639e7b8b12096e4f63d2e47fa",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1709.08020v1",
+      "version_date": "23 Sep 2017",
+      "title": "Scalar, Vector and Tensor Harmonics on the Three-Sphere",
+      "sha256": "e45b3496f2154010cdbc7c97c1c66d4a97cf05bb982adcb3e05915158c7bc04c",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1805.07859v2",
+      "version_date": "1 May 2019",
+      "title": "On Carleman and Observability Estimates for Wave Equations on Time-Dependent Domains",
+      "sha256": "46b5d5097eff69485e7492caa501e607e5125ab5decae928f6456edcccf078d2",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1907.06667v2",
+      "version_date": "21 Jan 2021",
+      "title": "Cosmology at the end of the world",
+      "sha256": "b76f8b5aeeb83a7503c03bc943a7ab88f93b42790bf29b55e433f1f91e4fc211",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2007.02544v6",
+      "version_date": "8 Jul 2024",
+      "title": "On the Cauchy problem for Friedrichs systems on globally hyperbolic manifolds with timelike boundary",
+      "sha256": "08c20d39a397f320da0063abce2589afdeae2a6d5fccae712abb9ff18a8d9133",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2106.14376v2",
+      "version_date": "8 Jul 2021",
+      "title": "On holographic braneworld cosmology",
+      "sha256": "65a9e62aa029926d61d3733a484991cea5524f6b828c68f2a5db1a6b3b134daf",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.00477v2",
+      "version_date": "29 Oct 2026",
+      "title": "Quasinormal Ringing of de Sitter Braneworlds",
+      "sha256": "42a1050a4a11604d1ab53453588766c41c206faf5fee58293fac4b8cb815f4c2",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.05036v2",
+      "version_date": "18 Jan 2025",
+      "title": "Brane Cosmology from AdS/BCFT",
+      "sha256": "541bb53a325b6a90c05c97f8703956da3af703b796e603429c761b3e61e6049b",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2503.17968v2",
+      "version_date": "19 Aug 2025",
+      "title": "Causality of brane universe via the general bulk-based formalisms with the non-zero Schwarzschild mass",
+      "sha256": "0d5b5b8a62e1f30a1cb35c8879d0199c3280028a16718a305d087cee396708ab",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.22855v1",
+      "version_date": "24 Aug 2026",
+      "title": "Bouncing shellworld embedded in charged AdS spacetime",
+      "sha256": "4d75eb6730cf851f46ff4f146b6f40603a51851f2e94ccc49a0fb82bdf1e1362",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.17077v1",
+      "version_date": "15 Sep 2026",
+      "title": "Pseudospectrum of Braneworld Perturbations",
+      "sha256": "ec962ff5f4e43957a436d354431df595f9e5895cf522d473de139847829afff6",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.24465v1",
+      "version_date": "21 Sep 2026",
+      "title": "The Hadamard parametrix on globally hyperbolic spacetimes with Robin boundary conditions: Fundamental solutions and Hadamard states",
+      "sha256": "6d18ee62266908dba0b4113dc7f6324b776011dc4919baf77e6eee37f5baa5a4",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.31928v1",
+      "version_date": "25 Sep 2026",
+      "title": "General Relativity with Finite Boundaries",
+      "sha256": "4e9048e7dc3bd6bc054977667a60e247f5bab99421dd088ea6caa6a8ca796554",
+      "origin": "paper index"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.40778v1",
+      "version_date": "29 Oct 2026",
+      "title": "Conformal boundaries and the photon sphere of AdS black holes",
+      "sha256": "1fc039ab0a689a9ccc16c8a7da3049d7444c39b1c3bdec8347e767713b16b7d0",
+      "origin": "paper index"
+    }
+  ]
+}
