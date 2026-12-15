@@ -104,3 +104,7 @@ The [conformal field example](../checkpoint_2026_12_13/bath/FIELD.md) demonstrat
 ## Test the scalar perturbations
 
 The [tensor energy bound](../checkpoint_2026_12_14/tensor/DUST.md) relies on zero linear volume change. For a scalar harmonic the material compression, perturbation of the clock and normal shell displacement enter together. Derive their constrained transmission conditions, include the bulk metric and test the kinetic form at the bounce without dividing by the expansion rate. Check any apparent singularity in two regular gauges.
+
+## Connect the incoming pulse to the local threshold
+
+The [local scalar evolution](../checkpoint_2026_12_15/scalar/MASTER.md) resolves the regular boundary equations on a vacuum patch. To test reachability, prescribe a perturbed donor and quiet initial gravitational data, evolve through the pulse with the extra flux terms, and match onto the vacuum characteristic data. Bound the acceleration divergence, shear and projected Weyl density from those inputs. Compare with the [finite persistence criterion](../checkpoint_2026_12_15/scalar/INTRINSIC.md), including the spatial resolution at which an effective material law could still apply.
