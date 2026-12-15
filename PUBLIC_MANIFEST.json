@@ -1,6 +1,6 @@
 {
   "schema": "toe-github-public-sha256-v1",
-  "release": "TOE-GitHub-2026.12.15-candidate.36",
+  "release": "TOE-GitHub-2026.12.15-pulse-supplement",
   "excluded_self_and_receipts": [
     "PUBLIC_MANIFEST.json",
     "SHA256SUMS.txt",
@@ -71,8 +71,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 31802,
-      "sha256": "5bfd2ca8e8fa5b210fe4fcd27aaa477c7754894d63cfe18a26c71cf8f6d3974a"
+      "bytes": 32331,
+      "sha256": "a45fcc08d3fa6dcd54a3cbc06a3b9716d1eb9558842fc9dd1bc7e28e3763a8fc"
     },
     {
       "path": "baseline/TOE_N00AK_r1_PUBLIC/00_READ_FIRST.md",
@@ -3823,6 +3823,66 @@
       "path": "checkpoint_2026_12_14/tensor/paths.py",
       "bytes": 11955,
       "sha256": "58ad3d00bad48e85432a3a9c9db9a24cfdd44c8082030972f856fc2297ce7425"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/00_READ_FIRST.md",
+      "bytes": 3738,
+      "sha256": "f9320d317234d692006042d82a7a678068f8c117e0ed465552f12785907863d2"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/MARKER.md",
+      "bytes": 5693,
+      "sha256": "32dbc027f23f782eeb103b36ecbf28170d51bf53a887cb3805b690790144a4e1"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/RATE.md",
+      "bytes": 3700,
+      "sha256": "71b67b2ad69b84fcd1feb4ee5e8acd3ae996643390443346014591b480a33fee"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/REACH.md",
+      "bytes": 6657,
+      "sha256": "dd02b66dc79eb18be93a845637393ab7bbb992e83b770470c6a4505c4d3b25b8"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/RELATED.md",
+      "bytes": 6054,
+      "sha256": "4262f18ced17b34cccb39edd9c4de9d442d95e48ad7634e3c498140ebcd61d11"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/ROBUST.md",
+      "bytes": 4274,
+      "sha256": "92fd5c9dfb6716783289fd22cfd14e200174e0275aeb5f1f1be5f55be0cc297d"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/SOURCES.md",
+      "bytes": 4994,
+      "sha256": "1c8ac9740fa6716d1c5c01a3c3ffe439571de8e1e82943fe190fb8f02eb81dee"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/SYMMETRY.md",
+      "bytes": 5261,
+      "sha256": "16e83192454403b7c815b946c04d98ac621ee7b90bed66491ae40dff6e5e6d3f"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/TRANSFER.md",
+      "bytes": 8121,
+      "sha256": "1c29ab4125ee52ab075c77d45da83fa866a67f09f8335afd271c2afc3f8d5a68"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/bounds.mjs",
+      "bytes": 3420,
+      "sha256": "2970ecc7eb5e6645c98e603f41d6d85a84f38da7fc92ab3803c2c14997bbc286"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/transfer.json",
+      "bytes": 6385,
+      "sha256": "42f2e362780b513ecc0f7c66e9a04eb3c9531b7644c1eff37aa9d3a4600b2f69"
+    },
+    {
+      "path": "checkpoint_2026_12_15/pulse/transfer.mjs",
+      "bytes": 8800,
+      "sha256": "b8d08b6f74387e0aaba69faa48f4f33254bbb22aff1cd7f892c17bd0df63d146"
     },
     {
       "path": "checkpoint_2026_12_15/scalar/00_READ_FIRST.md",
