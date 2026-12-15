@@ -116,3 +116,7 @@ Carry the [same marker data](../checkpoint_2026_12_15/return_wave/NUMERICS.md) t
 ## Testing which states a free launch can reach
 
 The [finite comparison](../checkpoint_2026_12_15/memory/SOLVER.md) treats four degrees, one central spectrum and a quiet donor perturbation. Next test whether the free shell can develop enough scalar curvature of the spatial profile and the required force at the same event. Track the density gradient and lapse along with the oscillator phases. A controlled nonlinear continuation from the incoming data, or an exclusion bound on these joint quantities, would distinguish the possibilities. In parallel, test the [leading cutoff correction](../checkpoint_2026_12_15/memory/INERTIA.md) with simultaneous time refinement and independent donor inputs.
+
+## From local evolution to an incoming pulse
+
+The [new local solutions](../checkpoint_2026_12_15/reach/00_READ_FIRST.md) distinguish what the local equations allow from what a retarded gravitational solution can prepare. Next compute the trace-free tidal coefficient at the receiving shell from the incoming and returning waves, with the conserved labels fixed at loading. Compare its projection and mean effect against the [cancellation identity](../checkpoint_2026_12_15/reach/COST.md). Test whether nonlinear continuation of the nondegenerate standard turn can reach the nearly stationary regime of the local examples. A bound separating those regimes would also resolve this issue.

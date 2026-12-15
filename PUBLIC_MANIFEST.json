@@ -1,6 +1,6 @@
 {
   "schema": "toe-github-public-sha256-v1",
-  "release": "TOE-GitHub-2026.12.15-candidate.38",
+  "release": "TOE-GitHub-2026.12.15-candidate.39",
   "excluded_self_and_receipts": [
     "PUBLIC_MANIFEST.json",
     "SHA256SUMS.txt",
@@ -43,7 +43,8 @@
     "verification/NET_REPLAY_LINUX.json",
     "verification/SCALAR_REPLAY_LINUX.json",
     "verification/RETURN_REPLAY_LINUX.json",
-    "verification/MEMORY_REPLAY_LINUX.json"
+    "verification/MEMORY_REPLAY_LINUX.json",
+    "verification/REACH_REPLAY_LINUX.json"
   ],
   "files": [
     {
@@ -53,13 +54,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 44777,
-      "sha256": "6763592ca7055716a87c6f0daab77988c54a69cfbace27cd1287c17b6d206d00"
+      "bytes": 45654,
+      "sha256": "79f5803a1cbde8583c8d5a10cb3c64ea2ce26f6bac6a78610bbad5bf30cc7620"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1233,
-      "sha256": "8b516b1d1341a38186518f684934491fb042c7d65bf45e0e46f5869ad8603255"
+      "bytes": 1264,
+      "sha256": "ae00c3da3248dfed6ab1a210ae58aa0b39f62e2229d64d2396005a9a9cacb038"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -73,8 +74,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 33598,
-      "sha256": "7b0b5a49d0f91069765bd9a2767c1f32eabea48ef0af4aeb977a28bc285581ba"
+      "bytes": 34535,
+      "sha256": "2ceb90aafaa750b807ee272f672de8b9a9d4eefd43634ceb0c783b7dd53eca63"
     },
     {
       "path": "baseline/TOE_N00AK_r1_PUBLIC/00_READ_FIRST.md",
@@ -3908,8 +3909,8 @@
     },
     {
       "path": "checkpoint_2026_12_15/memory/TRANSLATION.md",
-      "bytes": 6781,
-      "sha256": "b1642ca5f78ddb0c78ad5f28d152f523ad45c7cac920623bde93806d7ce3c499"
+      "bytes": 7051,
+      "sha256": "07204c12b212dc9856c989955e0b3ee425ef3fc04224e0c867d90ecf5da7c619"
     },
     {
       "path": "checkpoint_2026_12_15/memory/UNIFORM.md",
@@ -4115,6 +4116,191 @@
       "path": "checkpoint_2026_12_15/pulse/transfer.py",
       "bytes": 12461,
       "sha256": "e72892b0c92adbee81b9adf01462bce2ca6dfd6a45b330c6057b1616b7a3512f"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/00_READ_FIRST.md",
+      "bytes": 4738,
+      "sha256": "9548f741e62c64931d214419b1246b91b456c8b856ef37dd6acd7fa66b1d6fd3"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/BOUNDARY.md",
+      "bytes": 4748,
+      "sha256": "b347e36a6d26020995b701a5ccec7e814bdb3bde49f89d25568634f4953d7bb1"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/BUDGET.md",
+      "bytes": 7001,
+      "sha256": "56c8a5c32cdd6a761dcf04ecdd0658a886162838fe18d5c32575f2eb1203d8aa"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/CLOCKS.md",
+      "bytes": 6471,
+      "sha256": "6a938025ecc8c732cf50464b9c85965f1561d35dd4c994eff8beb5a2c6809d95"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/COST.md",
+      "bytes": 4142,
+      "sha256": "999842d904c48aaca4e9496f4d05324ac53c64d7ed8210e6250aaf2e105cb59d"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/DISPLACEMENT.md",
+      "bytes": 7602,
+      "sha256": "6490bc01cb40fe2fe619031e46b8c0894131f022ce379b5fcf45fe0f331a1734"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/FIELD.md",
+      "bytes": 12776,
+      "sha256": "8b1c593f733ad5668dd5d2111fb2d6979a9232a1006af39eb6f0d2084454be91"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/INVENTORY.json",
+      "bytes": 13607,
+      "sha256": "63de4cb6617311519d74be66b78cd3726edc15aecd349569c6cbdb6dc48c4e8e"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/LABELS.md",
+      "bytes": 5932,
+      "sha256": "ed2430df7e1a2c79150d55563f0f33fdfec37f8fd7fa84798e2c4b3979a0658b"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/LOCAL.md",
+      "bytes": 14158,
+      "sha256": "18361184e6878bf4babe9751242d28b1a677cd8abd63ed9f149f1dc1fc11d508"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/MARKER.md",
+      "bytes": 9878,
+      "sha256": "9fe3de85b0395a4458596d14174e0606cc7c2138380f74bcf56f069c04c86562"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/MOMENTS.md",
+      "bytes": 6934,
+      "sha256": "0d1688b928f408aff8dff34551d6a178c66f11f1729614e5bb0394a46f443c52"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/NEAR.md",
+      "bytes": 8440,
+      "sha256": "e7b1f030ec5bc628bb20dd39bc94dbd62a88d3cbde17580ace3d6d7c64f5fe04"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/PREPARED.md",
+      "bytes": 2092,
+      "sha256": "3e27511526579d26f51d661614d574a12f1c50ec122b16b0dc81d28316f166c4"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/RELATED.md",
+      "bytes": 4223,
+      "sha256": "2a764213ac82f59d946162e267e83d6a02df433c67b3b126fb32dba88dbc44cd"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/SECOND.md",
+      "bytes": 3802,
+      "sha256": "ad9979f416bf6b93e787cb65f14eabcf7e7d1c9cbb05cd616dfad70f100ae013"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/SERIES.md",
+      "bytes": 5255,
+      "sha256": "2e157f43f46c9303ef356368992237bf62ddc79391553897db0013f2d96ad5a2"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/SOURCES.json",
+      "bytes": 23665,
+      "sha256": "23627643ee38f69b4485753f01180e961dd712508803e2a9ffd8a945f5778c94"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/SOURCES.md",
+      "bytes": 5918,
+      "sha256": "1c8093de7653724c4660849eb00547c000eee0cc510a531c44b2e4363ee896c9"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/TIDES.md",
+      "bytes": 11047,
+      "sha256": "6afa926fb8bf588914cfdfb178774d8e1f6216481c1eb3e5d52a8a31ac988947"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_boundary.py",
+      "bytes": 1790,
+      "sha256": "2eedabe890c5972331e6f550b14a5457a3932ca11e5b2608bcb54f2c8a44551c"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_budget.py",
+      "bytes": 3428,
+      "sha256": "ffb6a48c5c7153e8cef214e1dc25f37cb2aa1decbb4f4113e7b6ac7490932669"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_clocks.py",
+      "bytes": 3667,
+      "sha256": "831a15672021bcf209513ea2e69c92e1cdd119610356d82607aa48208553081c"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_cost.py",
+      "bytes": 1832,
+      "sha256": "6a6d0166711fdbfc8435f40b8e29ef86f49835532fd1ff2ac3dcd8e442d63e64"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_displacement.py",
+      "bytes": 2412,
+      "sha256": "e25884d5b3c85913516201d2b2fd9663bf48c52c083f77287abf7fa8077bda9f"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_field.py",
+      "bytes": 5970,
+      "sha256": "15724efa728bfce01fff077a96232154015736b4013396905ea3dac7b009552f"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_labels.py",
+      "bytes": 1850,
+      "sha256": "ec8cd9d789607b477dfcebff51c163c2b9586a9109f26f1b05f8f9f7df9cfc1f"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_local.py",
+      "bytes": 3540,
+      "sha256": "8fd4d26312a573e19c566abceb5995cb7c63a0c80212fdcfe3b9d2b4811567fc"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_marker.py",
+      "bytes": 2159,
+      "sha256": "68caeb2cdd0ab37a3769e166f93ae07061bebfd3ff0970f06ed0f43572c47770"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_moments.py",
+      "bytes": 4641,
+      "sha256": "b4aa6b2c3ddbfb4de270906d0d2a9086b73d4f94b6e9b6ad7f5d883451a4c0d0"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_near.py",
+      "bytes": 2830,
+      "sha256": "1a5f34ea94faa15000cf0676d532d46496de31d55a0620366dd3760ee0267b56"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_prepared.py",
+      "bytes": 869,
+      "sha256": "41093e9792003ea15f567f005d3d19ea27f9d404e9067d376bb8c04402123937"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_repair.py",
+      "bytes": 3727,
+      "sha256": "acaf099d9055357d7092035e088e6270866573d116f575c13778997373610e47"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_second.py",
+      "bytes": 6518,
+      "sha256": "e18847b1d6169f480e6f4eba89c8c59fdf98c37326fb49f570cf7d5bde5144f0"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_series.py",
+      "bytes": 2549,
+      "sha256": "9cd3b651948bee945e8e2341c9e687f6fc80ef396b2d3c606beb29e96b6da815"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/check_tides.py",
+      "bytes": 2418,
+      "sha256": "acc67f4808051317c1654e0ba865a21c56a082bff59476291a024e307641afcc"
+    },
+    {
+      "path": "checkpoint_2026_12_15/reach/series.py",
+      "bytes": 7116,
+      "sha256": "5baa86cf1a47bbcb0783cd334c538c6ab3429a0064c5cfb2277522c35741c092"
     },
     {
       "path": "checkpoint_2026_12_15/return_wave/00_READ_FIRST.md",
@@ -4398,18 +4584,18 @@
     },
     {
       "path": "docs/RESEARCH_STATUS.md",
-      "bytes": 54991,
-      "sha256": "81cff8a36fc7ca7e8add3b3c704d92437f23aad7b9b415992b87cebd4449a588"
+      "bytes": 55634,
+      "sha256": "8c571a0bc5e44318f361fc8c084a9c433289e8a0cc07d232f671dcc2037c9ac7"
     },
     {
       "path": "docs/ROADMAP.md",
-      "bytes": 22097,
-      "sha256": "323dbc9872ebe2283186011a71b2e8b32153112ea22788806790f0b6eb50d4e6"
+      "bytes": 22784,
+      "sha256": "d6cc0f824ab579b87684883f1ae36fe6a4dc5d8ee4e696dda858fa609a91126d"
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 54816,
-      "sha256": "f5220e9b8a4036e62857a1ed5c44ed9efa82018486eb017618c08d686081a691"
+      "bytes": 56690,
+      "sha256": "8698850223f14dc3b4a9faba0c38a51525e21b28dd69bb1dfd63899d1f8cdf47"
     },
     {
       "path": "docs/ZENODO_OPERATOR_UPDATE.md",
@@ -4428,8 +4614,8 @@
     },
     {
       "path": "verify.py",
-      "bytes": 49221,
-      "sha256": "2a249df8c007cc06b5c315152a5f29509af5e5100512cba687863da8992ffb7d"
+      "bytes": 51253,
+      "sha256": "6e157e0bdd64b320d0644ded360bcfd1162913cdaa758a1fcf22a127fb9898d0"
     }
   ]
 }

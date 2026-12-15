@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2026.12.15-candidate.39 — Local contraction during overall expansion
+
+- [Corrected the radiation label](checkpoint_2026_12_15/reach/LABELS.md) in the [two prescribed pulses](checkpoint_2026_12_15/memory/TRANSLATION.md). The previous formula left out the comoving oscillator energy of the reference state. The intended energy density and opposite local signs are recovered with the corrected label. The archived Edition 38 is unchanged.
+- [Derived local unforced examples](checkpoint_2026_12_15/reach/00_READ_FIRST.md) from contracting data, including a uniform-stress start. Tested the motion with two nonlinear solvers and examined what the freedom in the initial tides permits.
+- Established restrictions on a launch from zero field and gave a separate controlled preparation with nonzero stored energy. Added the literature and related-project comparisons.
+
 ## TOE-GitHub-2026.12.15-candidate.38 — Equal energy, opposite local motion
 
 The [finite memory study](checkpoint_2026_12_15/memory/00_READ_FIRST.md) gives exact phase comparisons on a round slice, tests which changes are possible under prescribed driving, and follows the quiet marker experiment through its first turn with 16,384 oscillators. Three grids and two independent uniform calculations test the numerical sensitivities. A change of oscillator composition gives an example of poor conditioning when inferring late response from early data. The earlier checkpoints remain unchanged.

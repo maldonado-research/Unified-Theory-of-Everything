@@ -1,0 +1,465 @@
+{
+  "scope": "Public version metadata for the exact creator name, with separate ORCID comparison. Only selected material examined beyond metadata. The ten name-only versions remain unattributed. Times delimit the Zenodo requests.",
+  "start_utc": "2026-12-15T07:01:03Z",
+  "end_utc": "2026-12-15T07:01:38Z",
+  "zenodo": {
+    "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=22&sort=mostrecent",
+    "latest": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&page=1&size=22&sort=mostrecent",
+    "page_lengths": [
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      13
+    ],
+    "versions": 189,
+    "orcid": "0009-0009-3937-6527",
+    "orcid_match_count": 179,
+    "name_only_matches": [
+      17872788,
+      17925419,
+      17934374,
+      17968738,
+      18048513,
+      18050020,
+      18050129,
+      18089007,
+      18103077,
+      18157426
+    ],
+    "concepts": 9,
+    "baseline": "https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/aad08dc70799223b8d67267853049dba2da0a1b8/checkpoint_2026_12_15/memory/INVENTORY.json",
+    "added": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.25224331",
+        "version": 25224331,
+        "title": "HDblast — Can the first decay products fit?"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.25222231",
+        "version": 25222231,
+        "title": "HDblast — Can the particle gas heat visible matter?"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.25221373",
+        "version": 25221373,
+        "title": "Unified Theory of Everything Research Program — Equal Energy, Opposite Local Motion"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.25221041",
+        "version": 25221041,
+        "title": "HDblast — Can repeated bursts heat the universe?"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.25221538",
+        "version": 25221538,
+        "title": "Mutation by Natural Dominance — Does picking the winner more often mean smaller losses?"
+      }
+    ],
+    "removed_or_reassigned": [],
+    "concept_inventory": [
+      {
+        "concept": 17088132,
+        "latest_version": 25224331,
+        "title": "HDblast — Can the first decay products fit?",
+        "versions": [
+          17968738,
+          18048513,
+          18089007,
+          18157426,
+          18158842,
+          18236838,
+          18341882,
+          18406745,
+          18807647,
+          19499967,
+          19747409,
+          20313949,
+          21367209,
+          21998599,
+          22285737,
+          22287013,
+          22347452,
+          23114217,
+          23225288,
+          23228395,
+          23244754,
+          23294979,
+          23335485,
+          24351089,
+          24351909,
+          24352252,
+          24352632,
+          24353248,
+          24353557,
+          24354293,
+          24354840,
+          24355584,
+          24355836,
+          24356257,
+          24356734,
+          24356875,
+          24357251,
+          24357388,
+          24358059,
+          24360096,
+          24361277,
+          24374531,
+          24375564,
+          24376497,
+          24377289,
+          24378057,
+          24378925,
+          24379598,
+          24380589,
+          24381850,
+          24382645,
+          24383815,
+          24385102,
+          24386416,
+          24387565,
+          24405438,
+          24406309,
+          24407401,
+          24407984,
+          24408924,
+          24409605,
+          24415138,
+          24423944,
+          24424913,
+          24426913,
+          24427724,
+          24429546,
+          24639135,
+          24738907,
+          24740500,
+          24754450,
+          24758091,
+          24761091,
+          24761858,
+          24762630,
+          24770231,
+          24787742,
+          24797763,
+          24816790,
+          24830916,
+          24840988,
+          24842019,
+          24844189,
+          24845501,
+          25040388,
+          25061640,
+          25109597,
+          25110042,
+          25110959,
+          25112620,
+          25113503,
+          25114652,
+          25128437,
+          25130128,
+          25132061,
+          25134675,
+          25135595,
+          25136221,
+          25137494,
+          25138060,
+          25140746,
+          25141685,
+          25142899,
+          25144818,
+          25149814,
+          25150904,
+          25160852,
+          25163479,
+          25165890,
+          25175926,
+          25177468,
+          25180533,
+          25199545,
+          25215372,
+          25216780,
+          25218502,
+          25219223,
+          25221041,
+          25222231,
+          25224331
+        ]
+      },
+      {
+        "concept": 17872787,
+        "latest_version": 25221373,
+        "title": "Unified Theory of Everything Research Program — Equal Energy, Opposite Local Motion",
+        "versions": [
+          17872788,
+          17925419,
+          18050020,
+          18165756,
+          18509529,
+          20241403,
+          22319172,
+          25113144,
+          25113578,
+          25114856,
+          25115404,
+          25128071,
+          25135184,
+          25135889,
+          25163715,
+          25165992,
+          25215354,
+          25216000,
+          25216929,
+          25217345,
+          25221373
+        ]
+      },
+      {
+        "concept": 23068055,
+        "latest_version": 25221538,
+        "title": "Mutation by Natural Dominance — Does picking the winner more often mean smaller losses?",
+        "versions": [
+          23068056,
+          23075312,
+          23113326,
+          23219776,
+          23970140,
+          24356344,
+          24356808,
+          24377555,
+          24377898,
+          24378187,
+          24379400,
+          24382132,
+          24409045,
+          24427132,
+          24427842,
+          24429958,
+          25115096,
+          25135424,
+          25135974,
+          25163958,
+          25215980,
+          25217994,
+          25221538
+        ]
+      },
+      {
+        "concept": 22922927,
+        "latest_version": 23111008,
+        "title": "HDBLAST: Scalar Junction Consistency and a Corrected Static de Sitter Branch",
+        "versions": [
+          22922928,
+          23111008
+        ]
+      },
+      {
+        "concept": 17335714,
+        "latest_version": 22398093,
+        "title": "Theory of Mutation by Natural Dominance (TMD) — v2.6.5: portable campaign execution and stricter result acceptance",
+        "versions": [
+          17934374,
+          18133653,
+          18166188,
+          18501085,
+          20186340,
+          22398093
+        ]
+      },
+      {
+        "concept": 18193771,
+        "latest_version": 22400470,
+        "title": "AntiMatter: Wilson-Line and Cosmology Audit - Efficiency-Dependent Energy Bounds and Reproducibility (v1.23.1)",
+        "versions": [
+          18193772,
+          18489895,
+          20186901,
+          22400470
+        ]
+      },
+      {
+        "concept": 18135951,
+        "latest_version": 22399940,
+        "title": "DMDE Triplepoint + CosmoGate: Five-Channel Weak-Rate Closure and Frozen-Pair Differential-Response Design (v0.9.20)",
+        "versions": [
+          18135952,
+          18165708,
+          18613652,
+          20187862,
+          22399940
+        ]
+      },
+      {
+        "concept": 18050128,
+        "latest_version": 22400638,
+        "title": "Quantized Horizon Response (HRF): Composite-Alternative Separation and Fixed-Conditioning GW250114 Replay - v5.3",
+        "versions": [
+          18050129,
+          18103077,
+          18166094,
+          18806067,
+          20192925,
+          22400638
+        ]
+      },
+      {
+        "concept": 17726159,
+        "latest_version": 20218030,
+        "title": "Einstein Audit for Faster-Than-Light Hidden Sectors (FTL-only): A2 Strict Protocol Freeze and Provider-Return Gate",
+        "versions": [
+          18499411,
+          20218030
+        ]
+      }
+    ]
+  },
+  "websites": {
+    "HDblast": {
+      "url": "https://maldonado-research.github.io/HDblast/",
+      "utc": "2026-12-15T07:01:03Z",
+      "sha256": "4047d06aaa102fa9a8b138bd84e6705b0082af55da3ac30f1fffc126c1ea5abe",
+      "headings": [
+        "The idea",
+        "Earlier findings (through 7 Oct 2026)",
+        "What comes next",
+        "Explore the research"
+      ],
+      "featured_study": "Can the first decay products fit?"
+    },
+    "projects/unified-theory-of-everything": {
+      "url": "https://maldonado-research.github.io/projects/unified-theory-of-everything/",
+      "utc": "2026-12-15T07:01:04Z",
+      "sha256": "ec1de703b9e75258e7eaa686eaed1187cfc567c7d038635915157eee4eb9efa9",
+      "headings": [
+        "Research status",
+        "Same energy, opposite local motion",
+        "What comes back from the falling shell?",
+        "Can a uniform pulse leave a pattern?"
+      ]
+    }
+  },
+  "github_scope": "Main branches sampled on 15 December 2026 UTC. Prior commits refer to the preceding memory study. File identifiers identify source versions consulted. The new work applies selected ideas to a different shell model.",
+  "github": {
+    "HDblast": {
+      "branch": "main",
+      "commit": "4447e082fa0114a0555dbdb9da4656e4c70a8738",
+      "baseline": "fcc3c69780783831985c298924ee676dbf771a44",
+      "comparison": "ahead",
+      "new_commits": 7,
+      "url": "https://github.com/maldonado-research/HDblast/tree/4447e082fa0114a0555dbdb9da4656e4c70a8738",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "0300357f794ce0fbdd8b4b97b3684f2a4fae6c42"
+        },
+        {
+          "path": "research/HDBLAST_PLASMA_20261215/bound.md",
+          "git_blob_sha1": "97a6926529f71bf390395ce73851a1583810d542"
+        },
+        {
+          "path": "research/HDBLAST_PLASMA_20261215/onset.md",
+          "git_blob_sha1": "fa63fba85cebe887095e6353ee55c078cdc8a605"
+        },
+        {
+          "path": "research/HDBLAST_PORTAL_20261215/flavor.md",
+          "git_blob_sha1": "85b173354c91bc1f549a2cb9c30f011fe3b9f3af"
+        },
+        {
+          "path": "research/HDBLAST_PORTAL_20261215/mixing.md",
+          "git_blob_sha1": "6c4f011b60a877b8663b38b32116a00dea8c8e4a"
+        },
+        {
+          "path": "research/HDBLAST_SEQUENCE_20261215/retention.md",
+          "git_blob_sha1": "8e6a73b9fcdf15e8f495aff7e0ac3e2b2e22c4ad"
+        }
+      ]
+    },
+    "AntiMatter": {
+      "branch": "main",
+      "commit": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "baseline": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "comparison": "identical",
+      "new_commits": 0,
+      "url": "https://github.com/maldonado-research/AntiMatter/tree/69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "3354272d6ed0fbcdaa0a6cf2c68d0d312b2aaaa5"
+        }
+      ]
+    },
+    "dmde-research": {
+      "branch": "main",
+      "commit": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "baseline": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "comparison": "identical",
+      "new_commits": 0,
+      "url": "https://github.com/maldonado-research/dmde-research/tree/34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "cee2209bd0de762ffcf5d0598455c9c9ff8b0aef"
+        }
+      ]
+    },
+    "black-holes-hrf": {
+      "branch": "main",
+      "commit": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "baseline": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "comparison": "identical",
+      "new_commits": 0,
+      "url": "https://github.com/maldonado-research/black-holes-hrf/tree/5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "486ad1dee022b8f3739a387e7557937cf2ffe3b8"
+        }
+      ]
+    },
+    "faster-than-light": {
+      "branch": "main",
+      "commit": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "baseline": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "comparison": "identical",
+      "new_commits": 0,
+      "url": "https://github.com/maldonado-research/faster-than-light/tree/65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "120646fae5ef915fa135e2aa8926795bd4ecae90"
+        }
+      ]
+    },
+    "Unified-Theory-of-Everything": {
+      "branch": "main",
+      "commit": "aad08dc70799223b8d67267853049dba2da0a1b8",
+      "baseline": "abfdadfd485233a4f141e7e3f750da9c6ef0c641",
+      "comparison": "ahead",
+      "new_commits": 2,
+      "url": "https://github.com/maldonado-research/Unified-Theory-of-Everything/tree/aad08dc70799223b8d67267853049dba2da0a1b8",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "b869a50182b060eea0ee59a9c0d75d1d59685221"
+        }
+      ]
+    },
+    "Millennium-Prize-Problems": {
+      "branch": "main",
+      "commit": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+      "baseline": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+      "comparison": "identical",
+      "new_commits": 0,
+      "url": "https://github.com/maldonado-research/Millennium-Prize-Problems/tree/ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "e1a4cfbc7f6d697e215feba76782725812c6fd34"
+        }
+      ]
+    }
+  }
+}
