@@ -284,3 +284,7 @@ In [new analytic families](../checkpoint_2026_12_15/reach/00_READ_FIRST.md) with
 ## Can the gravitational input be inferred?
 
 The [incoming wave calculation](../checkpoint_2026_12_15/causal/00_READ_FIRST.md) recovers a scalar characteristic profile on an early vacuum triangle from a prescribed local expansion contrast. Smooth cancellation fails at saturation for the specified trigger. The inverse requires material data and a time derivative of the rate. One cannot infer the full gravitational environment from a few local observations.
+
+## Can matter generate the wave?
+
+The [source analysis](../checkpoint_2026_12_15/incident/00_READ_FIRST.md) gives a linear initial wave and a minimum quadratic energy in the core. The original quiet preparation does not contain this disturbance. A prescribed redistribution can match particle moments with a changed spherical budget. A physical law generating that redistribution remains open.
