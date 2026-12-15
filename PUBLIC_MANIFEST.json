@@ -1,6 +1,6 @@
 {
   "schema": "toe-github-public-sha256-v1",
-  "release": "TOE-GitHub-2026.12.15-candidate.40",
+  "release": "TOE-GitHub-2026.12.15-candidate.41",
   "excluded_self_and_receipts": [
     "PUBLIC_MANIFEST.json",
     "SHA256SUMS.txt",
@@ -45,7 +45,8 @@
     "verification/RETURN_REPLAY_LINUX.json",
     "verification/MEMORY_REPLAY_LINUX.json",
     "verification/REACH_REPLAY_LINUX.json",
-    "verification/CAUSAL_REPLAY_LINUX.json"
+    "verification/CAUSAL_REPLAY_LINUX.json",
+    "verification/INCIDENT_REPLAY_LINUX.json"
   ],
   "files": [
     {
@@ -55,13 +56,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 46642,
-      "sha256": "5b42766007eb5a5095373b5c076108864340739f49263ec65f5f4429cafe12fc"
+      "bytes": 47408,
+      "sha256": "87f50157f2b1d8b5c71309dca3ad8fa2cdf182a91cf277f3ddecefc25f305d2f"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1304,
-      "sha256": "893e04d61c635b2d4581a3e7c2feae79740fae0600204f66496843159bc33d02"
+      "bytes": 1335,
+      "sha256": "2f57f8d181218fb76f5d03647dcb42a3d6c362d0d1134ec8290a7779875f5ee5"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -75,8 +76,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 35639,
-      "sha256": "f150890b5c7318382e9203e195a86752493948f7dd3ebd31c3eac116ff8daf19"
+      "bytes": 36576,
+      "sha256": "3d891d52f847a94a728c9d6af789715cbca10204b27809f880b7e2cf53597425"
     },
     {
       "path": "baseline/TOE_N00AK_r1_PUBLIC/00_READ_FIRST.md",
@@ -4019,6 +4020,156 @@
       "sha256": "439be246e2a5a5a111dfaf2f172634f06fd4336a6e79d16bf62bdb5c8b21e66e"
     },
     {
+      "path": "checkpoint_2026_12_15/incident/00_READ_FIRST.md",
+      "bytes": 3646,
+      "sha256": "46cfcc44aa1db97c043cad1c4834faa9763cec13f755937ebbc4f1cb2041fd65"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/DELAY.md",
+      "bytes": 8449,
+      "sha256": "7bbc550cab0ed0a9c58edbae7c30e67d04f5975046c71381da7c5e5a7aedf4c8"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/INVENTORY.json",
+      "bytes": 14504,
+      "sha256": "4ab86ed19f27112e36c9173fcbf208673e1558a56570d7f5609f5c5f4960380b"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/KINETIC.md",
+      "bytes": 7912,
+      "sha256": "bdc59bfddfafbedb83d1ccf10732a66cf9d97ee328616109504316c940aa30be"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/MINIMUM.md",
+      "bytes": 9851,
+      "sha256": "e9fd48b0ae60fa817a4a59300cedfb2f7a43c5c118642a950b8c8e354fa7fc17"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/NUMERICS.md",
+      "bytes": 6835,
+      "sha256": "507dbc5a26fb095c9110bdb29a8e93d1a6ca1f7201cb0486141503ee80cf0faf"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/PREPARATION.md",
+      "bytes": 6215,
+      "sha256": "81b065e1b5069039be46cd58e3e4100a70cfe593ab2f58712b65774509a55acc"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/REGULARITY.md",
+      "bytes": 16182,
+      "sha256": "dda67d0e0a2c9070a7fbecf3eee3a02cec0b9c4ab1665f861622b2a6ba0eb78e"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/RELATED.md",
+      "bytes": 10276,
+      "sha256": "77dfa3c96cba70d44d2fa97b419535ee48041af2af6b216389152d0d93ee0bfa"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/REPLAY.json",
+      "bytes": 5323,
+      "sha256": "b52f599e605fbd393382dbd2b326dc57194455f57d22e781088d4c8932cda872"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/SOURCE.md",
+      "bytes": 8731,
+      "sha256": "d5456687401473f8841674609c9575115146523726e99c4195ad89c83c448946"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/SOURCES.json",
+      "bytes": 43745,
+      "sha256": "9c37babda7b099d917633db03b570b87c7ffd20224e6c59aa180f95baf3bf03d"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/SOURCES.md",
+      "bytes": 10057,
+      "sha256": "feb3f055486c9727337a3ebcebfb55852a6f5ce1cefb4e73e579c16bfb9cecb1"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/STATIC.md",
+      "bytes": 3846,
+      "sha256": "29b0488b3e9d6fe68f7b2fe0e9189d4ebcb9d8208bc8b2e7d558d6f49a3cd736"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/SWITCH.md",
+      "bytes": 4008,
+      "sha256": "5b652a20d7625449d6a15cb5cc55e1b6b8797fd744ea4310523a1d1253877b4e"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/TRANSMISSION.md",
+      "bytes": 10571,
+      "sha256": "943c030e8f14ee62f3809370f14fccace3351252a0f140d048f2b2799c49881c"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/check_angular.py",
+      "bytes": 1291,
+      "sha256": "9a4c6ff1cb134d5e1758038ea39a2df062e9c984754a2fe7f463d89e25979ae0"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/check_bandwidth.py",
+      "bytes": 2666,
+      "sha256": "85064bde9828f9fa419618ef97e662bcb30bef4f579614d2e8b766534ee5679f"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/check_delay.py",
+      "bytes": 5317,
+      "sha256": "aa3b69c6e62688ade0455a323f7f8ebbb699d386f5419d733a0a29d8670a9e58"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/check_kinetic.py",
+      "bytes": 3533,
+      "sha256": "61888559ee09e536544357731b6dbf98d64f13d391aa3d234c9305e21850aec1"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/check_minimum.py",
+      "bytes": 3143,
+      "sha256": "c16f88490bf98566382fd51fd232a3bd24b768ee150af5309e76b862301ce987"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/check_regularity.py",
+      "bytes": 5245,
+      "sha256": "ff4f575153565f7619fe0178ce9afd6addaa6a1b77157814b1b094ce6e6c87e8"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/check_source.py",
+      "bytes": 2742,
+      "sha256": "8f596145956822b8ede84822c8d6de2625b9a1d0eea6fab43eb1aca3d35d1a98"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/check_static.py",
+      "bytes": 2513,
+      "sha256": "5072cb4af5a6731043fea83b9b1fbfe316da8a2dfbe7e55bbad178b4cb30f51e"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/check_transmission.py",
+      "bytes": 4681,
+      "sha256": "e23caf3317e34561430aa1ec3b90b85d7ceaa235004a8ff32b03c6526386a09c"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/check_transport.py",
+      "bytes": 1812,
+      "sha256": "5eae9046f724d76d15254d02c04440155cd9cf5c8a9a540f2594ded7b10f12da"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/figure.py",
+      "bytes": 2557,
+      "sha256": "a55ae02af68c884e894a9d2d9c4adb4f2bcf7226942fe2ce7d37c3ba35574295"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/preparation.png",
+      "bytes": 87089,
+      "sha256": "a1c740f2a53e425b245ab77e87d285317f29931fed438cc49b9d6855655805e9"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/receiver.py",
+      "bytes": 3930,
+      "sha256": "9bfa30da704fb0e541a7cdde0cb6b7b5ae1d174e37c205ec11c362fed938f8e1"
+    },
+    {
+      "path": "checkpoint_2026_12_15/incident/transport.py",
+      "bytes": 10694,
+      "sha256": "c6993557246e19597be6e978cdfd2ea565985cfacdc0df32e019d231a530bd86"
+    },
+    {
       "path": "checkpoint_2026_12_15/memory/00_READ_FIRST.md",
       "bytes": 4058,
       "sha256": "f31866c15ddff6c31649647947bbdce2de7d28feade6a7a97683b5d9c581cbc3"
@@ -4775,18 +4926,18 @@
     },
     {
       "path": "docs/RESEARCH_STATUS.md",
-      "bytes": 56095,
-      "sha256": "67187fffdb25aca07044e422d4f93f296bf93799aebe40863d9452c1c37a7192"
+      "bytes": 56490,
+      "sha256": "8263e60f39ad2b5fc58b451bf0f4130e0b38541853860bd139325997ca9a85b1"
     },
     {
       "path": "docs/ROADMAP.md",
-      "bytes": 23273,
-      "sha256": "19d4cb2f9cc7e9e9af501897563a2d2a635a84abed187fe0a54e5bd6f41e7e3c"
+      "bytes": 23665,
+      "sha256": "bd1490a80607ce9a8c11e2653c4c17966ef72765c4bbb1940bf16181218b072c"
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 59616,
-      "sha256": "cff7beb248b2892857d165541338feac19a360bcfe79986c7f461e3997460d2c"
+      "bytes": 61060,
+      "sha256": "877625b55cedb0963c05c19e06ed5ca59b0b7c45ba46bc7d9b5326cee8675cec"
     },
     {
       "path": "docs/ZENODO_OPERATOR_UPDATE.md",
@@ -4810,8 +4961,8 @@
     },
     {
       "path": "verify.py",
-      "bytes": 53276,
-      "sha256": "08c1deac1b36c89063fdfa0b0d72933589dc015d4b81b2d1d676c98a4e87896a"
+      "bytes": 54667,
+      "sha256": "0ee8810622af46dcd73395442b7fe32d516d58ce4348e1a4f152a927e54122ac"
     }
   ]
 }

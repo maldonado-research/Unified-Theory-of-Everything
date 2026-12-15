@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2026.12.15-candidate.41 — Wave preparation and matter sources
+
+- [Propagated the required input](checkpoint_2026_12_15/incident/00_READ_FIRST.md) through moving dust into the core. Derived causal restrictions and a sharp minimum for a positive master-field energy. Tested two initial waves and a reversed-velocity control.
+- Linked the clamped trigger to a tidal curvature step and studied the cost of finite bandwidth. With a rounded trigger, an independently prepared disturbance can hide the early signal.
+- Derived a compact-source obstruction under the null energy condition and constructed positive particle moments with a changed spherical budget. A fixed binary collision kernel cannot supply the switch from stationary data at first order.
+
 ## TOE-GitHub-2026.12.15-candidate.40 — Incoming gravitational waves and local expansion
 
 - [Reconstructed an incoming profile](checkpoint_2026_12_15/causal/INVERSE.md) from equal-clock expansion in the linear scalar model. Identified the obstruction to smooth cancellation across the specified trigger and checked the cubic return in forward evolution. Compared a smoothed trigger and quantified the growth of the required third derivative as its transition narrows.

@@ -1,0 +1,1214 @@
+{
+  "date_utc": "2026-12-15",
+  "index": "Firecrawl research_search_papers",
+  "scope": "Targeted searches on static scalar gravitational modes, AdS boundary and energy terms, controllability, wave sources, evolving shells, propagation of curvature discontinuities, compact stresses, stationary particle distributions and relativistic kinetic theory. Date filters are search parameters rather than guarantees about individual records. Ranked identifiers record search output. Different indices can assign different identifiers to the same paper. The PDFs are a selection, with specific passages of the cited papers used for comparison.",
+  "counts": {
+    "searches": 39,
+    "date_filtered": 10,
+    "ranked_hits": 390,
+    "distinct_primary_ids": 311,
+    "versioned_pdfs": 57,
+    "reused_pdf_files": 0,
+    "cited_in_comparison": 21
+  },
+  "queries": [
+    {
+      "query": "Kodama Ishibashi master equation sources scalar perturbations higher dimensional gravity brane",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1306.4927",
+        "arxiv:hep-th/0004160",
+        "arxiv:1909.04049",
+        "arxiv:hep-th/0104185",
+        "arxiv:1004.3962",
+        "arxiv:1809.05144",
+        "arxiv:hep-th/0411267",
+        "arxiv:hep-th/0409302",
+        "arxiv:astro-ph/0107245",
+        "arxiv:hep-th/0609028"
+      ]
+    },
+    {
+      "query": "boundary controllability sidewise tracking 1D wave equation target opposite end Ervedoza Zuazua",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2101.00473",
+        "arxiv:2308.04906",
+        "arxiv:1505.05017",
+        "arxiv:1702.04818",
+        "arxiv:1706.04246",
+        "arxiv:1301.2149",
+        "arxiv:2310.00314",
+        "arxiv:2512.20446",
+        "arxiv:2108.04159",
+        "arxiv:2501.06672"
+      ]
+    },
+    {
+      "query": "initial boundary value problem Einstein equations incoming gravitational radiation timelike boundary Weyl scalar boundary control",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:0707.2797",
+        "arxiv:gr-qc/0606053",
+        "arxiv:0910.5763",
+        "arxiv:2604.24931",
+        "arxiv:2006.01498",
+        "arxiv:gr-qc/0608051",
+        "arxiv:1807.04212",
+        "pmcid:PMC12612028",
+        "arxiv:2609.31928",
+        "arxiv:2105.09515"
+      ]
+    },
+    {
+      "query": "higher dimensional gravitational waves particle infall sources scalar Kodama Ishibashi stress energy emitted energy",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC5255938",
+        "arxiv:hep-th/0212168",
+        "arxiv:hep-th/0309203",
+        "arxiv:1306.4927",
+        "arxiv:1011.0742",
+        "arxiv:1010.3874",
+        "arxiv:gr-qc/9701001",
+        "arxiv:1211.1679",
+        "arxiv:2109.10600",
+        "arxiv:1609.01292"
+      ]
+    },
+    {
+      "query": "Israel junction scalar perturbations brane master equation anisotropic stress scalar boundary conditions AdS moving brane",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0004160",
+        "arxiv:hep-th/0409302",
+        "arxiv:hep-th/0005239",
+        "arxiv:hep-th/0610265",
+        "arxiv:hep-th/0205084",
+        "arxiv:hep-th/0411056",
+        "arxiv:hep-th/0108003",
+        "arxiv:hep-th/0412064",
+        "arxiv:hep-th/0408222",
+        "arxiv:astro-ph/0407263"
+      ]
+    },
+    {
+      "query": "gravitational waves thin shell oscillations junction conditions emitted radiation Regge Wheeler perturbations",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2610.03798",
+        "arxiv:2604.05980",
+        "arxiv:0909.0287",
+        "arxiv:2407.02718",
+        "arxiv:gr-qc/0502028",
+        "arxiv:2506.00367",
+        "arxiv:gr-qc/0610131",
+        "arxiv:2509.08099",
+        "arxiv:2507.15720",
+        "arxiv:gr-qc/0104061"
+      ]
+    },
+    {
+      "query": "characteristic constraints Einstein vacuum equations null gluing gravitational pulses",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2304.08455",
+        "arxiv:2107.02449",
+        "arxiv:2610.35836",
+        "arxiv:1301.1072",
+        "arxiv:2211.15742",
+        "arxiv:2107.02441",
+        "arxiv:1006.4467",
+        "arxiv:2408.10859",
+        "arxiv:2210.09663",
+        "arxiv:2101.08353"
+      ]
+    },
+    {
+      "query": "five dimensional gravitational radiation tails compact source retarded power energy balance",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2109.10586",
+        "arxiv:gr-qc/9603048",
+        "arxiv:hep-th/0212168",
+        "arxiv:2304.11186",
+        "arxiv:2610.42057",
+        "arxiv:2109.10600",
+        "pmid:10020819",
+        "pmcid:PMC5255899",
+        "arxiv:2201.11804",
+        "arxiv:1512.04607"
+      ]
+    },
+    {
+      "query": "quasilocal gravitational energy flux timelike boundary Einstein canonical energy thin shells",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:gr-qc/0008030",
+        "pmid:10015717",
+        "arxiv:gr-qc/9907072",
+        "arxiv:2006.10068",
+        "arxiv:gr-qc/0508026",
+        "arxiv:gr-qc/9806078",
+        "arxiv:2006.12162",
+        "arxiv:1206.6512",
+        "pmid:10017039",
+        "arxiv:gr-qc/9906063"
+      ]
+    },
+    {
+      "query": "linear boundary control hyperbolic systems tracking sidewise wave equation",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2610.41632",
+        "arxiv:2610.31225",
+        "arxiv:2610.13577",
+        "arxiv:2510.10363",
+        "arxiv:2609.14601",
+        "arxiv:2610.00140",
+        "arxiv:2608.09648",
+        "arxiv:2607.22881",
+        "arxiv:2607.21060",
+        "arxiv:2605.28189"
+      ]
+    },
+    {
+      "query": "perturbations timelike boundaries vacuum general relativity initial boundary conditions radiation Friedrich Nagy",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.09801",
+        "arxiv:2612.00157",
+        "arxiv:2611.28989",
+        "arxiv:2605.11080",
+        "arxiv:2610.40778",
+        "arxiv:2610.40783",
+        "arxiv:2006.12162",
+        "arxiv:2510.22346",
+        "arxiv:2610.10529",
+        "arxiv:2609.31928"
+      ]
+    },
+    {
+      "query": "braneworld gravity gravitational wave source emitted extra dimensions retarded scalar perturbations brane",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.20096",
+        "arxiv:2611.31279",
+        "arxiv:2611.11211",
+        "arxiv:2611.00980",
+        "arxiv:2501.00477",
+        "arxiv:2610.39252",
+        "arxiv:2610.35096",
+        "arxiv:2610.26623",
+        "arxiv:2610.11855",
+        "arxiv:2610.09325"
+      ]
+    },
+    {
+      "query": "gauge invariant energy flux gravitational waves higher dimensions Kodama Ishibashi perturbations master functions",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.20461",
+        "arxiv:2611.35122",
+        "arxiv:2611.30754",
+        "arxiv:2407.02076",
+        "arxiv:2611.31279",
+        "arxiv:2611.21591",
+        "arxiv:2611.15321",
+        "arxiv:2611.13462",
+        "arxiv:2611.00980",
+        "arxiv:2610.27116"
+      ]
+    },
+    {
+      "query": "characteristic gluing vacuum Einstein equations controllability",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.11700",
+        "arxiv:2612.00157",
+        "arxiv:2611.31019",
+        "arxiv:2611.23396",
+        "arxiv:2610.39262",
+        "arxiv:2610.35836",
+        "arxiv:2610.34555",
+        "arxiv:2610.33372",
+        "arxiv:2610.30263",
+        "arxiv:2610.10425"
+      ]
+    },
+    {
+      "query": "massive thin shell gravitational perturbations junction conditions radiative response",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.04386",
+        "arxiv:2611.35408",
+        "arxiv:2605.11080",
+        "arxiv:2611.07341",
+        "arxiv:2611.07183",
+        "arxiv:2610.35407",
+        "arxiv:2610.35938",
+        "arxiv:2610.30396",
+        "arxiv:2610.18977",
+        "arxiv:2610.17629"
+      ]
+    },
+    {
+      "query": "Master equations for perturbations of generalised static black holes with charge in higher dimensions Ishibashi Kodama",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0308128",
+        "arxiv:1909.04049",
+        "arxiv:hep-th/0411267",
+        "arxiv:0708.0017",
+        "arxiv:gr-qc/0312012",
+        "arxiv:1306.4927",
+        "arxiv:1103.6148",
+        "arxiv:1102.1785",
+        "arxiv:1005.1367",
+        "arxiv:1809.05144"
+      ]
+    },
+    {
+      "query": "five dimensional thin shell black hole exact scalar gravitational wave radiation braneworld junction gauge invariant source tension stress",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2209.04262",
+        "arxiv:1901.10828",
+        "arxiv:hep-th/9909134",
+        "arxiv:2508.20937",
+        "arxiv:hep-th/0004067",
+        "arxiv:2201.11804",
+        "arxiv:2109.10600",
+        "arxiv:1405.1433",
+        "arxiv:1404.0712",
+        "arxiv:hep-th/0607034"
+      ]
+    },
+    {
+      "query": "anisotropic stresses brane bulk gravity scalar gravitational perturbations dynamical boundary condition master variable source",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:astro-ph/0107245",
+        "arxiv:hep-th/0004160",
+        "arxiv:hep-th/0409302",
+        "arxiv:hep-th/0004166",
+        "arxiv:astro-ph/0701015",
+        "arxiv:hep-th/0205084",
+        "arxiv:hep-th/0012044",
+        "arxiv:gr-qc/0111033",
+        "arxiv:hep-th/0012116",
+        "arxiv:hep-th/0403155"
+      ]
+    },
+    {
+      "query": "finite radius boundary gravitational flux anti de Sitter Kodama Ishibashi symplectic flux master scalar perturbations",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2609.31928",
+        "arxiv:1504.07580",
+        "arxiv:1302.1580",
+        "arxiv:1909.04049",
+        "arxiv:1512.00723",
+        "arxiv:1306.4927",
+        "arxiv:hep-th/0308128",
+        "arxiv:2401.13030",
+        "arxiv:2410.23545",
+        "arxiv:0709.2388"
+      ]
+    },
+    {
+      "query": "Dynamics in non globally hyperbolic static spacetimes anti de sitter Wald Ishibashi gravitational perturbation",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0402184",
+        "arxiv:1611.03534",
+        "arxiv:1904.10920",
+        "arxiv:2609.10805",
+        "arxiv:0812.0152",
+        "arxiv:2610.22274",
+        "arxiv:2408.02251",
+        "arxiv:1110.6794",
+        "arxiv:1303.5944",
+        "arxiv:2507.20661"
+      ]
+    },
+    {
+      "query": "AdS vacuum regular gravitational scalar perturbations Dirichlet wall radial solution hypergeometric Kodama Ishibashi",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1504.07580",
+        "arxiv:hep-th/0609028",
+        "arxiv:0709.2388",
+        "arxiv:2609.31928",
+        "arxiv:1909.04049",
+        "arxiv:1302.1580",
+        "arxiv:2401.13030",
+        "arxiv:2408.02251",
+        "arxiv:2607.15731",
+        "arxiv:2410.23545"
+      ]
+    },
+    {
+      "query": "positive energy higher dimensional scalar gravitational perturbations S-deformation Schwarzschild anti de Sitter Kodama Ishibashi",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1909.04049",
+        "arxiv:hep-th/0703231",
+        "arxiv:hep-th/0308128",
+        "arxiv:1306.4927",
+        "arxiv:hep-th/0411267",
+        "arxiv:hep-th/0305147",
+        "arxiv:hep-th/0609028",
+        "arxiv:1809.05144",
+        "arxiv:1812.11742",
+        "arxiv:0709.2388"
+      ]
+    },
+    {
+      "query": "canonical energy stability perturbations gravitational Schwarzschild AdS boundary symplectic flux master field",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2408.02251",
+        "arxiv:1103.3672",
+        "arxiv:gr-qc/0105103",
+        "arxiv:2202.12360",
+        "arxiv:1201.0463",
+        "arxiv:1611.03534",
+        "arxiv:hep-th/0612065",
+        "arxiv:1512.00723",
+        "arxiv:1603.03749",
+        "arxiv:1602.04524"
+      ]
+    },
+    {
+      "query": "anti de Sitter gravity Kodama Ishibashi scalar modes static tidal response",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.13401",
+        "arxiv:2611.35122",
+        "arxiv:2611.30754",
+        "arxiv:2611.07341",
+        "arxiv:2610.41247",
+        "arxiv:2610.40778",
+        "arxiv:2610.38887",
+        "arxiv:2610.27246",
+        "arxiv:2610.24625",
+        "arxiv:2610.28670"
+      ]
+    },
+    {
+      "query": "propagation of gravitational shock waves vacuum Einstein Lipschitz metric bounded discontinuities curvature Hadamard null rough characteristic data",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1301.1072",
+        "arxiv:1209.1130",
+        "arxiv:2101.08353",
+        "arxiv:1610.02390",
+        "arxiv:2106.05479",
+        "pmcid:PMC11041676",
+        "arxiv:1112.1803",
+        "pmid:10013773",
+        "arxiv:1004.0427",
+        "arxiv:1006.4467"
+      ]
+    },
+    {
+      "query": "null junctions gravitational discontinuities curvature across hypersurface Rankine Hugoniot gravitational shock waves regularity Lipschitz",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1303.1408",
+        "arxiv:1610.02390",
+        "arxiv:gr-qc/0201054",
+        "arxiv:2006.13010",
+        "arxiv:1704.08570",
+        "pmcid:PMC11041676",
+        "arxiv:0704.0103",
+        "arxiv:2603.04645",
+        "arxiv:2101.08353",
+        "arxiv:0712.0122"
+      ]
+    },
+    {
+      "query": "gravitational impulse vacuum Einstein equations weak null singularity impulsive wave classical regularity propagation curvature",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.16383",
+        "arxiv:2612.13961",
+        "arxiv:2612.00640",
+        "arxiv:2612.00108",
+        "arxiv:2611.27367",
+        "arxiv:2611.15318",
+        "arxiv:2610.31238",
+        "arxiv:2605.14658",
+        "arxiv:2605.03428",
+        "arxiv:2610.04960"
+      ]
+    },
+    {
+      "query": "relativistic kinetic theory curved spacetime H theorem relativistic Boltzmann binary collision detailed balance entropy production collisional invariants moments Sarbach",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2609.22837",
+        "pmcid:PMC7818102",
+        "pmcid:PMC11119737",
+        "arxiv:2106.09235",
+        "arxiv:1709.03027",
+        "arxiv:1607.05245",
+        "arxiv:1311.3532",
+        "arxiv:hep-th/9508122",
+        "pmcid:PMC8774792",
+        "arxiv:0902.1762"
+      ]
+    },
+    {
+      "query": "Relativistic kinetic theory mass shell moments tensor conserved Einstein Boltzmann equation H theorem nonnegative production",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2509.02037",
+        "pmcid:PMC8774792",
+        "arxiv:1502.06966",
+        "arxiv:2611.26087",
+        "pmcid:PMC7818102",
+        "arxiv:2302.09097",
+        "arxiv:1311.3532",
+        "arxiv:2310.07481",
+        "arxiv:2607.09463",
+        "arxiv:hep-th/9508122"
+      ]
+    },
+    {
+      "query": "spherically symmetric Einstein Vlasov stationary solutions geodesic invariant energy angular momentum ansatz compact support Rein Rendall",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2001.08645",
+        "arxiv:gr-qc/9812061",
+        "arxiv:1610.08908",
+        "arxiv:gr-qc/0112009",
+        "arxiv:gr-qc/0107076",
+        "arxiv:gr-qc/0012059",
+        "arxiv:0908.2401",
+        "arxiv:gr-qc/0611053",
+        "arxiv:2612.13982",
+        "arxiv:gr-qc/0605097"
+      ]
+    },
+    {
+      "query": "Einstein cluster tangential pressure circular geodesics angular momentum counter rotation anisotropic Einstein equations",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2311.18622",
+        "arxiv:2612.16367",
+        "arxiv:2202.00010",
+        "arxiv:2511.15540",
+        "arxiv:gr-qc/0110017",
+        "pmid:41349060",
+        "arxiv:2610.06523",
+        "arxiv:0705.1756",
+        "arxiv:1803.02344",
+        "arxiv:1009.2169"
+      ]
+    },
+    {
+      "query": "conserved stress energy compact spacetime support vacuum conservation theorem dominant null energy condition Carter Minguzzi",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:gr-qc/0007021",
+        "arxiv:0803.1704",
+        "arxiv:2107.04791",
+        "arxiv:1708.04211",
+        "arxiv:1406.5915",
+        "arxiv:1004.0525",
+        "pmcid:PMC13236791",
+        "arxiv:2404.03095",
+        "arxiv:2009.12057",
+        "arxiv:1406.5919"
+      ]
+    },
+    {
+      "query": "null energy condition compact support spacetime conserved stress tensor virial nonexistence anti de Sitter theorem",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:gr-qc/0007021",
+        "arxiv:gr-qc/0402099",
+        "pmcid:PMC12075321",
+        "pmid:37027862",
+        "arxiv:hep-th/9904017",
+        "arxiv:hep-th/0209248",
+        "arxiv:1904.11967",
+        "arxiv:2009.12057",
+        "arxiv:gr-qc/0209036",
+        "arxiv:hep-th/9902121"
+      ]
+    },
+    {
+      "query": "Einstein Vlasov anti de Sitter static spherically symmetric steady states massive particles compact support",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.20737",
+        "arxiv:2612.13982",
+        "arxiv:2611.06527",
+        "arxiv:2610.34555",
+        "arxiv:2610.27246",
+        "arxiv:2610.28670",
+        "arxiv:2610.09436",
+        "arxiv:2610.03862",
+        "arxiv:2410.04758",
+        "arxiv:2609.31348"
+      ]
+    },
+    {
+      "query": "Einstein cluster nonzero tangential pressure circular geodesics anisotropic compact dark matter",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.16367",
+        "arxiv:2612.12303",
+        "arxiv:2612.03078",
+        "arxiv:2612.00067",
+        "arxiv:2611.35012",
+        "arxiv:2611.11314",
+        "arxiv:2611.08145",
+        "arxiv:2611.09974",
+        "arxiv:2610.35974",
+        "arxiv:2511.15540"
+      ]
+    },
+    {
+      "query": "Vlasov Einstein negative cosmological constant static spherically symmetric solution asymptotically anti de Sitter regular steady collisionless Rein compact support",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1704.08685",
+        "arxiv:1409.5333",
+        "arxiv:1812.04274",
+        "arxiv:2612.13982",
+        "arxiv:gr-qc/0112009",
+        "arxiv:1610.08908",
+        "arxiv:2001.08645",
+        "arxiv:math-ph/9810014",
+        "arxiv:gr-qc/0702137",
+        "arxiv:gr-qc/9304028"
+      ]
+    },
+    {
+      "query": "vacuum conservation theorem Carter dominant energy condition spacetime Hawking Ellis conservation principle stress energy tensor divergence compact support",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:gr-qc/0404074",
+        "arxiv:gr-qc/0503065",
+        "arxiv:gr-qc/0110050",
+        "arxiv:gr-qc/0205010",
+        "arxiv:1406.5915",
+        "arxiv:2102.13551",
+        "arxiv:1004.0525",
+        "arxiv:gr-qc/9604009",
+        "arxiv:2006.10068",
+        "pmid:10021200"
+      ]
+    },
+    {
+      "query": "Laue theorem virial energy stress tensor general relativity conservation divergence-free integrated stress",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1808.09320",
+        "arxiv:2004.03641",
+        "arxiv:2612.04127",
+        "arxiv:gr-qc/0404074",
+        "arxiv:astro-ph/0312414",
+        "arxiv:gr-qc/9911025",
+        "arxiv:gr-qc/0608096",
+        "arxiv:0903.5225",
+        "arxiv:1702.01642",
+        "arxiv:1811.09844"
+      ]
+    },
+    {
+      "query": "Einstein cluster higher dimensions circular orbit counter rotating particles generalization anisotropic pressure",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:astro-ph/0703466",
+        "arxiv:2311.18622",
+        "arxiv:2511.13086",
+        "arxiv:2104.00427",
+        "arxiv:2610.06523",
+        "arxiv:2202.00010",
+        "arxiv:2612.16367",
+        "arxiv:1603.08263",
+        "arxiv:0807.2792",
+        "arxiv:gr-qc/9902041"
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "primary_id": "arxiv:hep-th/0004160",
+      "url": "https://arxiv.org/pdf/hep-th/0004160v3",
+      "version_date": "7 Aug 2000",
+      "title": "Brane World Cosmology - Gauge-Invariant Formalism for Perturbation",
+      "sha256": "6e1a73c892f605a60b58d4f4bf553a2c7896cd5dee6237da10c9e02a1907dc04",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0012116",
+      "url": "https://arxiv.org/pdf/hep-th/0012116v1",
+      "version_date": "13 Dec 2000",
+      "title": "Cosmological Perturbations in Brane Worlds: Brane Bending and Anisotropic Stresses",
+      "sha256": "f772468b403d938deb89fb2a26a128ae7108aac78f6740898b0886b9bae38faf",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:hep-th/0104185",
+      "url": "https://arxiv.org/pdf/hep-th/0104185v4",
+      "version_date": "6 Jun 2001",
+      "title": "Integro-differential equation for brane-world cosmological perturbations",
+      "sha256": "836396689312ae1fc5525fab59a04b6be7b773f065b546b88588796c691aff1d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0201054",
+      "url": "https://arxiv.org/pdf/gr-qc/0201054v1",
+      "version_date": "16 Jan 2002",
+      "title": "Geometry of General Hypersurfaces in Spacetime: Junction Conditions",
+      "sha256": "5b8cc16b83cb461c6b09cd33d18a37e2c006972b90cfb2bf2497271ab596c865",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0205010",
+      "url": "https://arxiv.org/pdf/gr-qc/0205010v1",
+      "version_date": "2 May 2002",
+      "title": "Energy dominance and the Hawking Ellis vacuum conservation theorem",
+      "sha256": "51ff333ee1bf11caafebf3c1394fd80347549c2eed3409fdcccd336725a55a42",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0305147",
+      "url": "https://arxiv.org/pdf/hep-th/0305147v3",
+      "version_date": "30 Sep 2003",
+      "title": "A master equation for gravitational perturbations of maximally symmetric black holes in higher dimensions",
+      "sha256": "e1f58faac2dcad3759d9aa092eccc1ba9d0fc857b44bc4025fb5b62af5706c6e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0308128",
+      "url": "https://arxiv.org/pdf/hep-th/0308128v4",
+      "version_date": "2 Mar 2004",
+      "title": "Master equations for perturbations of generalised static black holes with charge in higher dimensions",
+      "sha256": "317219dcee4b2195b0a4c06c9d984daeb5f594f403235b653c6771a5beedcaf6",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0402184",
+      "url": "https://arxiv.org/pdf/hep-th/0402184v4",
+      "version_date": "6 May 2004",
+      "title": "Dynamics in Non-Globally-Hyperbolic Static Spacetimes III: Anti-de Sitter Spacetime",
+      "sha256": "e3c5c16f387fdf0b8b059aae9a8cd85ab5ffd8bbdbf81ee6e1e848c7706939d8",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0412064",
+      "url": "https://arxiv.org/pdf/hep-th/0412064v1",
+      "version_date": "7 Dec 2004",
+      "title": "Linearized Israel Matching Conditions for Cosmological Perturbations in a Moving Brane Background",
+      "sha256": "42976e32704aed130fe2ba8029c7b545dd9c12bac3648c755cec91318cc3667b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0606053",
+      "url": "https://arxiv.org/pdf/gr-qc/0606053v2",
+      "version_date": "6 Sep 2006",
+      "title": "Stable radiation-controlling boundary conditions for the generalized harmonic Einstein equations",
+      "sha256": "bf5aa6c5fe0a5561fbe04ec4fb07d5a4a03192acae92dc275ea3d9c8acd33899",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0705.1756",
+      "url": "https://arxiv.org/pdf/0705.1756v2",
+      "version_date": "24 May 2007",
+      "title": "On Einstein clusters as galactic dark matter halos",
+      "sha256": "65127e52fb3b2b0a69b872d3d5833cfb4eb1f575c8cbcb19f8d2eecdba7bd819",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:0712.0122",
+      "url": "https://arxiv.org/pdf/0712.0122v1",
+      "version_date": "2 Dec 2007",
+      "title": "Definition and stability of Lorentzian manifolds with distributional curvature",
+      "sha256": "2080fa0461e24b6dbda4c70ac045cee57ed846a1bebe3c4087e8700dd7fbd2eb",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0909.0287",
+      "url": "https://arxiv.org/pdf/0909.0287v2",
+      "version_date": "14 Dec 2009",
+      "title": "Gravitational wave signatures of the absence of an event horizon. I. Nonradial oscillations of a thin-shell gravastar",
+      "sha256": "39ab302e5993df4d03bc11cf6480859663e53c86d7b75990bc064b79452d9c23",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1010.3874",
+      "url": "https://arxiv.org/pdf/1010.3874v1",
+      "version_date": "19 Oct 2010",
+      "title": "Up to eleven: radiation from particles with arbitrary energy falling into higher-dimensional black holes",
+      "sha256": "4d7a184de194a3513d330067ff22cfb14c94e07360dee487fb31e86206e9c8df",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1011.0742",
+      "url": "https://arxiv.org/pdf/1011.0742v2",
+      "version_date": "14 Feb 2011",
+      "title": "Head-on collisions of unequal mass black holes in D=5 dimensions",
+      "sha256": "ffcfb9937a48bd275a2dc6e2f702d2925aeecabbba27e8fc35d9d9e31f991705",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1201.0463",
+      "url": "https://arxiv.org/pdf/1201.0463v4",
+      "version_date": "4 Sep 2012",
+      "title": "Stability of Black Holes and Black Branes",
+      "sha256": "8389c8b07a1a72d36349e34708d33f6361e2fca61c1d51f0229f85724227ad89",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1209.1130",
+      "url": "https://arxiv.org/pdf/1209.1130v2",
+      "version_date": "18 Jul 2014",
+      "title": "Local Propagation of Impulsive Gravitational Waves",
+      "sha256": "58a9180a525f67d7b050074276bd3025c999d6399e62297daf52e463bbed336f",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1306.4927",
+      "url": "https://arxiv.org/pdf/1306.4927v1",
+      "version_date": "20 Jun 2013",
+      "title": "Generalized Formalism in Gauge-Invariant Gravitational Perturbations",
+      "sha256": "ce4cd7fd2305cea7f5b6d149f1fa9e7e00b49c0bfe53ef23a7041ed75219b1f7",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1311.3532",
+      "url": "https://arxiv.org/pdf/1311.3532v1",
+      "version_date": "14 Nov 2013",
+      "title": "Tangent bundle formulation of a charged gas",
+      "sha256": "e492ab84c3815b7f261cc234ac28ea1acb824fb91d41a292f16225d6afb84851",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1405.1433",
+      "url": "https://arxiv.org/pdf/1405.1433v1",
+      "version_date": "6 May 2014",
+      "title": "Collapsing thin shells with rotation",
+      "sha256": "ec89524b0529185f3759bdee3acf253e43ea707fcf941af12a05c88681764110",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1406.5915",
+      "url": "https://arxiv.org/pdf/1406.5915v3",
+      "version_date": "28 Feb 2015",
+      "title": "The vacuum conservation theorem",
+      "sha256": "765248076f66215650d14c23ef101e9e9d4b52b1c51f062fca95c163d3a29bd7",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1409.5333",
+      "url": "https://arxiv.org/pdf/1409.5333v1",
+      "version_date": "18 Sep 2014",
+      "title": "Static solutions to the Einstein-Vlasov system with non-vanishing cosmological constant",
+      "sha256": "f0059d347a4e3b5ee29e60273524eb5d4bd74be97169b9cc838e94e5c087ca11",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1504.07580",
+      "url": "https://arxiv.org/pdf/1504.07580v1",
+      "version_date": "28 Apr 2015",
+      "title": "On the stability of gravity with Dirichlet walls",
+      "sha256": "93be764d36efab26c41803ac16a030ef4478feef680e19b730633b587a25b0bf",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1512.04607",
+      "url": "https://arxiv.org/pdf/1512.04607v2",
+      "version_date": "30 Mar 2016",
+      "title": "Branestrahlung: radiation in the particle-brane collision",
+      "sha256": "b3f0db2dc1e0957faa70d420024ab178dc38a4d88b6b19d85a5831a2321a01d6",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1602.04524",
+      "url": "https://arxiv.org/pdf/1602.04524v1",
+      "version_date": "14 Feb 2016",
+      "title": "Conservation laws and flux bounds for gravitational perturbations of the Schwarzschild metric",
+      "sha256": "94437a9cfe9512c96544589663034cd77c803d93a113cd737e61d4eeb1c74fab",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1611.03534",
+      "url": "https://arxiv.org/pdf/1611.03534v3",
+      "version_date": "25 Oct 2017",
+      "title": "Instability of asymptotically anti de Sitter black holes under Robin conditions at the timelike boundary",
+      "sha256": "ae6f7a385d9cc6c04484cbee2c7e96500744b6cc7a245d967f2c0244e696a45f",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1702.04818",
+      "url": "https://arxiv.org/pdf/1702.04818v1",
+      "version_date": "15 Feb 2017",
+      "title": "Observability and controllability of the 1--d wave equation in domains with moving boundary",
+      "sha256": "f6a3fb8cf5bb7747202c3d0b44ecf518588d9745a7bac3b8ee7eb73dd7dff751",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1808.09320",
+      "url": "https://arxiv.org/pdf/1808.09320v1",
+      "version_date": "28 Aug 2018",
+      "title": "Laue's Theorem Revisited: Energy-Momentum Tensors, Symmetries, and the Habitat of Globally Conserved Quantities",
+      "sha256": "602b35020fe970b68a8d03cf3f42f38ab1c9f131021dbd510f561ce4378f27e5",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1809.05144",
+      "url": "https://arxiv.org/pdf/1809.05144v1",
+      "version_date": "13 Sep 2018",
+      "title": "Linear Stability of Higher Dimensional Schwarzschild Spacetimes: Decay of Master Quantities",
+      "sha256": "5558c5d7c707031aa4bda29338eabdcf0b61b5d3774761746b2dcbb258b8dee6",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2001.08645",
+      "url": "https://arxiv.org/pdf/2001.08645v1",
+      "version_date": "23 Jan 2020",
+      "title": "Static spherically symmetric Einstein-Vlasov bifurcations of the Schwarzschild spacetime",
+      "sha256": "9a4232f5f8a5736b53ff48ae029b1227af266adbfe868aab47b26b16ba2cadc4",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2006.10068",
+      "url": "https://arxiv.org/pdf/2006.10068v3",
+      "version_date": "16 Feb 2021",
+      "title": "Energy of cosmological spacetimes and perturbations: a quasilocal approach",
+      "sha256": "a5959ec5031e29137287248efe90a7243e18428adccda25438fc2662122d9c47",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2101.00473",
+      "url": "https://arxiv.org/pdf/2101.00473v5",
+      "version_date": "5 Dec 2021",
+      "title": "Sidewise control of 1-d waves",
+      "sha256": "1402300a070b57c1d1252a9bd3e4d6bc7d2ac05beaff392f30a31ae8841ae054",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2106.09235",
+      "url": "https://arxiv.org/pdf/2106.09235v2",
+      "version_date": "2 Mar 2022",
+      "title": "An introduction to the relativistic kinetic theory on curved spacetimes",
+      "sha256": "b188edc6bc36b43db34d3c0b8cd8af719171d8e11956ce44118584b7d461ff63",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2107.02449",
+      "url": "https://arxiv.org/pdf/2107.02449v1",
+      "version_date": "6 Jul 2021",
+      "title": "The characteristic gluing problem for the Einstein vacuum equations. Linear and non-linear analysis",
+      "sha256": "b82a6111df8f14b84f18192ce42ab8f421102ca354a929676986fd37609eaa5e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2109.10600",
+      "url": "https://arxiv.org/pdf/2109.10600v2",
+      "version_date": "23 Sep 2021",
+      "title": "Odd-dimensional gravitational waves from a binary system on a three-brane",
+      "sha256": "3a996dbc13427f93d448c6674deab8fc5944fb75ad06a4acefee96f64c4f314a",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2201.11804",
+      "url": "https://arxiv.org/pdf/2201.11804v1",
+      "version_date": "27 Jan 2022",
+      "title": "Gravitational radiation from a binary system in odd-dimensional spacetime",
+      "sha256": "371788024642b1078bc060ca50bcc7dc5cbad531f4a30630994d3a67412ca113",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2202.00010",
+      "url": "https://arxiv.org/pdf/2202.00010v3",
+      "version_date": "22 Jan 2023",
+      "title": "Black holes surrounded by Einstein clusters as models of dark matter fluid",
+      "sha256": "76c501f954a84fbfa0f8ada9d4a86fc5335c9a2d7d1c23035989c7e2138ab3c4",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2209.04262",
+      "url": "https://arxiv.org/pdf/2209.04262v1",
+      "version_date": "9 Sep 2022",
+      "title": "Leakage of gravitational waves into an extra dimension in the DGP model",
+      "sha256": "3a3dcd620212507a6b921613bee00ea2b907438b39c856ab29612ded35adb73c",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2308.04906",
+      "url": "https://arxiv.org/pdf/2308.04906v1",
+      "version_date": "9 Aug 2023",
+      "title": "Fourier series and sidewise profile control of 1-d waves",
+      "sha256": "e22845d4c65b3beadb7bd90fae358c7e226e586ef45e55dbaf26bf694d870bcd",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2407.02718",
+      "url": "https://arxiv.org/pdf/2407.02718v1",
+      "version_date": "2 Jul 2024",
+      "title": "Wave propagation through a spacetime containing thin concentric shells of matter",
+      "sha256": "4010604da2881232ec7b4e814d734b5406582d7a8297055e996d71f578248b50",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2508.20937",
+      "url": "https://arxiv.org/pdf/2508.20937v1",
+      "version_date": "28 Aug 2025",
+      "title": "Scalar-gravitational quasinormal modes and echoes in a five dimensional thick brane",
+      "sha256": "b24fcc8493f0ff16e8b905eaffd0734626ba2b9984a67e643eec2f3f44630789",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2604.05980",
+      "url": "https://arxiv.org/pdf/2604.05980v1",
+      "version_date": "7 Apr 2026",
+      "title": "Self-gravitating thin shells are dynamically unstable on all angular scales",
+      "sha256": "6c6a2bc828c3e968f19b4995d1102bfe856871f07c1a402c66c4e84018f367dc",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2609.10805",
+      "url": "https://arxiv.org/pdf/2609.10805v3",
+      "version_date": "11 Nov 2026",
+      "title": "Alternative Boundary Conditions in Asymptotically Anti-de Sitter Spacetimes",
+      "sha256": "f4d1e79ab2d77acf2aa047b519f43c18278e629f7214c93f7b39b71ca2b48b0f",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2609.22837",
+      "url": "https://arxiv.org/pdf/2609.22837v1",
+      "version_date": "19 Sep 2026",
+      "title": "Covariant kinetic theory of photons coupled to massive particles in curved spacetime",
+      "sha256": "fd9b4ef4a5192cfec534c2f0e1317c0afd7a349a91900d2779dc79f62c0125d1",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2609.31928",
+      "url": "https://arxiv.org/pdf/2609.31928v1",
+      "version_date": "25 Sep 2026",
+      "title": "General Relativity with Finite Boundaries",
+      "sha256": "4e9048e7dc3bd6bc054977667a60e247f5bab99421dd088ea6caa6a8ca796554",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2610.00140",
+      "url": "https://arxiv.org/pdf/2610.00140v1",
+      "version_date": "10 Sep 2026",
+      "title": "Minimal control time of some 1D first-order linear hyperbolic systems with row rank deficient boundary coupling matrix",
+      "sha256": "a04c73e8296d6cdce3b4212060c0d00f2e17c8b1749479c8c3b475d43ffaf34c",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2610.03798",
+      "url": "https://arxiv.org/pdf/2610.03798v1",
+      "version_date": "1 Oct 2026",
+      "title": "Dynamical thin shells in black hole ringdown",
+      "sha256": "d2e930950d325ecc8db1f56d8f07f0cf8b1b710f8eeff8924957fc197226298a",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2610.26623",
+      "url": "https://arxiv.org/pdf/2610.26623v1",
+      "version_date": "19 Oct 2026",
+      "title": "Cosmological perturbations from localized sources: a gauge-invariant multipolar theory",
+      "sha256": "cdc1414902fa21d4481007e5dbbc2bc06eeaef05894daaf4189a8df293076d31",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2610.39262",
+      "url": "https://arxiv.org/pdf/2610.39262v1",
+      "version_date": "29 Oct 2026",
+      "title": "The seeds and silhouettes of optimal gravitational shielding",
+      "sha256": "1ceb0016c2d0ab9497dc558bca63f5ae27f3c6bdb3c8f1fe4aa1b7a5c101bd07",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.15321",
+      "url": "https://arxiv.org/pdf/2611.15321v2",
+      "version_date": "24 Nov 2026",
+      "title": "Conserved Gravitational-wave Stress-Energy Tensor in General Metric Theories",
+      "sha256": "dbfe65d7a1633f997c820bed17c428caf6299dddf1d3c27b8cd831d38afc8f2f",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.00157",
+      "url": "https://arxiv.org/pdf/2612.00157v1",
+      "version_date": "30 Nov 2026",
+      "title": "Symmetric hyperbolicity for Bondi--Sachs cone--worldtube evolution",
+      "sha256": "cab916afc514e1a568437fe2315493dec21070a3a5c85c0fe12c0286d1faa47d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.04127",
+      "url": "https://arxiv.org/pdf/2612.04127v1",
+      "version_date": "2 Dec 2026",
+      "title": "Relativistic Tensor Virial Theorem in FLRW Spacetimes",
+      "sha256": "c8c8dd5a5dbebf109136078758756f12051db244f889047972aab2edd3f9a619",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.13982",
+      "url": "https://arxiv.org/pdf/2612.13982v1",
+      "version_date": "8 Dec 2026",
+      "title": "Self-gravitating photon shells with a non-vanishing cosmological constant",
+      "sha256": "bf8c74fd5133a356f8c5c4d1cf9f4e2f4ede0bc4ea33492b59e3186b135ac642",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.16367",
+      "url": "https://arxiv.org/pdf/2612.16367v1",
+      "version_date": "10 Dec 2026",
+      "title": "Black hole surrounded by a galactic halo with an inner edge",
+      "sha256": "3d06f8da01fc284ac45547d953c0a68c00e9aac6a5380f70d57958f3964d5615",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.16383",
+      "url": "https://arxiv.org/pdf/2612.16383v1",
+      "version_date": "10 Dec 2026",
+      "title": "Absorption of impulsive gravitational fronts by matter and by black holes",
+      "sha256": "4350baf3cdeebec826a5db0fe5692e70d4b01d958997e08d50604032183c09ae",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:gr-qc/9812061",
+      "url": "https://arxiv.org/pdf/gr-qc/9812061v1",
+      "version_date": "17 Dec 1998",
+      "title": "Compact support of spherically symmetric equilibria in non-relativistic and relativistic galactic dynamics",
+      "sha256": "e70ba53f75f042194b248ac88e56cdf09b98acc8c937ebf248869eb6df13af04",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:gr-qc/9902041",
+      "url": "https://arxiv.org/pdf/gr-qc/9902041v2",
+      "version_date": "10 Jan 2000",
+      "title": "Black holes vs. naked singularities formation in collapsing Einstein's clusters",
+      "sha256": "851b3f86a781ac2e14b8850348eea9af82caf00ba799a805b9bf6b1dfd970a86",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    }
+  ]
+}

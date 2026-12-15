@@ -124,3 +124,7 @@ The [new local solutions](../checkpoint_2026_12_15/reach/00_READ_FIRST.md) disti
 ## Test the trigger and gravitational assumptions
 
 The [smoothed gate](../checkpoint_2026_12_15/causal/GATE.md) permits cancellation in the early interval. Determine the feasibility of that profile with physical source and energy bounds. Continue the actual causal pulse across the donor interface and bound the spatial and curvature terms in [the trajectory test](../checkpoint_2026_12_15/causal/POLE.md). A bound on a linear coefficient alone cannot establish the nonlinear hypotheses.
+
+## Evolve the emitter as well as the wave
+
+Use the [kinetic restrictions](../checkpoint_2026_12_15/incident/KINETIC.md) to test an explicit source with its own momentum and entropy balance. Check the changed spherical mass budget during the emission phase and evolve the coupled system through the later turn. Determine which angular correlations can be prepared before the causal deadline.
