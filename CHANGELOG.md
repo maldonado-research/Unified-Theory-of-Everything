@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.15-candidate.38 — Equal energy, opposite local motion
+
+The [finite memory study](checkpoint_2026_12_15/memory/00_READ_FIRST.md) gives exact phase comparisons on a round slice, tests which changes are possible under prescribed driving, and follows the quiet marker experiment through its first turn with 16,384 oscillators. Three grids and two independent uniform calculations test the numerical sensitivities. A change of oscillator composition gives an example of poor conditioning when inferring late response from early data. The earlier checkpoints remain unchanged.
+
 ## TOE-GitHub-2026.12.15-candidate.37 — A spherical pulse and its first gravitational echo
 
 A [moving pressureless donor](checkpoint_2026_12_15/return_wave/00_READ_FIRST.md) replaces the vacuum continuation in the marker experiment. The scalar and tensor returns first differ in the slope of the vacuum-subtracted kernel. The [pulse study](checkpoint_2026_12_15/pulse/PYTHON.md) now includes its Python reference solution, the sensitivity of the history test and the original JavaScript comparison. Twenty new Python stages bring the full replay to 238.

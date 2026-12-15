@@ -1,0 +1,574 @@
+{
+  "date_utc": "2026-12-15",
+  "index": "Firecrawl research_search_papers",
+  "scope": "Targeted searches on nonlinear oscillators, material clocks, finite spectra, delayed waves, memory probes and oscillatory quadrature. Ranked identifiers record search output. Different indices can assign different identifiers to the same paper. The PDFs are a selection, with specific passages of the cited papers used for comparison.",
+  "counts": {
+    "searches": 20,
+    "date_filtered": 4,
+    "ranked_hits": 200,
+    "distinct_primary_ids": 180,
+    "versioned_pdfs": 32,
+    "previously_retrieved": 4,
+    "cited_in_comparison": 10
+  },
+  "queries": [
+    {
+      "query": "Time-dependent oscillator frequencies harmonic bath derived generalized Langevin equation time-dependent scaling",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:1802.09848",
+        "pmid:40411044",
+        "pmid:21428648",
+        "pmid:39160956",
+        "arxiv:2201.07694",
+        "arxiv:1805.10689",
+        "arxiv:2505.05348",
+        "arxiv:1312.4903",
+        "pmid:9940506",
+        "pmid:24125251"
+      ]
+    },
+    {
+      "query": "nonstationary generalized Langevin equation time temperature superposition material clock memory kernels reduced time rheology",
+      "k": 10,
+      "ranked_ids": [
+        "pmid:40899935",
+        "pmid:36414449",
+        "pmid:38441269",
+        "pmid:29221405",
+        "pmcid:PMC11044577",
+        "pmcid:PMC12431924",
+        "arxiv:1706.00658",
+        "pmid:21428648",
+        "arxiv:1710.02222",
+        "pmid:40411044"
+      ]
+    },
+    {
+      "query": "cosmological perturbations nonlocal damping dissipation scalar field expanding universe memory kernel conformal time",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:0807.4238",
+        "arxiv:1412.5489",
+        "arxiv:2606.13716",
+        "arxiv:astro-ph/0610064",
+        "arxiv:2407.12091",
+        "arxiv:1708.00493",
+        "arxiv:2610.31714",
+        "arxiv:1109.4192",
+        "arxiv:1511.06649",
+        "arxiv:2108.00254"
+      ]
+    },
+    {
+      "query": "generalized Langevin equation discretized finite oscillator bath recurrence spectral comb shifted frequencies",
+      "k": 10,
+      "ranked_ids": [
+        "pmid:21218988",
+        "arxiv:1010.4718",
+        "arxiv:2201.07694",
+        "arxiv:1802.09848",
+        "pmid:9940506",
+        "arxiv:1312.4903",
+        "pmid:30427043",
+        "pmid:9899572",
+        "arxiv:1504.01959",
+        "arxiv:1412.6052"
+      ]
+    },
+    {
+      "query": "oscillatory Volterra convolution Taylor integration by parts high frequencies history discretization error",
+      "k": 10,
+      "ranked_ids": [
+        "pmcid:PMC10721058",
+        "arxiv:2611.33047",
+        "arxiv:1911.01211",
+        "arxiv:2001.06113",
+        "arxiv:2103.12834",
+        "arxiv:2406.03124",
+        "arxiv:2610.27262",
+        "arxiv:1205.5601",
+        "arxiv:1806.06353",
+        "pmcid:PMC13835683"
+      ]
+    },
+    {
+      "query": "harmonic bath discretization exact dynamics finite time recurrence error bounds Gauss quadrature spectral function",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:1507.07468",
+        "arxiv:1508.07354",
+        "arxiv:2601.13103",
+        "arxiv:2303.06584",
+        "pmid:35029429",
+        "pmid:39961012",
+        "pmid:27859381",
+        "arxiv:2504.08068",
+        "pmid:31228905",
+        "arxiv:2107.12551"
+      ]
+    },
+    {
+      "query": "Non stationary GLE driven harmonic bath time temperature rescaling time-dependent oscillator baths",
+      "k": 10,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.11231",
+        "arxiv:2612.10645",
+        "pmcid:PMC13849300",
+        "arxiv:1802.09848",
+        "arxiv:2605.16209",
+        "arxiv:2609.33751",
+        "arxiv:2609.28113",
+        "arxiv:2609.24617",
+        "arxiv:2406.11088",
+        "arxiv:2512.00820"
+      ]
+    },
+    {
+      "query": "theoretical physics dissipative effective gravity covariant memory kernel cosmological perturbations Green response",
+      "k": 10,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.17572",
+        "arxiv:2612.18596",
+        "arxiv:2601.22644",
+        "arxiv:2611.28106",
+        "arxiv:2611.23407",
+        "arxiv:2603.26689",
+        "arxiv:2611.13100",
+        "arxiv:2610.39243",
+        "arxiv:2610.36898",
+        "arxiv:2610.31714"
+      ]
+    },
+    {
+      "query": "spectral density finite bath discretization non-Markovian noise correlation function Volterra equations recurrence",
+      "k": 10,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.16345",
+        "arxiv:2612.14679",
+        "arxiv:2612.10645",
+        "arxiv:2611.41678",
+        "arxiv:2610.37622",
+        "arxiv:2610.31938",
+        "pmcid:PMC13679082",
+        "arxiv:2610.20206",
+        "arxiv:2610.04817",
+        "arxiv:2609.28318"
+      ]
+    },
+    {
+      "query": "trigonometric integrator highly oscillatory wave equations nonlinear error resonance quadrature derivatives",
+      "k": 10,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.10580",
+        "pmcid:PMC13820294",
+        "arxiv:2611.37114",
+        "arxiv:2611.01036",
+        "arxiv:2610.34918",
+        "arxiv:2610.15397",
+        "arxiv:2610.02915",
+        "arxiv:2609.23344",
+        "arxiv:2512.16352",
+        "arxiv:2607.24523"
+      ]
+    },
+    {
+      "query": "material time Boltzmann superposition reduced time Narayanaswamy clocks glass aging convolution response",
+      "k": 10,
+      "ranked_ids": [
+        "pmid:21054058",
+        "pmid:35778092",
+        "pmcid:PMC11345833",
+        "pmcid:PMC12105004",
+        "pmcid:PMC8926348",
+        "pmid:37694731",
+        "arxiv:1504.05930",
+        "pmcid:PMC13528292",
+        "pmid:37551807",
+        "pmid:42820439"
+      ]
+    },
+    {
+      "query": "harmonic bath Caldeira Leggett Hamiltonian time dependent environment temperature irreversible generalized Langevin equation nonlinear protocol time scaling",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:2405.00215",
+        "pmid:40411044",
+        "arxiv:2302.03982",
+        "arxiv:1108.1156",
+        "arxiv:1802.09848",
+        "pmid:39160956",
+        "pmid:30110760",
+        "arxiv:2510.25133",
+        "pmid:24125251",
+        "pmcid:PMC4901870"
+      ]
+    },
+    {
+      "query": "cosmological perturbation non-Markovian clock nonlocal dissipative time diffeomorphism response kernel effective field theory",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:2606.13716",
+        "arxiv:2407.12091",
+        "arxiv:1409.6568",
+        "arxiv:2410.03179",
+        "arxiv:1310.2920",
+        "pmid:32639787",
+        "arxiv:1210.0201",
+        "arxiv:2509.22293",
+        "arxiv:2108.00254",
+        "arxiv:1307.4350"
+      ]
+    },
+    {
+      "query": "harmonic oscillator energy storage engineered pulse time reversal echoes finite Fourier series linear response",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:quant-ph/0607050",
+        "arxiv:2006.06299",
+        "pmid:15169405",
+        "pmcid:PMC5794902",
+        "arxiv:1311.1180",
+        "pmid:15698050",
+        "arxiv:1309.6167",
+        "arxiv:1502.03625",
+        "pmid:19718155",
+        "pmcid:PMC3105294"
+      ]
+    },
+    {
+      "query": "atomic frequency comb memory Fourier echo pulse train reemission period 2pi spacing teeth finite bandwidth echo revival delayed replica",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:0911.2145",
+        "arxiv:2611.13465",
+        "pmid:20366694",
+        "arxiv:1512.02936",
+        "arxiv:2011.04086",
+        "arxiv:2107.05919",
+        "arxiv:1912.05867",
+        "arxiv:0912.2525",
+        "arxiv:1810.07617",
+        "arxiv:2002.08780"
+      ]
+    },
+    {
+      "query": "high frequency oscillatory integrals Filon quadrature perturbed phase derivative Filon coefficients piecewise linear interpolation",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:1207.2283",
+        "arxiv:1507.00641",
+        "arxiv:2006.05551",
+        "pmcid:PMC12339609",
+        "arxiv:1604.05074",
+        "pmcid:PMC9918785",
+        "arxiv:2408.17037",
+        "arxiv:1406.5880",
+        "arxiv:1305.1365",
+        "arxiv:2607.13580"
+      ]
+    },
+    {
+      "query": "zero force residual vibration Fourier shaping input signal null space forced oscillator shortcuts adiabaticity",
+      "k": 10,
+      "ranked_ids": [
+        "pmcid:PMC5052658",
+        "pmcid:PMC9704665",
+        "arxiv:2507.01460",
+        "arxiv:1009.5582",
+        "pmid:26565209",
+        "arxiv:2302.05460",
+        "pmcid:PMC9370298",
+        "arxiv:2604.18439",
+        "arxiv:1807.00926",
+        "arxiv:1910.04575"
+      ]
+    },
+    {
+      "query": "Lawson methods integrating factor Runge Kutta order reduction stiff oscillatory convergence Hochbruck Ostermann waves",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:1804.05126",
+        "arxiv:1709.01000",
+        "arxiv:2411.16271",
+        "arxiv:1904.07194",
+        "arxiv:2210.00685",
+        "arxiv:2103.00390",
+        "arxiv:2211.09402",
+        "arxiv:1703.09622",
+        "pmcid:PMC7227390",
+        "arxiv:2305.14267"
+      ]
+    },
+    {
+      "query": "integrating factor Runge Kutta highly oscillatory order near resonance quadrature stiff frequencies Duhamel",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:2210.00685",
+        "arxiv:1906.01421",
+        "arxiv:2103.00390",
+        "arxiv:1904.07194",
+        "arxiv:2306.06614",
+        "arxiv:2012.13929",
+        "arxiv:1712.06371",
+        "arxiv:1909.11017",
+        "pmcid:PMC3995175",
+        "arxiv:1708.02595"
+      ]
+    },
+    {
+      "query": "Time stepping trigonometric integrator resonance aliasing semilinear wave equation error bounds",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:1407.3042",
+        "arxiv:1702.02981",
+        "arxiv:1503.00073",
+        "arxiv:1203.3668",
+        "arxiv:2403.19540",
+        "arxiv:2610.15397",
+        "arxiv:1308.4529",
+        "arxiv:1208.4479",
+        "arxiv:1402.4755",
+        "arxiv:1811.02252"
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "primary_id": "arxiv:0807.4238",
+      "url": "https://arxiv.org/pdf/0807.4238v2",
+      "sha256": "12d0589e5cbc6c5acc9f695ebe630c393f6b136002bcb6f4b0389a3f8ea01c5c",
+      "source": "preceding study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1010.4718",
+      "url": "https://arxiv.org/pdf/1010.4718v1",
+      "sha256": "97ece331d3b8d8237bcaba1e5bc65371329e74c5a23ea8fa1981e1907d863b88",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1108.1156",
+      "url": "https://arxiv.org/pdf/1108.1156v2",
+      "sha256": "f7886f3820ba9222ea20b06c513f86eee5e0f2e0767237841d7fd2677b487c0e",
+      "source": "preceding study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1109.4192",
+      "url": "https://arxiv.org/pdf/1109.4192v2",
+      "sha256": "72095ea661c7993d38d18b55ca6a54bf09f342448238f6119ba67dbeddbad063",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1207.2283",
+      "url": "https://arxiv.org/pdf/1207.2283v1",
+      "sha256": "01e9e7bea4fc37c71182efa2f8f6e3d05ba2de332f29caa8957a58f3118df2bc",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1312.4903",
+      "url": "https://arxiv.org/pdf/1312.4903v3",
+      "sha256": "9c98909628f81e1b9a1a24037d455bbc265aca6f76857ecb23135601231b0f69",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1402.4755",
+      "url": "https://arxiv.org/pdf/1402.4755v2",
+      "sha256": "6e8dbacb14ab098da7e7471089f8e0fbe86f382ec21b5f4d55f01da5117de6ab",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1407.3042",
+      "url": "https://arxiv.org/pdf/1407.3042v3",
+      "sha256": "3db4f1ec6d5bbd99f8442be4fa334b55c0c93bd4837983ba73ea459fff33cb7c",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1412.5489",
+      "url": "https://arxiv.org/pdf/1412.5489v2",
+      "sha256": "8bc43e3dac0ac425b0bff948d7e1cd5ccfda99acf5a6bef70f133fb72a3a1028",
+      "source": "preceding study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1502.03625",
+      "url": "https://arxiv.org/pdf/1502.03625v2",
+      "sha256": "829ab5b0aec77c76c44bbc03d1bffca9892276cf2de28d5eea5456476205d945",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1504.05930",
+      "url": "https://arxiv.org/pdf/1504.05930v4",
+      "sha256": "1dc609f625a0b199433c1957ae91ebb2df87c779d8e8970ad036b9a1fd65f155",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1507.07468",
+      "url": "https://arxiv.org/pdf/1507.07468v2",
+      "sha256": "48d171d9bf783dc95d0830205e9f6633fdc4f97f4d8478c72f26bd309496a8a4",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1508.07354",
+      "url": "https://arxiv.org/pdf/1508.07354v2",
+      "sha256": "41f4dfb17dfcaa348415969eb7e23868a201fcc75d7c9e8e7be241857a5acc9e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1604.05074",
+      "url": "https://arxiv.org/pdf/1604.05074v2",
+      "sha256": "3f5e264fecf247b58b5330982f0dd022e88ef593a3f6b35bd589b8f6f2d0498c",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1706.00658",
+      "url": "https://arxiv.org/pdf/1706.00658v5",
+      "sha256": "6aa4ba8935afefde23ce7d9787f8b1cb2d041687ba5f4aa275be4b3f4f09ec80",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1709.01000",
+      "url": "https://arxiv.org/pdf/1709.01000v2",
+      "sha256": "c6c078d3594761c8d5ff5239e1fdfbefdf3ca088eb574cd1c5e4d76baacd39ee",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1712.06371",
+      "url": "https://arxiv.org/pdf/1712.06371v2",
+      "sha256": "9cbba0a58d175d2d70032afbc01fa1cab5f417f2dab7f159968a980f0fc55b54",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1802.09848",
+      "url": "https://arxiv.org/pdf/1802.09848v2",
+      "sha256": "8e81f63775ca99e62d9bad61bab2e2ac2f4911c6aef40bf7ff14fe656e66b323",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2011.04086",
+      "url": "https://arxiv.org/pdf/2011.04086v3",
+      "sha256": "2844b93857ea3f8eb93e7dba1f051d12e03993daa5c7ee9c6abb560570cd68be",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2103.12834",
+      "url": "https://arxiv.org/pdf/2103.12834v2",
+      "sha256": "8bc8988573ff418c12a12c39c09fa4d853049b6d1f942326a51797ba7adc8c22",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2107.05919",
+      "url": "https://arxiv.org/pdf/2107.05919v1",
+      "sha256": "e62edd6817109bc3e87231959266877c4f676432edeb5d29fcc14d6e7f9f115d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2108.00254",
+      "url": "https://arxiv.org/pdf/2108.00254v1",
+      "sha256": "9762ca62f7c1364b11c068815435125ebca7e09b0452386ebf3b8b0abe6e287f",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2201.07694",
+      "url": "https://arxiv.org/pdf/2201.07694v2",
+      "sha256": "8b87bb93271ef1da15d5c77f03356815dfd2a4bef30ee51d676f62ced23bb7ad",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2408.17037",
+      "url": "https://arxiv.org/pdf/2408.17037v1",
+      "sha256": "a97a09de5cab6577d0aa61fbdc28637d475c177bfd6d9f3713a9a96a34a34020",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2504.08068",
+      "url": "https://arxiv.org/pdf/2504.08068v2",
+      "sha256": "0c7cb13f29e4dcfd4511041267496688550ad7ba29742c1f354b50b5bec17382",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2601.13103",
+      "url": "https://arxiv.org/pdf/2601.13103v1",
+      "sha256": "fce8a0cc0579cfdc51d6d8ce705787097c157835fe6ce633c3e8772053acf38e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2607.13580",
+      "url": "https://arxiv.org/pdf/2607.13580v2",
+      "sha256": "1bd6dcda6fa412ac50c342a782915ce7b4ece026566fe29a358b72680cd3f6b3",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2610.20206",
+      "url": "https://arxiv.org/pdf/2610.20206v1",
+      "sha256": "a9b43e0f20ff3e5ece94c6a79dc8791bfa8c2b2766416307547ed170815667b8",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2610.31714",
+      "url": "https://arxiv.org/pdf/2610.31714v1",
+      "sha256": "aef22046efaf21a5606a06ff14600f4fab54a27c2dd4108014dc37bc81d18e60",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.13465",
+      "url": "https://arxiv.org/pdf/2611.13465v1",
+      "sha256": "b053580dca2c4ac78fd806f7891616d2fab980a62b23566e3c73684b660d014f",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.11231",
+      "url": "https://arxiv.org/pdf/2612.11231v1",
+      "sha256": "58317f235e018accfdea2ce23f54efb0e52df5dcd5692a334ca5aca1c4528cf7",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.16345",
+      "url": "https://arxiv.org/pdf/2612.16345v1",
+      "sha256": "d75e29b12b9169885e3efe95aaade64428c305c076ba7735a56d0fcf8f47fae6",
+      "source": "preceding study",
+      "cited_in_comparison": false
+    }
+  ]
+}
