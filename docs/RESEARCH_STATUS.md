@@ -268,3 +268,7 @@ The [work bound](../checkpoint_2026_12_14/net/NET.md) proves positive net energy
 ## Scalar gravity and local expansion
 
 For [analytic slice data](../checkpoint_2026_12_15/scalar/THRESHOLD.md) a total volume minimum need not be a minimum everywhere. The [master wave system](../checkpoint_2026_12_15/scalar/MASTER.md) evolves perturbations through zero expansion on a vacuum triangle with specified gravitational data. Global stability from the incoming pulse remains open.
+
+## Gravitational echo of a spherical pulse
+
+A compensated marker perturbation launches a scalar wave. In the linear [dust study](../checkpoint_2026_12_15/return_wave/00_READ_FIRST.md) its first reflection depends on surface density. The next coefficient separates two polarizations. The numerical test follows both vacuum regions, the dust and the rate-100 receiver until the first minimum. The formal [inverse problem](../checkpoint_2026_12_15/return_wave/INVERSION.md) requires data at the donor.

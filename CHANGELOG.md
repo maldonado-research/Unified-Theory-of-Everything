@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.15-candidate.37 — A spherical pulse and its first gravitational echo
+
+A [moving pressureless donor](checkpoint_2026_12_15/return_wave/00_READ_FIRST.md) replaces the vacuum continuation in the marker experiment. The scalar and tensor returns first differ in the slope of the vacuum-subtracted kernel. The [pulse study](checkpoint_2026_12_15/pulse/PYTHON.md) now includes its Python reference solution, the sensitivity of the history test and the original JavaScript comparison. Twenty new Python stages bring the full replay to 238.
+
 ## TOE-GitHub-2026.12.15-candidate.36 — When a shell bounces but a region contracts
 
 The [scalar study](checkpoint_2026_12_15/scalar/00_READ_FIRST.md) bounds the local reversal threshold at a total volume minimum. A time shift removes the singular variables from a coupled wave and matter evolution. Three perturbation types cross the turn at three angular degrees in the exponential comparison. Nine new checks bring the full count to 218.

@@ -1,0 +1,396 @@
+{
+  "scope": "Public Zenodo metadata for the exact creator name Maldonado, Ricardo. Only selected texts reviewed. The ten name-only records remain unconfirmed. The UTC interval covers the fresh complete metadata scan after a changing hit count interrupted an earlier scan.",
+  "start_utc": "2026-12-15T00:30:33Z",
+  "end_utc": "2026-12-15T00:30:50Z",
+  "zenodo": {
+    "baseline": "https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/d2bd61623e6d01dd54a6285be0b3be21464e8ca4/checkpoint_2026_12_15/scalar/INVENTORY.json",
+    "baseline_sha256": "af389881852a91f85859498cb723ecec5a6561f8833531b4eb28d76a87e85e2b",
+    "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=24&sort=mostrecent",
+    "latest": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&page=1&size=24&sort=mostrecent",
+    "page_lengths": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      12
+    ],
+    "versions": 180,
+    "orcid": "0009-0009-3937-6527",
+    "orcid_match_count": 170,
+    "name_only_unchanged": 10,
+    "concepts": 9,
+    "latest_version_by_concept": {
+      "17088132": 25216780,
+      "17872787": 25216929,
+      "23068055": 25215980,
+      "22922927": 23111008,
+      "17335714": 22398093,
+      "18193771": 22400470,
+      "18135951": 22399940,
+      "18050128": 22400638,
+      "17726159": 20218030
+    },
+    "added": [
+      {
+        "version": 25216780,
+        "concept": 17088132,
+        "url": "https://doi.org/10.5281/zenodo.25216780",
+        "title": "HDblast — Can a hidden bath heat the visible universe?"
+      },
+      {
+        "version": 25216929,
+        "concept": 17872787,
+        "url": "https://doi.org/10.5281/zenodo.25216929",
+        "title": "Unified Theory of Everything Research Program — When a Shell Bounces but a Region Contracts"
+      }
+    ],
+    "removed_or_reassigned": [],
+    "concept_inventory": [
+      {
+        "concept": 17088132,
+        "title": "HDblast — Can a hidden bath heat the visible universe?",
+        "versions": [
+          17968738,
+          18048513,
+          18089007,
+          18157426,
+          18158842,
+          18236838,
+          18341882,
+          18406745,
+          18807647,
+          19499967,
+          19747409,
+          20313949,
+          21367209,
+          21998599,
+          22285737,
+          22287013,
+          22347452,
+          23114217,
+          23225288,
+          23228395,
+          23244754,
+          23294979,
+          23335485,
+          24351089,
+          24351909,
+          24352252,
+          24352632,
+          24353248,
+          24353557,
+          24354293,
+          24354840,
+          24355584,
+          24355836,
+          24356257,
+          24356734,
+          24356875,
+          24357251,
+          24357388,
+          24358059,
+          24360096,
+          24361277,
+          24374531,
+          24375564,
+          24376497,
+          24377289,
+          24378057,
+          24378925,
+          24379598,
+          24380589,
+          24381850,
+          24382645,
+          24383815,
+          24385102,
+          24386416,
+          24387565,
+          24405438,
+          24406309,
+          24407401,
+          24407984,
+          24408924,
+          24409605,
+          24415138,
+          24423944,
+          24424913,
+          24426913,
+          24427724,
+          24429546,
+          24639135,
+          24738907,
+          24740500,
+          24754450,
+          24758091,
+          24761091,
+          24761858,
+          24762630,
+          24770231,
+          24787742,
+          24797763,
+          24816790,
+          24830916,
+          24840988,
+          24842019,
+          24844189,
+          24845501,
+          25040388,
+          25061640,
+          25109597,
+          25110042,
+          25110959,
+          25112620,
+          25113503,
+          25114652,
+          25128437,
+          25130128,
+          25132061,
+          25134675,
+          25135595,
+          25136221,
+          25137494,
+          25138060,
+          25140746,
+          25141685,
+          25142899,
+          25144818,
+          25149814,
+          25150904,
+          25160852,
+          25163479,
+          25165890,
+          25175926,
+          25177468,
+          25180533,
+          25199545,
+          25215372,
+          25216780
+        ]
+      },
+      {
+        "concept": 17872787,
+        "title": "Unified Theory of Everything Research Program — When a Shell Bounces but a Region Contracts",
+        "versions": [
+          17872788,
+          17925419,
+          18050020,
+          18165756,
+          18509529,
+          20241403,
+          22319172,
+          25113144,
+          25113578,
+          25114856,
+          25115404,
+          25128071,
+          25135184,
+          25135889,
+          25163715,
+          25165992,
+          25215354,
+          25216000,
+          25216929
+        ]
+      },
+      {
+        "concept": 23068055,
+        "title": "Mutation by Natural Dominance — When does a local seed record improve a forecast?",
+        "versions": [
+          23068056,
+          23075312,
+          23113326,
+          23219776,
+          23970140,
+          24356344,
+          24356808,
+          24377555,
+          24377898,
+          24378187,
+          24379400,
+          24382132,
+          24409045,
+          24427132,
+          24427842,
+          24429958,
+          25115096,
+          25135424,
+          25135974,
+          25163958,
+          25215980
+        ]
+      },
+      {
+        "concept": 22922927,
+        "title": "HDBLAST: Scalar Junction Consistency and a Corrected Static de Sitter Branch",
+        "versions": [
+          22922928,
+          23111008
+        ]
+      },
+      {
+        "concept": 17335714,
+        "title": "Theory of Mutation by Natural Dominance (TMD) — v2.6.5: portable campaign execution and stricter result acceptance",
+        "versions": [
+          17934374,
+          18133653,
+          18166188,
+          18501085,
+          20186340,
+          22398093
+        ]
+      },
+      {
+        "concept": 18193771,
+        "title": "AntiMatter: Wilson-Line and Cosmology Audit - Efficiency-Dependent Energy Bounds and Reproducibility (v1.23.1)",
+        "versions": [
+          18193772,
+          18489895,
+          20186901,
+          22400470
+        ]
+      },
+      {
+        "concept": 18135951,
+        "title": "DMDE Triplepoint + CosmoGate: Five-Channel Weak-Rate Closure and Frozen-Pair Differential-Response Design (v0.9.20)",
+        "versions": [
+          18135952,
+          18165708,
+          18613652,
+          20187862,
+          22399940
+        ]
+      },
+      {
+        "concept": 18050128,
+        "title": "Quantized Horizon Response (HRF): Composite-Alternative Separation and Fixed-Conditioning GW250114 Replay - v5.3",
+        "versions": [
+          18050129,
+          18103077,
+          18166094,
+          18806067,
+          20192925,
+          22400638
+        ]
+      },
+      {
+        "concept": 17726159,
+        "title": "Einstein Audit for Faster-Than-Light Hidden Sectors (FTL-only): A2 Strict Protocol Freeze and Provider-Return Gate",
+        "versions": [
+          18499411,
+          20218030
+        ]
+      }
+    ],
+    "name_only_matches": [
+      17872788,
+      17925419,
+      17934374,
+      17968738,
+      18048513,
+      18050020,
+      18050129,
+      18089007,
+      18103077,
+      18157426
+    ]
+  },
+  "github": {
+    "baseline_projects": "https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/d2bd61623e6d01dd54a6285be0b3be21464e8ca4/checkpoint_2026_12_15/scalar/RELATED.json",
+    "utc_date": "2026-12-15",
+    "scope": "Public branch heads compared with the scalar study. HDblast changed during the survey. Selected texts read at the updated commit without rerunning those models. The other ancillary public heads were unchanged.",
+    "websites": [
+      {
+        "url": "https://maldonado-research.github.io/HDblast/",
+        "initial_heading": "Can the pulse explain primordial fluctuations?",
+        "updated_heading": "Can a hidden bath heat the visible universe?"
+      },
+      {
+        "url": "https://maldonado-research.github.io/projects/unified-theory-of-everything/",
+        "heading": "Local bounce · 15 December 2026"
+      }
+    ],
+    "repositories": {
+      "HDblast": {
+        "branch": "main",
+        "commit": "728699213cc01a9225382d3c7bdcfa48123fc189",
+        "url": "https://github.com/maldonado-research/HDblast/tree/728699213cc01a9225382d3c7bdcfa48123fc189",
+        "baseline": "0e43eeb706d1e035612faff623dc52ddd73b826b",
+        "comparison": "ahead",
+        "new_commits": 3,
+        "files": [
+          {
+            "path": "research/HDBLAST_HIGH_ORDER_FIRST_WAVE_20261112/SYMMETRY.md",
+            "git_blob_sha1": "0037989d2026a214c48a785f4eb8b74c4dcae04b"
+          },
+          {
+            "path": "research/HDBLAST_ANGULAR_RESOLUTION_20261214/README.md",
+            "git_blob_sha1": "9e777a34968aecfeb501477cc859b1b5b14bec83"
+          },
+          {
+            "path": "research/HDBLAST_THERMAL_BATH_20261215/README.md",
+            "git_blob_sha1": "2737d729ad7c082c8660a90aebbb10298a63f710"
+          },
+          {
+            "path": "research/HDBLAST_THERMAL_BATH_20261215/bath.md",
+            "git_blob_sha1": "729e9d5d2f324bd0b1b9f603d776d21d82fb6103"
+          },
+          {
+            "path": "research/HDBLAST_THERMAL_BATH_20261215/oscillator.md",
+            "git_blob_sha1": "80043df40d8097b60709f4b2f53859fc83b96a90"
+          },
+          {
+            "path": "research/HDBLAST_THERMAL_BATH_20261215/memory.md",
+            "git_blob_sha1": "47c13f96591c1686c367849458ff76fecc8b97fe"
+          },
+          {
+            "path": "research/HDBLAST_SCALAR_POWER_20261214/method.md",
+            "git_blob_sha1": "1a35ef50b6560cd032809d223f5d7b5259aa4a93"
+          }
+        ]
+      },
+      "AntiMatter": {
+        "branch": "main",
+        "commit": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+        "url": "https://github.com/maldonado-research/AntiMatter/tree/69c01f5e3fb6567933383cbaca8b1760371c34d8",
+        "baseline": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+        "comparison": "identical",
+        "new_commits": 0
+      },
+      "dmde-research": {
+        "branch": "main",
+        "commit": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+        "url": "https://github.com/maldonado-research/dmde-research/tree/34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+        "baseline": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+        "comparison": "identical",
+        "new_commits": 0
+      },
+      "black-holes-hrf": {
+        "branch": "main",
+        "commit": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+        "url": "https://github.com/maldonado-research/black-holes-hrf/tree/5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+        "baseline": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+        "comparison": "identical",
+        "new_commits": 0
+      },
+      "faster-than-light": {
+        "branch": "main",
+        "commit": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+        "url": "https://github.com/maldonado-research/faster-than-light/tree/65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+        "baseline": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+        "comparison": "identical",
+        "new_commits": 0
+      },
+      "Unified-Theory-of-Everything": {
+        "branch": "main",
+        "commit": "d2bd61623e6d01dd54a6285be0b3be21464e8ca4",
+        "url": "https://github.com/maldonado-research/Unified-Theory-of-Everything/tree/d2bd61623e6d01dd54a6285be0b3be21464e8ca4",
+        "baseline": "d2bd61623e6d01dd54a6285be0b3be21464e8ca4",
+        "comparison": "identical",
+        "new_commits": 0
+      }
+    }
+  }
+}

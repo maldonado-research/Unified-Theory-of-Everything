@@ -1,0 +1,132 @@
+{
+  "scope": "Public Zenodo metadata for the exact creator name Maldonado, Ricardo. Compared version and concept numbers with the previous 180-version scan. Attribution requires the ORCID match here. UTC interval records the fresh Zenodo scan.",
+  "start_utc": "2026-12-15T01:40:30Z",
+  "end_utc": "2026-12-15T01:40:51Z",
+  "zenodo": {
+    "baseline": "https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/81423cf257a95b460492918f080e714d24834f3d/checkpoint_2026_12_15/pulse/SOURCES.md",
+    "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=23&sort=mostrecent",
+    "latest": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&page=1&size=23&sort=mostrecent",
+    "page_lengths": [
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      20
+    ],
+    "versions": 181,
+    "orcid": "0009-0009-3937-6527",
+    "orcid_match_count": 171,
+    "name_only_unchanged": 10,
+    "concepts": 9,
+    "latest_version_by_concept": {
+      "23068055": 25217994,
+      "17088132": 25216780,
+      "17872787": 25216929,
+      "22922927": 23111008,
+      "17335714": 22398093,
+      "18193771": 22400470,
+      "18135951": 22399940,
+      "18050128": 22400638,
+      "17726159": 20218030
+    },
+    "added": [
+      {
+        "version": 25217994,
+        "concept": 23068055,
+        "url": "https://doi.org/10.5281/zenodo.25217994",
+        "title": "Mutation by Natural Dominance — Does matching seed origin still help in a different field block?"
+      }
+    ],
+    "removed_or_reassigned": []
+  },
+  "websites": [
+    {
+      "url": "https://maldonado-research.github.io/HDblast/",
+      "heading": "How much work must the field do to heat visible matter?"
+    },
+    {
+      "url": "https://maldonado-research.github.io/projects/unified-theory-of-everything/",
+      "heading": "Can a uniform pulse leave a pattern?"
+    }
+  ],
+  "github_scope": "Public main branches checked on 15 December 2026 UTC. Comparison with the heads sampled for the pulse study. Selected passages read without repeating the other projects’ numerical studies.",
+  "github": {
+    "HDblast": {
+      "branch": "main",
+      "commit": "dbba9a9392cf97058ac38eede7bf6782a3373023",
+      "url": "https://github.com/maldonado-research/HDblast/tree/dbba9a9392cf97058ac38eede7bf6782a3373023",
+      "baseline": "728699213cc01a9225382d3c7bdcfa48123fc189",
+      "comparison": "ahead",
+      "new_commits": 3,
+      "selected_files": [
+        {
+          "path": "research/HDBLAST_DISCHARGE_20261215/README.md",
+          "git_blob_sha1": "22242cf3d07773d7f75d8aee3af0d50740ad6e89"
+        },
+        {
+          "path": "research/HDBLAST_DISCHARGE_20261215/delayed.md",
+          "git_blob_sha1": "2112de12350728d8775f2458bf8b50ea90e9142b"
+        },
+        {
+          "path": "research/HDBLAST_ECHO_GEOMETRY_20261213/gr.md",
+          "git_blob_sha1": "f9c1029d1a4a83cb658153edb4ecd712d2f798ed"
+        },
+        {
+          "path": "research/HDBLAST_ECHO_GEOMETRY_20261213/test.md",
+          "git_blob_sha1": "064b507a3b529ffc9b4509fa20eecf55239b1230"
+        },
+        {
+          "path": "research/HDBLAST_TENSOR_ECHO_20261212/equations.md",
+          "git_blob_sha1": "d05c7a6edc5af252f05b3a93b48da3daf9d9dc27"
+        },
+        {
+          "path": "research/HDBLAST_ANGULAR_RESOLUTION_20261214/README.md",
+          "git_blob_sha1": "9e777a34968aecfeb501477cc859b1b5b14bec83"
+        }
+      ]
+    },
+    "AntiMatter": {
+      "branch": "main",
+      "commit": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "url": "https://github.com/maldonado-research/AntiMatter/tree/69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "baseline": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "comparison": "identical",
+      "new_commits": 0
+    },
+    "dmde-research": {
+      "branch": "main",
+      "commit": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "url": "https://github.com/maldonado-research/dmde-research/tree/34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "baseline": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "comparison": "identical",
+      "new_commits": 0
+    },
+    "black-holes-hrf": {
+      "branch": "main",
+      "commit": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "url": "https://github.com/maldonado-research/black-holes-hrf/tree/5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "baseline": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "comparison": "identical",
+      "new_commits": 0
+    },
+    "faster-than-light": {
+      "branch": "main",
+      "commit": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "url": "https://github.com/maldonado-research/faster-than-light/tree/65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "baseline": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "comparison": "identical",
+      "new_commits": 0
+    },
+    "Unified-Theory-of-Everything": {
+      "branch": "main",
+      "commit": "81423cf257a95b460492918f080e714d24834f3d",
+      "url": "https://github.com/maldonado-research/Unified-Theory-of-Everything/tree/81423cf257a95b460492918f080e714d24834f3d",
+      "baseline": "d2bd61623e6d01dd54a6285be0b3be21464e8ca4",
+      "comparison": "ahead",
+      "new_commits": 2
+    }
+  }
+}

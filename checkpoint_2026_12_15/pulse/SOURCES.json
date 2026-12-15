@@ -1,0 +1,738 @@
+{
+  "date_utc": "2026-12-15",
+  "index": "Firecrawl research_search_papers",
+  "scope": "Targeted searches on null radiation, gravity and matter perturbations, finite wavelength, oscillator records and Fourier analysis. Ranked identifiers record search output. The PDF list documents selected downloads. Only specific passages of the cited papers informed the comparison.",
+  "counts": {
+    "searches": 23,
+    "date_filtered": 6,
+    "ranked_hits": 276,
+    "distinct_primary_ids": 261,
+    "versioned_pdfs": 32,
+    "previously_retrieved": 0,
+    "cited_in_comparison": 14
+  },
+  "queries": [
+    {
+      "query": "Higher dimensional Robinson Trautman pure radiation photon rockets null dust angular dependence Einstein gravity",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:1006.1583",
+        "arxiv:1809.02480",
+        "arxiv:2608.31129",
+        "arxiv:gr-qc/0605136",
+        "arxiv:gr-qc/0701036",
+        "arxiv:0806.2966",
+        "arxiv:gr-qc/9711001",
+        "arxiv:0708.4299",
+        "arxiv:1106.5674",
+        "arxiv:gr-qc/0203064",
+        "arxiv:1001.2395",
+        "arxiv:0803.4278"
+      ]
+    },
+    {
+      "query": "Perturbations gravitational radiation nonspherical Vaidya spacetime null dust even parity Einstein equation",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:gr-qc/9911063",
+        "arxiv:2312.04633",
+        "arxiv:gr-qc/0505036",
+        "arxiv:2210.16131",
+        "pmcid:PMC7976656",
+        "arxiv:1009.0982",
+        "arxiv:1609.03331",
+        "arxiv:gr-qc/0608040",
+        "arxiv:gr-qc/0010006",
+        "pmcid:PMC7002888",
+        "arxiv:1308.4312",
+        "arxiv:gr-qc/9705030"
+      ]
+    },
+    {
+      "query": "Anisotropic Vaidya metric angular-dependent mass aspect radiation supertranslation null shells",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:1801.03658",
+        "pmid:38683011",
+        "arxiv:1801.01981",
+        "arxiv:1902.04232",
+        "pmcid:PMC7002888",
+        "arxiv:2612.18332",
+        "arxiv:1512.02858",
+        "arxiv:2304.00611",
+        "arxiv:1602.05197",
+        "arxiv:2201.03274",
+        "arxiv:2611.16141",
+        "arxiv:gr-qc/0510040"
+      ]
+    },
+    {
+      "query": "Kerr Schild spacetimes generalized Vaidya angular null dust higher dimensions gyratons",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:2309.02900",
+        "arxiv:gr-qc/0203097",
+        "arxiv:2501.00847",
+        "arxiv:0808.2165",
+        "arxiv:1201.2813",
+        "arxiv:hep-th/0404008",
+        "arxiv:1809.02480",
+        "arxiv:2312.00706",
+        "arxiv:2609.01012",
+        "arxiv:hep-th/0409155",
+        "arxiv:hep-th/0506001",
+        "arxiv:gr-qc/9809077"
+      ]
+    },
+    {
+      "query": "Kodama Ishibashi gauge invariant scalar gravitational perturbations higher dimensions matter source equations",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:1306.4927",
+        "arxiv:hep-th/0308128",
+        "arxiv:1809.05144",
+        "arxiv:0709.2388",
+        "arxiv:hep-th/0411267",
+        "arxiv:1110.5779",
+        "arxiv:hep-th/0609028",
+        "arxiv:1103.6148",
+        "arxiv:hep-th/0305147",
+        "arxiv:astro-ph/0107245",
+        "arxiv:2006.05735",
+        "arxiv:2410.23545"
+      ]
+    },
+    {
+      "query": "Radiating brane AdS Vaidya scalar cosmological perturbations nonconservation energy transfer Weyl radiation",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:hep-th/0306281",
+        "arxiv:hep-th/0206146",
+        "arxiv:astro-ph/0107245",
+        "arxiv:hep-th/0509182",
+        "arxiv:gr-qc/0312109",
+        "arxiv:hep-th/0104185",
+        "arxiv:hep-th/0004166",
+        "arxiv:0806.2505",
+        "arxiv:hep-th/0412281",
+        "arxiv:hep-th/0012044",
+        "arxiv:astro-ph/0702610",
+        "arxiv:hep-th/0108003"
+      ]
+    },
+    {
+      "query": "Nonlinear nonspherical null dust radiation high frequency weak limit Einstein massless fields",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:2206.12318",
+        "arxiv:2506.21779",
+        "arxiv:2402.17530",
+        "arxiv:2009.08968",
+        "arxiv:1706.09501",
+        "arxiv:2403.03470",
+        "pmcid:PMC7976656",
+        "arxiv:1703.10070",
+        "arxiv:2404.07659",
+        "arxiv:1409.4555",
+        "arxiv:2610.38795",
+        "pmid:9957018"
+      ]
+    },
+    {
+      "query": "black hole formation trapped surfaces anisotropic null dust spherical shell short pulse angular concentration",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:2609.02311",
+        "arxiv:1512.08639",
+        "arxiv:gr-qc/9701016",
+        "arxiv:2109.08667",
+        "arxiv:gr-qc/9805051",
+        "arxiv:gr-qc/0212124",
+        "arxiv:1302.5951",
+        "arxiv:2608.03538",
+        "arxiv:gr-qc/9303006",
+        "arxiv:2608.05818",
+        "arxiv:1009.2169",
+        "arxiv:2004.11266"
+      ]
+    },
+    {
+      "query": "Higher dimensional non-spherical perturbation dynamics of radiating Vaidya null dust black holes",
+      "k": 12,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.14637",
+        "arxiv:2612.13401",
+        "arxiv:2612.10236",
+        "arxiv:2611.21591",
+        "arxiv:2611.16141",
+        "arxiv:2502.18643",
+        "arxiv:2605.11080",
+        "arxiv:2611.11099",
+        "arxiv:2611.04385",
+        "arxiv:2610.41922",
+        "arxiv:2610.41972",
+        "arxiv:2610.31760"
+      ]
+    },
+    {
+      "query": "Spherical shell dynamics null dust collapse gravitational wave scattering Bondi radiation angular perturbations",
+      "k": 12,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.18854",
+        "arxiv:2612.01409",
+        "arxiv:2611.22970",
+        "arxiv:2611.21034",
+        "arxiv:2611.15746",
+        "arxiv:2611.21659",
+        "arxiv:2611.02358",
+        "arxiv:2610.40181",
+        "arxiv:2511.15540",
+        "arxiv:2610.26775",
+        "arxiv:2605.04487",
+        "arxiv:2610.04353"
+      ]
+    },
+    {
+      "query": "Anisotropy scalar perturbations brane bounce holographic AdS brane cosmology",
+      "k": 12,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.14217",
+        "arxiv:2612.17481",
+        "arxiv:2611.20673",
+        "arxiv:2611.10121",
+        "arxiv:2504.13635",
+        "arxiv:2610.04353",
+        "arxiv:2610.03397",
+        "arxiv:2609.35862",
+        "arxiv:2609.21421",
+        "arxiv:2511.18522",
+        "arxiv:2609.11643",
+        "arxiv:2605.16592"
+      ]
+    },
+    {
+      "query": "Thin shell perturbation stability cutoffs finite thickness wavelength high multipole",
+      "k": 12,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.09385",
+        "arxiv:2612.08481",
+        "arxiv:2612.04386",
+        "arxiv:2611.10546",
+        "arxiv:2610.40711",
+        "arxiv:2610.40715",
+        "arxiv:2610.35407",
+        "arxiv:2610.31464",
+        "arxiv:2610.28112",
+        "arxiv:2610.17629",
+        "arxiv:2610.16380",
+        "arxiv:2610.03798"
+      ]
+    },
+    {
+      "query": "Einstein equations geometric optics null dust limit error high frequency backreaction",
+      "k": 12,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.06429",
+        "arxiv:2612.05570",
+        "arxiv:2611.31399",
+        "arxiv:2611.22469",
+        "arxiv:2611.15414",
+        "arxiv:2611.11099",
+        "arxiv:2611.05152",
+        "arxiv:2610.41972",
+        "arxiv:2502.08748",
+        "arxiv:2605.25466",
+        "arxiv:2610.18984",
+        "arxiv:2610.17273"
+      ]
+    },
+    {
+      "query": "Microphysics symmetry breaking quantum fluctuations perturbations on expanding bubble wall brane collision",
+      "k": 12,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.13696",
+        "arxiv:2612.13695",
+        "arxiv:2611.41070",
+        "arxiv:2612.17481",
+        "arxiv:2602.04586",
+        "arxiv:2610.41504",
+        "pmid:43024915",
+        "arxiv:2610.30106",
+        "arxiv:2604.02240",
+        "arxiv:2609.17077",
+        "arxiv:2609.11643",
+        "arxiv:2605.16592"
+      ]
+    },
+    {
+      "query": "Kadec 1/4 theorem Riesz bases of exponentials on interval nonharmonic Fourier series perturbation frequencies Paley Wiener stability",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:2610.31956",
+        "arxiv:1702.01887",
+        "arxiv:2510.18993",
+        "arxiv:1603.08762",
+        "arxiv:1009.2043",
+        "arxiv:2110.07988",
+        "arxiv:1304.0648",
+        "arxiv:1912.08250",
+        "arxiv:2109.04441",
+        "arxiv:2501.11598",
+        "arxiv:2211.03821",
+        "arxiv:1406.1152"
+      ]
+    },
+    {
+      "query": "Ingham inequality nonuniform frequencies observability moment method exact controllability wave equation strings",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:2608.09648",
+        "arxiv:2610.39475",
+        "arxiv:2601.18212",
+        "arxiv:1110.6070",
+        "arxiv:2303.14686",
+        "arxiv:2003.14001",
+        "arxiv:1505.05720",
+        "arxiv:1112.4297",
+        "arxiv:1702.04818",
+        "arxiv:1601.05783",
+        "arxiv:1803.08254",
+        "arxiv:1706.04246"
+      ]
+    },
+    {
+      "query": "Discrete prolate spheroidal eigenvalues finite Fourier restriction time bandwidth uncertainty trace operator Slepian concentration",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:2006.00427",
+        "arxiv:1611.04950",
+        "arxiv:math/0408424",
+        "arxiv:2301.11685",
+        "arxiv:1905.08354",
+        "arxiv:1509.02646",
+        "arxiv:2301.09616",
+        "arxiv:1404.7713",
+        "arxiv:2611.13129",
+        "arxiv:1109.3649",
+        "arxiv:1707.05344",
+        "arxiv:2507.10412"
+      ]
+    },
+    {
+      "query": "Oscillator bath memory loss controllability non Markovian Caldeira Leggett classical generalized Langevin equation memory kernel",
+      "k": 12,
+      "ranked_ids": [
+        "pmid:40899935",
+        "pmcid:PMC11120160",
+        "arxiv:1312.4903",
+        "arxiv:1108.1156",
+        "arxiv:1709.05290",
+        "arxiv:2201.07694",
+        "arxiv:2302.03982",
+        "pmid:9899572",
+        "pmid:38441269",
+        "pmid:30648875",
+        "pmcid:PMC6208383",
+        "arxiv:2007.02870"
+      ]
+    },
+    {
+      "query": "Nonuniform sampling Fourier series Kadec stability time-limited function Riesz bases bounds",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:1009.2043",
+        "arxiv:2202.04722",
+        "arxiv:1606.07698",
+        "arxiv:1702.01887",
+        "arxiv:1310.7820",
+        "arxiv:1603.08762",
+        "arxiv:0906.2105",
+        "arxiv:2004.14032",
+        "arxiv:2609.22180",
+        "arxiv:1411.5610",
+        "arxiv:1301.2831",
+        "arxiv:2610.31956"
+      ]
+    },
+    {
+      "query": "Trigonometric polynomials arc Markov Bernstein inverse inequality endpoints sharp constants Videnskii",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:1405.0167",
+        "arxiv:2302.10122",
+        "arxiv:0912.3670",
+        "arxiv:1809.07466",
+        "arxiv:1307.4056",
+        "arxiv:1704.07125",
+        "arxiv:1308.5818",
+        "arxiv:1901.04400",
+        "arxiv:2606.23409",
+        "arxiv:1809.09726",
+        "arxiv:0809.4049",
+        "pmcid:PMC5408067"
+      ]
+    },
+    {
+      "query": "Orthogonal polynomials localization near endpoint polynomial kernels Christoffel functions Jacobi weights Fejer Jackson quadrature",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:2608.30304",
+        "arxiv:1311.5838",
+        "arxiv:0806.1528",
+        "arxiv:math/0508581",
+        "arxiv:0904.2514",
+        "arxiv:1412.4305",
+        "arxiv:2405.11959",
+        "arxiv:math/0610111",
+        "arxiv:2302.05824",
+        "arxiv:math/0111252",
+        "arxiv:2607.21714",
+        "arxiv:1408.6140"
+      ]
+    },
+    {
+      "query": "Fourier extensions interval polynomial endpoint stability growth condition number trigonometric polynomials subarc",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:1405.4320",
+        "arxiv:1206.4111",
+        "arxiv:1210.7831",
+        "arxiv:1811.09527",
+        "arxiv:2501.16096",
+        "arxiv:2004.09643",
+        "arxiv:1509.00206",
+        "arxiv:1105.3426",
+        "arxiv:2110.03755",
+        "arxiv:2610.36205",
+        "arxiv:2608.19132",
+        "arxiv:1001.0469"
+      ]
+    },
+    {
+      "query": "Chebyshev systems trigonometric polynomial vanishing moments sign changes orthogonal functions Sturm Hurwitz",
+      "k": 12,
+      "ranked_ids": [
+        "arxiv:0903.1908",
+        "arxiv:0710.5902",
+        "arxiv:2606.02299",
+        "arxiv:1904.03789",
+        "arxiv:2501.02358",
+        "arxiv:2603.28814",
+        "arxiv:2309.06083",
+        "arxiv:2405.07200",
+        "arxiv:2611.04067",
+        "pmcid:PMC4165195",
+        "arxiv:1305.5669",
+        "arxiv:2210.05655"
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "primary_id": "arxiv:hep-th/0206146",
+      "url": "https://arxiv.org/pdf/hep-th/0206146v1",
+      "version_date": "17 Jun 2002",
+      "title": "Cosmology of a brane radiating gravitons into the extra dimension",
+      "sha256": "7b7233458d9c73faf6a66b916e1d0d7d63a901f6ba9f9b0f23708a0ed19900fd",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:hep-th/0306281",
+      "url": "https://arxiv.org/pdf/hep-th/0306281v2",
+      "version_date": "27 Aug 2003",
+      "title": "Bulk gravitons from a cosmological brane",
+      "sha256": "cac6a8993221fd86a650a91225ba227345e81e116d73e22c1eb1249ec2094dc8",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0308128",
+      "url": "https://arxiv.org/pdf/hep-th/0308128v4",
+      "version_date": "2 Mar 2004",
+      "title": "Master equations for perturbations of generalised static black holes with charge in higher dimensions",
+      "sha256": "317219dcee4b2195b0a4c06c9d984daeb5f594f403235b653c6771a5beedcaf6",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0505036",
+      "url": "https://arxiv.org/pdf/gr-qc/0505036v1",
+      "version_date": "9 May 2005",
+      "title": "Even perturbations of self-similar Vaidya space-time",
+      "sha256": "de5c89d60c64dab91ac2d2b6da1be6a7224545b865ff7fe5b0626add5f04c92b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:math/0508581",
+      "url": "https://arxiv.org/pdf/math/0508581v1",
+      "version_date": "29 Aug 2005",
+      "title": "Localized polynomial frames on the interval with Jacobi weights",
+      "sha256": "fc190e3faf6d7a3c28306a5a482cb9435e1ad8c284f0350185f5cbaa5632a852",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0605136",
+      "url": "https://arxiv.org/pdf/gr-qc/0605136v1",
+      "version_date": "26 May 2006",
+      "title": "Robinson-Trautman spacetimes in higher dimensions",
+      "sha256": "3ae23c6c4d38d784c1cfa5116f6bb6ba0746e03aa08ffa5c1038ae0689abd22d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:0710.5902",
+      "url": "https://arxiv.org/pdf/0710.5902v1",
+      "version_date": "31 Oct 2007",
+      "title": "Converse Sturm-Hurwitz-Kellogg theorem and related results",
+      "sha256": "b517c07efe8c325389af7bccdb9a769f89a5bc05e059593d1c47a73b065c02ef",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0903.1908",
+      "url": "https://arxiv.org/pdf/0903.1908v2",
+      "version_date": "27 Apr 2009",
+      "title": "Chebyshev systems and zeros of a function on a convex curve",
+      "sha256": "aea5a0982897225c8565a5f3e553046ca4375ff29b472ec2a029f3c45f741b37",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1006.1583",
+      "url": "https://arxiv.org/pdf/1006.1583v2",
+      "version_date": "15 Feb 2011",
+      "title": "Photon rockets moving arbitrarily in any dimension",
+      "sha256": "5bcb911c9000ebb8709f43875fd150b8ea9aeb614bad53074771e95e4230b7f2",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1110.6070",
+      "url": "https://arxiv.org/pdf/1110.6070v1",
+      "version_date": "27 Oct 2011",
+      "title": "On Controllability of a Non-Homogeneous Elastic Sstring with Memory",
+      "sha256": "a8d4bdd372de246bba7c102feb4ffb5ae864cd48baf4269fcc1be7d39dec6475",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1206.4111",
+      "url": "https://arxiv.org/pdf/1206.4111v3",
+      "version_date": "12 May 2013",
+      "title": "On the numerical stability of Fourier extensions",
+      "sha256": "1348b2b612af5879abfba29ee72d18aa7ed1ea94014a50219ed76f9abf90ca11",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1302.5951",
+      "url": "https://arxiv.org/pdf/1302.5951v2",
+      "version_date": "27 Dec 2013",
+      "title": "A fully anisotropic mechanism for formation of trapped surfaces in vacuum",
+      "sha256": "9a255dfdfb4ac78fb1f5932f9fed9879a216b40f6b583865950d63a6cc7e10a5",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1306.4927",
+      "url": "https://arxiv.org/pdf/1306.4927v1",
+      "version_date": "20 Jun 2013",
+      "title": "Generalized Formalism in Gauge-Invariant Gravitational Perturbations",
+      "sha256": "ce4cd7fd2305cea7f5b6d149f1fa9e7e00b49c0bfe53ef23a7041ed75219b1f7",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1606.07698",
+      "url": "https://arxiv.org/pdf/1606.07698v2",
+      "version_date": "8 May 2017",
+      "title": "Computing reconstructions from nonuniform Fourier samples: Universality of stability barriers and stable sampling rates",
+      "sha256": "5f2e4966f122530d7f0ce322fd4d8e0d6052237a3d9ba5ac0fd281b5016f2685",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1702.01887",
+      "url": "https://arxiv.org/pdf/1702.01887v2",
+      "version_date": "17 Nov 2018",
+      "title": "Undersampled windowed exponentials and their applications",
+      "sha256": "be8c28a6ea5e325ece4e3ccd079b3bdce6dc95b5e4312be97347ced0178e459b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1704.07125",
+      "url": "https://arxiv.org/pdf/1704.07125v2",
+      "version_date": "21 Jul 2017",
+      "title": "Higher Markov and Bernstein inequalities and fast decreasing polynomials with prescribed zeros",
+      "sha256": "43c8390266742bba320321ebd98d08dd3f654d8a9b1414ca59ed71355f323d81",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1811.09527",
+      "url": "https://arxiv.org/pdf/1811.09527v2",
+      "version_date": "11 Sep 2019",
+      "title": "Pointwise and uniform convergence of Fourier extensions",
+      "sha256": "d88bf99b3045e8172e18ff1402a39c23f3f5f7be2785a1f3e552e13d75894eb4",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2006.00427",
+      "url": "https://arxiv.org/pdf/2006.00427v2",
+      "version_date": "28 Sep 2020",
+      "title": "Improved bounds for the eigenvalues of prolate spheroidal wave functions and discrete prolate spheroidal sequences",
+      "sha256": "7c56255db5bd6454e3fc926952052fe466ffd49c4961ad8206638dcac1dd39a0",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2009.08968",
+      "url": "https://arxiv.org/pdf/2009.08968v1",
+      "version_date": "18 Sep 2020",
+      "title": "High-frequency limits and null dust shell solutions in general relativity",
+      "sha256": "707c78eaa5a69206e3905ac6277529e20ee8daad7aa090735333747666b92dce",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2110.07988",
+      "url": "https://arxiv.org/pdf/2110.07988v2",
+      "version_date": "27 Nov 2021",
+      "title": "A note on exponential Riesz bases",
+      "sha256": "d8477d2516f5e357a90027a4dda2fae6a10992744b284334676562232e947a4d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2202.04722",
+      "url": "https://arxiv.org/pdf/2202.04722v1",
+      "version_date": "9 Feb 2022",
+      "title": "On the stability of unevenly spaced samples for interpolation and quadrature",
+      "sha256": "dc18ec94b7c2a9d6ddfd73f402132155b99bebc9f6a9eae9ed6b7c09cbafc02e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2501.11598",
+      "url": "https://arxiv.org/pdf/2501.11598v1",
+      "version_date": "20 Jan 2025",
+      "title": "On the lower Riesz basis bound of exponential systems over an interval",
+      "sha256": "8cf9e080e42ed0fe7e9a0456b462a2ba1434841be92ae3e00e1028e04c7c5f50",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2604.02240",
+      "url": "https://arxiv.org/pdf/2604.02240v2",
+      "version_date": "1 Oct 2026",
+      "title": "Fluid perturbations from expanding bubbles in first-order phase transitions",
+      "sha256": "6dd4ba61d4afcb065c8399a464261f60a7fc57e9a667873b4e84fd66ca0775c6",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2606.02299",
+      "url": "https://arxiv.org/pdf/2606.02299v1",
+      "version_date": "1 Jun 2026",
+      "title": "Sharp sign uncertainty for trigonometric polynomials",
+      "sha256": "998e473204ae3e6c92e6528828aa6a4274a238cf2892607e6806c36b4b3bf925",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2608.31129",
+      "url": "https://arxiv.org/pdf/2608.31129v1",
+      "version_date": "31 Aug 2026",
+      "title": "Asymptotic Gravitational Radiation of Photon Rockets with $\\Lambda$: Point, String, and Sheet Sources",
+      "sha256": "e91060ebd3d40e8b4bd4fbddf7b6742be8a8105761e7c98414fd049a52582047",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2609.17077",
+      "url": "https://arxiv.org/pdf/2609.17077v1",
+      "version_date": "15 Sep 2026",
+      "title": "Pseudospectrum of Braneworld Perturbations",
+      "sha256": "ec962ff5f4e43957a436d354431df595f9e5895cf522d473de139847829afff6",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2610.04353",
+      "url": "https://arxiv.org/pdf/2610.04353v1",
+      "version_date": "3 Oct 2026",
+      "title": "Bouncing Dust Collapse and Black-to-White Hole Transition on the Brane",
+      "sha256": "7ec6f3766a1733ce2b8f097a70629ea64bd95328e217db7a9efdec7c345b35b9",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2610.31956",
+      "url": "https://arxiv.org/pdf/2610.31956v2",
+      "version_date": "21 Nov 2026",
+      "title": "Pattern-dependent stability of binary exponential perturbations",
+      "sha256": "52c9ae79d5be90868bbc1eef80083872bf6af29cd3076cdd9398741725609cee",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2610.41504",
+      "url": "https://arxiv.org/pdf/2610.41504v1",
+      "version_date": "30 Oct 2026",
+      "title": "Quantum Popcorn: the shape of a phase transition bubble",
+      "sha256": "b292e766a1442811ca9430440302b657c4b7995cc0c08b1b479d15a4975be58b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2610.41922",
+      "url": "https://arxiv.org/pdf/2610.41922v1",
+      "version_date": "30 Oct 2026",
+      "title": "Finite-Depth Null Capture and Mass-History Sensitivity in Vaidya Spacetime",
+      "sha256": "772be9edf8e828e50e81e666eb8f7d98951210db5f4781d69fea49c3caa48ed4",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.41070",
+      "url": "https://arxiv.org/pdf/2611.41070v1",
+      "version_date": "30 Nov 2026",
+      "title": "Gravitational waves from corrugated bubble walls",
+      "sha256": "0ce30d8830c1a4e45d7416aba41f0f70999d0e0c51ad56b6b425b186e9cd2318",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.13696",
+      "url": "https://arxiv.org/pdf/2612.13696v1",
+      "version_date": "8 Dec 2026",
+      "title": "Linear Perturbation Theory for Cosmological First-Order Phase Transitions",
+      "sha256": "94560f6d2ba050fea882269467e7e0f106228d6804765a6bceb7aee4ec4b8e49",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    }
+  ]
+}

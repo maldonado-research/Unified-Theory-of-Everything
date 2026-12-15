@@ -108,3 +108,7 @@ The [tensor energy bound](../checkpoint_2026_12_14/tensor/DUST.md) relies on zer
 ## Connect the incoming pulse to the local threshold
 
 The [local scalar evolution](../checkpoint_2026_12_15/scalar/MASTER.md) resolves the regular boundary equations on a vacuum patch. To test reachability, prescribe a perturbed donor and quiet initial gravitational data, evolve through the pulse with the extra flux terms, and match onto the vacuum characteristic data. Bound the acceleration divergence, shear and projected Weyl density from those inputs. Compare with the [finite persistence criterion](../checkpoint_2026_12_15/scalar/INTRINSIC.md), including the spatial resolution at which an effective material law could still apply.
+
+## Replacing the exponential response
+
+Carry the [same marker data](../checkpoint_2026_12_15/return_wave/NUMERICS.md) through the coupled return with the finite oscillator reservoir. Compare the change of each output against a matched vacuum control and its discretization error. Account for any independent donor perturbations. Separately test how much information about the local kernel can be recovered from receiver traces with known propagation. A finite local reversal requires a nonlinear evolution or a quantitative remainder bound.
