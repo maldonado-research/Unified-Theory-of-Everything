@@ -1,5 +1,7 @@
 # Moving the pulse while preserving every oscillator energy
 
+**Correction in Edition 39.** The radiation label increment below now includes the reference oscillator energy. See the [energy balance and launch restrictions](../reach/LABELS.md).
+
 **There are prescribed histories from quiet oscillators that give identical individual oscillator energies, identical total stress on the final slice, and opposite local volume changes there.** The main pulses differ by a translation of one conformal time unit. Small signed corrections at the endpoints make one history the time reverse of the other and enforce the free scalar equation at the final slice. The distinction arises from phase changes across the **whole** spectrum, consistent with the [low-frequency restriction](PHASE.md).
 
 We solve a driven material problem up to a slice and the analytic free equations locally from its data. This does not construct a self-consistent pulse launch. During the driving interval the scalar motion and volume clock are supplied, and no coupled gravitational history is asserted. In particular the imposed scalar path need not satisfy the free field equation before the final slice.
@@ -49,7 +51,7 @@ $$
 $$
 The constant part of the right side for $v$ has magnitude below $0.033+27.5(101P)$ componentwise, since $A<27.5$ and $|V'|<0.008$. The absolute row sums of its linear part are below $27.5(2)(101)\delta^2/12$. Inverting gives a unique analytic spatial choice with $|v_j|<0.32$, changing either $Z_j$ from the main pulse response by less than $5.4\times10^{-10}$.
 
-With $E=\sum_i |W_{ij}|^2/2$, we get $E<101(0.000100001)^2/2<0.00000051$. Keep the other reference labels and increase the advected radiation label $r_0$ by $c_b^4\,10^{-6}-E>0$. This identical spatial choice in both cases realizes the prescribed uniform $R_*$ including the interaction energy. It can be made at the start of the driven problem since the radiation label is conserved. The label combination $Q$ stays constant along each worldline after the shoulder. The internal work and material energy equations are obeyed on the supplied clock. All spatial data are analytic functions of $\cos\chi$, so the canonical one-form restricted to the initial rest slice is an exact spatial gradient. The local analytic extension in [the sign test](NONLINEAR.md) applies to either preparation.
+With $E=\sum_i |W_{ij}|^2/2$, we get $E<101(0.000100001)^2/2<0.00000051$. Keep the other reference labels and increase the advected radiation label $r_0$ by $E_b+c_b^4\,10^{-6}-E>0$, where $E_b$ is the reference comoving oscillator energy already included in $R_b$. This identical spatial choice in both cases realizes the prescribed uniform $R_*$ including the interaction energy. It can be made at the start of the driven problem since the radiation label is conserved. The label combination $Q$ stays constant along each worldline after the shoulder. The internal work and material energy equations are obeyed on the supplied clock. All spatial data are analytic functions of $\cos\chi$, so the canonical one-form restricted to the initial rest slice is an exact spatial gradient. The local analytic extension in [the sign test](NONLINEAR.md) applies to either preparation.
 
 ## Size and sign at the pole
 

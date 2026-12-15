@@ -276,3 +276,7 @@ A compensated marker perturbation launches a scalar wave. In the linear [dust st
 ## Finite internal memory
 
 [The oscillator phases](../checkpoint_2026_12_15/memory/00_READ_FIRST.md) distinguish local volume accelerations even when the initial stresses and each stored energy agree. Explicit driven histories obey the oscillator equations and the final scalar equation. Their earlier driving and volume clocks are prescribed. In the separate quiet launch the four linear dust comparisons persist after replacing the exponential law by a finite reservoir. The response to changing the marker count at transfer exit is more sensitive to the choice of reservoir than the central background is.
+
+## Local contraction during a short expansion
+
+In [new analytic families](../checkpoint_2026_12_15/reach/00_READ_FIRST.md) with chosen gravitational data, local and overall motion can separate even when the whole shell starts contracting. The construction uses the branch after the shoulder. It supplies no proof that the original pulse reaches this regime. The [corrected radiation label](../checkpoint_2026_12_15/reach/LABELS.md) in the earlier prescribed example is already outside the original loading range. A separate prepared record preserves several early derivatives without assuming that the oscillator energy has returned to zero.

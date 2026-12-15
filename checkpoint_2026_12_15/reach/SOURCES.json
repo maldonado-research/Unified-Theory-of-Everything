@@ -1,0 +1,647 @@
+{
+  "date_utc": "2026-12-15",
+  "index": "Firecrawl research_search_papers",
+  "scope": "Targeted searches on inhomogeneous bounces, volume averaging, relativistic fluids, shell motion, brane dynamics and timelike boundary problems. Date filters are search parameters rather than guarantees about individual records. Ranked identifiers record search output. Different indices can assign different identifiers to the same paper. The PDFs are a selection, with specific passages of the cited papers used for comparison.",
+  "counts": {
+    "searches": 20,
+    "date_filtered": 4,
+    "ranked_hits": 200,
+    "distinct_primary_ids": 172,
+    "versioned_pdfs": 33,
+    "reused_pdf_files": 0,
+    "cited_in_comparison": 11
+  },
+  "queries": [
+    {
+      "query": "Sideways Cauchy problem Einstein equations Campbell Magaard embedding brane worlds causal stability analytic local embedding",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:gr-qc/0503103",
+        "arxiv:gr-qc/0409122",
+        "arxiv:gr-qc/0302015",
+        "arxiv:1311.6203",
+        "arxiv:gr-qc/0309063",
+        "arxiv:gr-qc/0111094",
+        "arxiv:gr-qc/0308056",
+        "arxiv:hep-th/9912233",
+        "arxiv:1004.3962",
+        "arxiv:gr-qc/0312022"
+      ]
+    },
+    {
+      "query": "Dahia Romero thin brane spacetime local embedding Einstein space analytic embedding junction conditions",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:1710.00437",
+        "arxiv:gr-qc/0302015",
+        "arxiv:1004.3962",
+        "arxiv:hep-th/0011230",
+        "arxiv:1002.4928",
+        "arxiv:hep-th/9910149",
+        "arxiv:1403.5109",
+        "arxiv:0705.2443",
+        "arxiv:hep-th/0208205",
+        "arxiv:hep-th/9905012"
+      ]
+    },
+    {
+      "query": "Einstein equations timelike initial boundary value problem umbilic photon surface brane boundary conditions",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:2104.08851",
+        "arxiv:2503.12599",
+        "arxiv:2604.24931",
+        "arxiv:2006.01498",
+        "arxiv:2505.07128",
+        "arxiv:2612.15659",
+        "arxiv:2610.40783",
+        "arxiv:2610.40778",
+        "arxiv:1912.07338",
+        "arxiv:gr-qc/0409027"
+      ]
+    },
+    {
+      "query": "Relativistic fluid averaging pressure gradients local expansion Raychaudhuri equation Buchert tilted fluids",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:gr-qc/9906015",
+        "arxiv:1811.01374",
+        "arxiv:1912.04213",
+        "pmid:18233512",
+        "arxiv:1505.07800",
+        "arxiv:1904.02557",
+        "arxiv:astro-ph/0605632",
+        "arxiv:gr-qc/0609078",
+        "arxiv:1412.7208",
+        "arxiv:gr-qc/0702043"
+      ]
+    },
+    {
+      "query": "General fluid separating expansion from collapse spherical symmetry pressure gradients generalised TOV dynamical shell",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:1302.6186",
+        "arxiv:1302.5750",
+        "arxiv:0910.5755",
+        "arxiv:0903.4651",
+        "arxiv:1305.3475",
+        "arxiv:0911.0241",
+        "arxiv:1506.07122",
+        "arxiv:2208.07063",
+        "arxiv:gr-qc/0212124",
+        "arxiv:1910.13225"
+      ]
+    },
+    {
+      "query": "Nonlinear inhomogeneous nonsingular cosmological bounce local simultaneous collapse numerical relativity full general relativity",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:1308.3044",
+        "arxiv:2011.05133",
+        "arxiv:2206.08466",
+        "arxiv:1904.07285",
+        "pmid:27391710",
+        "arxiv:1511.01105",
+        "arxiv:1206.2382",
+        "arxiv:2604.04185",
+        "arxiv:astro-ph/0404441",
+        "arxiv:2405.04797"
+      ]
+    },
+    {
+      "query": "Einstein Euler relativistic acoustic waves sound propagation pressure gradients local collapse inhomogeneous cosmology",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:gr-qc/9712010",
+        "arxiv:gr-qc/9908002",
+        "arxiv:0809.0334",
+        "arxiv:1511.05124",
+        "arxiv:2405.09095",
+        "pmcid:PMC9226119",
+        "pmcid:PMC9905257",
+        "arxiv:1001.1310",
+        "arxiv:astro-ph/0110455",
+        "arxiv:gr-qc/0102087"
+      ]
+    },
+    {
+      "query": "Angular instability nonspherical perturbations nonlinear bouncing branes thin shells matching conditions local expansion",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:2604.05980",
+        "pmid:26371636",
+        "arxiv:0707.4181",
+        "arxiv:1704.02747",
+        "arxiv:2601.10350",
+        "arxiv:astro-ph/0701015",
+        "arxiv:1206.2382",
+        "arxiv:2612.04386",
+        "arxiv:gr-qc/0004021",
+        "arxiv:2003.09419"
+      ]
+    },
+    {
+      "query": "Accelerating fluid dynamical averaging expansion scalar local volume fluid proper time spatial metric tilt",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:2605.05454",
+        "arxiv:gr-qc/9906015",
+        "arxiv:1912.04213",
+        "arxiv:1805.10455",
+        "arxiv:1807.01711",
+        "arxiv:gr-qc/0605128",
+        "arxiv:0902.3159",
+        "arxiv:1811.01374",
+        "arxiv:gr-qc/0102049",
+        "arxiv:astro-ph/9403032"
+      ]
+    },
+    {
+      "query": "Malec Karkowski cosmology inhomogeneous bounce pressure gradient shocks propagation relativistic Euler",
+      "k": 10,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2611.31461",
+        "arxiv:2611.14001",
+        "arxiv:2609.38118",
+        "arxiv:2511.18522",
+        "arxiv:2609.13447",
+        "arxiv:2609.09522",
+        "arxiv:2308.05130",
+        "arxiv:2608.11824",
+        "arxiv:2608.12003",
+        "arxiv:2607.26753"
+      ]
+    },
+    {
+      "query": "Anisotropic nonlinear cosmological bounce inhomogeneities numerical relativity contraction collapse",
+      "k": 10,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2611.19402",
+        "arxiv:2610.21658",
+        "arxiv:2610.20357",
+        "arxiv:2610.09049",
+        "arxiv:2610.04353",
+        "arxiv:2609.25354",
+        "arxiv:2511.18522",
+        "arxiv:2609.14728",
+        "arxiv:2609.13447",
+        "arxiv:2605.02078"
+      ]
+    },
+    {
+      "query": "Well posed timelike data initial boundary value vacuum Einstein equations local geometric timelike boundary",
+      "k": 10,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.00157",
+        "arxiv:2611.28989",
+        "arxiv:2611.20532",
+        "arxiv:2602.03715",
+        "arxiv:2610.40783",
+        "arxiv:2610.30466",
+        "arxiv:2609.31928",
+        "arxiv:2609.24465",
+        "arxiv:2609.19711",
+        "arxiv:2606.02496"
+      ]
+    },
+    {
+      "query": "Brane cosmology nonlocal initial conditions bulk Weyl stress gravitational perturbation boundary conditions",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:hep-th/0004166",
+        "arxiv:hep-th/0409302",
+        "arxiv:0807.4238",
+        "arxiv:hep-th/0004160",
+        "arxiv:astro-ph/0107245",
+        "arxiv:hep-th/0602194",
+        "arxiv:hep-th/0310282",
+        "arxiv:hep-th/0012044",
+        "arxiv:hep-th/0205084",
+        "arxiv:astro-ph/0701015"
+      ]
+    },
+    {
+      "query": "Acoustic pressure waves shock formation cosmological spacetimes radiation fluid relativistic Euler contraction expansion",
+      "k": 10,
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2611.40066",
+        "arxiv:2611.38631",
+        "arxiv:2611.24581",
+        "arxiv:2611.10320",
+        "arxiv:2611.07877",
+        "arxiv:2610.41106",
+        "arxiv:2508.15589",
+        "arxiv:2504.08037",
+        "arxiv:2610.14806",
+        "arxiv:2604.02240"
+      ]
+    },
+    {
+      "query": "Local bounce versus recollapse defining a bounce Raychaudhuri general inhomogeneous spacetime",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:0902.0697",
+        "arxiv:1405.7249",
+        "arxiv:1801.07313",
+        "arxiv:2303.16747",
+        "arxiv:2302.08782",
+        "arxiv:gr-qc/0508045",
+        "arxiv:0801.1667",
+        "arxiv:1904.07285",
+        "arxiv:2312.15505",
+        "arxiv:2308.10498"
+      ]
+    },
+    {
+      "query": "Separating shells turnaround radius gravitational collapse general relativity perfect fluid pressure",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:gr-qc/0502040",
+        "arxiv:gr-qc/0212124",
+        "arxiv:1302.6186",
+        "arxiv:0910.5755",
+        "arxiv:0812.2297",
+        "pmcid:PMC12840486",
+        "arxiv:2103.15832",
+        "arxiv:2111.15032",
+        "arxiv:1305.3475",
+        "arxiv:2204.14003"
+      ]
+    },
+    {
+      "query": "Timelike Einstein boundary conditions dynamical membrane Israel junction stress energy boundary matching moving brane Einstein vacua well-posedness",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:hep-th/9903225",
+        "arxiv:2006.01498",
+        "arxiv:2505.07128",
+        "arxiv:gr-qc/0312003",
+        "arxiv:2503.12599",
+        "arxiv:2609.31928",
+        "arxiv:hep-th/0208205",
+        "arxiv:1504.06613",
+        "arxiv:gr-qc/0507020",
+        "arxiv:1912.07338"
+      ]
+    },
+    {
+      "query": "General relativity nonlinear boundary Israel junction conditions thin shell relativistic fluids nonlinear stability finite boundaries",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:2604.05980",
+        "arxiv:gr-qc/0212124",
+        "arxiv:2612.09265",
+        "arxiv:2302.14419",
+        "arxiv:2508.17823",
+        "arxiv:1606.01501",
+        "arxiv:1303.1408",
+        "pmcid:PMC12840486",
+        "arxiv:2306.15455",
+        "arxiv:gr-qc/0401083"
+      ]
+    },
+    {
+      "query": "Nonlinear stability cosmological Einstein Euler sound waves contracting spatially closed spacetime shocks",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:2405.09095",
+        "arxiv:2308.07475",
+        "arxiv:2203.04785",
+        "arxiv:2502.08095",
+        "arxiv:2405.03431",
+        "arxiv:2501.12798",
+        "arxiv:1212.1301",
+        "pmcid:PMC9023426",
+        "arxiv:2605.31585",
+        "arxiv:2404.06789"
+      ]
+    },
+    {
+      "query": "Local conditions maximal expansion scalar bouncing regions in a closed cosmology fluid expansion averaging domains pressure gradient relativistic fluids",
+      "k": 10,
+      "ranked_ids": [
+        "arxiv:gr-qc/9906015",
+        "arxiv:1102.2663",
+        "arxiv:2103.13980",
+        "arxiv:1904.12312",
+        "arxiv:2511.18522",
+        "arxiv:1206.2382",
+        "arxiv:2508.06586",
+        "arxiv:1701.03438",
+        "arxiv:0807.2523",
+        "arxiv:2508.19310"
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "primary_id": "arxiv:gr-qc/0308056",
+      "url": "https://arxiv.org/pdf/gr-qc/0308056v2",
+      "version_date": "20 Dec 2003",
+      "title": "On the embedding of branes in five-dimensional spaces",
+      "sha256": "6bbb6d6094b7dc9edd186913dc1a08e3cf99e65d0636d90713cfadfa8ba0b1bd",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0309063",
+      "url": "https://arxiv.org/pdf/gr-qc/0309063v1",
+      "version_date": "12 Sep 2003",
+      "title": "PDE System Approach to Large Extra Dimensions",
+      "sha256": "5cd2e0b8e447993f12940191c61644ecf9c519b5f46e7ca81875bbeca9c84dec",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0409122",
+      "url": "https://arxiv.org/pdf/gr-qc/0409122v2",
+      "version_date": "5 Dec 2004",
+      "title": "The Campbell--Magaard Theorem is inadequate and inappropriate as a protective theorem for relativistic field equations",
+      "sha256": "0cc0749d31b9de5bfc234e3e35261c3f5a3869cf9ea0059d311ff0d4ae300497",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0409302",
+      "url": "https://arxiv.org/pdf/hep-th/0409302v2",
+      "version_date": "22 Dec 2004",
+      "title": "A note on the wellposedness of scalar brane world cosmological perturbations",
+      "sha256": "a44758a0b45625e16064b6756a9f2d345ae12aa5949b658f03c0921dca119675",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0503103",
+      "url": "https://arxiv.org/pdf/gr-qc/0503103v2",
+      "version_date": "18 Oct 2005",
+      "title": "Dynamically generated embeddings of spacetime",
+      "sha256": "2b10d666d1c196f49be120554ad5482c0ebeb616d532d62a7462072bdaf287a1",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0707.4181",
+      "url": "https://arxiv.org/pdf/0707.4181v2",
+      "version_date": "2 Aug 2007",
+      "title": "Cosmological Perturbations on a Bouncing Brane",
+      "sha256": "d17cb57d449fec9b9ba118563521de558bed7b23ddaa0ec235a0460087bc6383",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0809.0334",
+      "url": "https://arxiv.org/pdf/0809.0334v1",
+      "version_date": "2 Sep 2008",
+      "title": "Pressure gradients, shell crossing singularities and acoustic oscillations - application to inhomogeneous cosmological models",
+      "sha256": "d434879abe6833706c608cb74053db6646045039a332c1a12c0cff9357e2f80b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0902.0697",
+      "url": "https://arxiv.org/pdf/0902.0697v1",
+      "version_date": "4 Feb 2009",
+      "title": "Big Bounce and inhomogeneities",
+      "sha256": "859fc76b6c479061b9d5b481dad5f62542c43a7ce35ce9f3b59d20fe1d0b73dc",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0903.4651",
+      "url": "https://arxiv.org/pdf/0903.4651v1",
+      "version_date": "26 Mar 2009",
+      "title": "Separating expansion from contraction and generalizing TOV condition in spherically symmetric models with pressure",
+      "sha256": "288b0a837781a9acff038b794677fa8c4c0af9d3e58bcb2f4d8529198c2d3e58",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1004.3962",
+      "url": "https://arxiv.org/pdf/1004.3962v2",
+      "version_date": "9 Sep 2010",
+      "title": "Brane-World Gravity",
+      "sha256": "5831d7aa5d4021f08e60e57ad3bf23721b5008283f9aa43706da059f52772d98",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1302.6186",
+      "url": "https://arxiv.org/pdf/1302.6186v3",
+      "version_date": "7 Mar 2013",
+      "title": "Local conditions separating expansion from collapse in spherically symmetric models with anisotropic pressures",
+      "sha256": "2011e72ba5f89ecf2cea93148892dbcf004f2b8a1b9045a4d968281130f97335",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1305.3475",
+      "url": "https://arxiv.org/pdf/1305.3475v2",
+      "version_date": "12 Aug 2013",
+      "title": "Separating expansion and collapse in general fluid models with heat flux",
+      "sha256": "e70b535b2d542b80b48d3f9043104d81f3c3ea514b99f2c2d17d342f3d0350df",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1308.3044",
+      "url": "https://arxiv.org/pdf/1308.3044v1",
+      "version_date": "14 Aug 2013",
+      "title": "Nonperturbative analysis of the evolution of cosmological perturbations through a nonsingular bounce",
+      "sha256": "ce6a50ff2daa668438a16751b166d02f38f4df743a7daa1bbf3fadedcb952cbd",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1506.07122",
+      "url": "https://arxiv.org/pdf/1506.07122v2",
+      "version_date": "24 Jun 2015",
+      "title": "A dual null formalism for the collapse of fluids in a cosmological background",
+      "sha256": "266b38171c8826e79af1db0346955fc6290a67881125fced4b6a36dc172d814b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1805.10455",
+      "url": "https://arxiv.org/pdf/1805.10455v2",
+      "version_date": "14 Nov 2018",
+      "title": "Cosmological backreaction and its dependence on spacetime foliation",
+      "sha256": "3712ed6c72cc9820b8a1c8d62fd0a87954bdebdd7263eb9d0b5ae1c5aff63a29",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1912.04213",
+      "url": "https://arxiv.org/pdf/1912.04213v2",
+      "version_date": "13 Mar 2020",
+      "title": "On average properties of inhomogeneous fluids in general relativity III: general fluid cosmologies",
+      "sha256": "672efe5246aa081fe2afc4048b8ac4e6d55cc77989b1cbfbefaf000b7962aabd",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2104.08851",
+      "url": "https://arxiv.org/pdf/2104.08851v1",
+      "version_date": "18 Apr 2021",
+      "title": "The initial boundary value problem in General Relativity: the umbilic case",
+      "sha256": "1435a942655181e2e5d47601fb7c0c798d0d695ab761f9ad3ee7f4634945f45d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2206.08466",
+      "url": "https://arxiv.org/pdf/2206.08466v2",
+      "version_date": "30 Sep 2022",
+      "title": "Evolution of black holes through a nonsingular cosmological bounce",
+      "sha256": "81401411bc0ecf48eab9d8b91166a3092e7e465bfce8cdeaf7d399b7e0fef712",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2503.12599",
+      "url": "https://arxiv.org/pdf/2503.12599v3",
+      "version_date": "18 Jun 2026",
+      "title": "Well-posed geometric boundary data in General Relativity, III: Conformal-mean curvature boundary data",
+      "sha256": "3204e5255317e324fdff1f4bf300874b7d490690d87cdf9ce493bd345d890a62",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2505.07128",
+      "url": "https://arxiv.org/pdf/2505.07128v3",
+      "version_date": "9 Dec 2026",
+      "title": "Well-posed geometric boundary data in General Relativity, I: Dirichlet boundary data",
+      "sha256": "164b202660943bf520adaf500da26cfdabef15639f15ce230202ab3b67457131",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2601.10350",
+      "url": "https://arxiv.org/pdf/2601.10350v2",
+      "version_date": "9 Aug 2026",
+      "title": "Non-singular Brane/Bubble Cosmologies in the Presence of String Cloud",
+      "sha256": "7691759c1165ff6d5110e35fa597b9152feb717fe0bbc36aec3238ef15d67439",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2604.05980",
+      "url": "https://arxiv.org/pdf/2604.05980v1",
+      "version_date": "7 Apr 2026",
+      "title": "Self-gravitating thin shells are dynamically unstable on all angular scales",
+      "sha256": "6c6a2bc828c3e968f19b4995d1102bfe856871f07c1a402c66c4e84018f367dc",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2604.24931",
+      "url": "https://arxiv.org/pdf/2604.24931v1",
+      "version_date": "27 Apr 2026",
+      "title": "Wellposedness of the initial boundary value problem for the conformal field equations",
+      "sha256": "141b419f1175ff9c2d731f6800ee69398f9bc6a665da375845c3e9bb35f2ffc5",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2605.05454",
+      "url": "https://arxiv.org/pdf/2605.05454v1",
+      "version_date": "6 May 2026",
+      "title": "Backreaction and the Role of Spatial Curvature in the Cosmic Neighborhood",
+      "sha256": "0a51e204da483e195f8abef1f990e88e14d6c16d46964529d4c0776c524c7240",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2609.31928",
+      "url": "https://arxiv.org/pdf/2609.31928v1",
+      "version_date": "25 Sep 2026",
+      "title": "General Relativity with Finite Boundaries",
+      "sha256": "4e9048e7dc3bd6bc054977667a60e247f5bab99421dd088ea6caa6a8ca796554",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2609.38118",
+      "url": "https://arxiv.org/pdf/2609.38118v1",
+      "version_date": "29 Sep 2026",
+      "title": "Sharp lifespan results for plane-symmetric fluids on decelerated spacetimes",
+      "sha256": "1dfc7e15e45369af0a483daa51a77303489dd19066efa8a738ace98a2a67ba05",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2610.04353",
+      "url": "https://arxiv.org/pdf/2610.04353v1",
+      "version_date": "3 Oct 2026",
+      "title": "Bouncing Dust Collapse and Black-to-White Hole Transition on the Brane",
+      "sha256": "7ec6f3766a1733ce2b8f097a70629ea64bd95328e217db7a9efdec7c345b35b9",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.10320",
+      "url": "https://arxiv.org/pdf/2611.10320v1",
+      "version_date": "6 Nov 2026",
+      "title": "Relativistic Simulations of Self-Gravitating Radiation Fluids",
+      "sha256": "55d68cdec76829a2079abf319f97880de3cde0936192c1789d788304cfd7b83b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2611.19402",
+      "url": "https://arxiv.org/pdf/2611.19402v1",
+      "version_date": "14 Nov 2026",
+      "title": "A Stable Vector Bounce",
+      "sha256": "7ba6b8b3ef0757e4354873479bac629ff1bc495a9a729909555127f1f764b6e2",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.20532",
+      "url": "https://arxiv.org/pdf/2611.20532v1",
+      "version_date": "16 Nov 2026",
+      "title": "Global existence of an initial boundary value problem for the Einstein equation via a Hamiltonian approach",
+      "sha256": "323f41c4f718fea25c53f47133a92e3ff635bbd5b091130c10d7aa40c12d9421",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.24581",
+      "url": "https://arxiv.org/pdf/2611.24581v2",
+      "version_date": "2 Dec 2026",
+      "title": "Cosmological First-Order Phase Transitions with Full Nonlinear Gravity",
+      "sha256": "d57c6d9586294b24f620ceff6d79b3f17c61a03720b51560bc7e122415048a41",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.31461",
+      "url": "https://arxiv.org/pdf/2611.31461v2",
+      "version_date": "1 Dec 2026",
+      "title": "Anisotropic Fluid Inhomogeneous Cosmology",
+      "sha256": "bcf7a9ac1da79b6a0d60ae17928dc0b93acb5cdf0f36845f91c34c03c27b3501",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.00157",
+      "url": "https://arxiv.org/pdf/2612.00157v1",
+      "version_date": "30 Nov 2026",
+      "title": "Symmetric hyperbolicity for Bondi--Sachs cone--worldtube evolution",
+      "sha256": "cab916afc514e1a568437fe2315493dec21070a3a5c85c0fe12c0286d1faa47d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    }
+  ]
+}
