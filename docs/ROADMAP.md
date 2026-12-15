@@ -120,3 +120,7 @@ The [finite comparison](../checkpoint_2026_12_15/memory/SOLVER.md) treats four d
 ## From local evolution to an incoming pulse
 
 The [new local solutions](../checkpoint_2026_12_15/reach/00_READ_FIRST.md) distinguish what the local equations allow from what a retarded gravitational solution can prepare. Next compute the trace-free tidal coefficient at the receiving shell from the incoming and returning waves, with the conserved labels fixed at loading. Compare its projection and mean effect against the [cancellation identity](../checkpoint_2026_12_15/reach/COST.md). Test whether nonlinear continuation of the nondegenerate standard turn can reach the nearly stationary regime of the local examples. A bound separating those regimes would also resolve this issue.
+
+## Test the trigger and gravitational assumptions
+
+The [smoothed gate](../checkpoint_2026_12_15/causal/GATE.md) permits cancellation in the early interval. Determine the feasibility of that profile with physical source and energy bounds. Continue the actual causal pulse across the donor interface and bound the spatial and curvature terms in [the trajectory test](../checkpoint_2026_12_15/causal/POLE.md). A bound on a linear coefficient alone cannot establish the nonlinear hypotheses.

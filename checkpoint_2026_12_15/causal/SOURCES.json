@@ -1,0 +1,695 @@
+{
+  "date_utc": "2026-12-15",
+  "index": "Firecrawl research_search_papers",
+  "scope": "Targeted searches on retarded scalar perturbations, brane junctions, initial gravitational data, curvature diagnostics, inhomogeneous bounces and timelike boundary problems. Date filters are search parameters rather than guarantees about individual records. Ranked identifiers record search output. Different indices can assign different identifiers to the same paper. The PDFs are a selection, with specific passages of the cited papers used for comparison.",
+  "counts": {
+    "searches": 19,
+    "date_filtered": 6,
+    "ranked_hits": 190,
+    "distinct_primary_ids": 155,
+    "versioned_pdfs": 38,
+    "reused_pdf_files": 0,
+    "cited_in_comparison": 11
+  },
+  "queries": [
+    {
+      "query": "Randall Sundrum braneworld Mukohyama master variable radiation brane bulk scalar cosmological perturbations boundary conditions",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0205084",
+        "arxiv:hep-th/0004160",
+        "arxiv:0807.4238",
+        "arxiv:hep-th/0610265",
+        "arxiv:hep-th/0104185",
+        "arxiv:hep-th/0409302",
+        "arxiv:1310.8048",
+        "arxiv:0705.1685",
+        "arxiv:hep-th/0411056",
+        "arxiv:hep-th/0012044"
+      ]
+    },
+    {
+      "query": "Bulk initial value problem scalar gravitational radiation transfer in Randall Sundrum radiation branes simulations moving brane",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0602194",
+        "arxiv:hep-th/9909130",
+        "arxiv:hep-th/0601217",
+        "arxiv:hep-th/0511186",
+        "arxiv:hep-th/0308078",
+        "arxiv:hep-th/0601105",
+        "arxiv:hep-th/0005239",
+        "arxiv:gr-qc/0301010",
+        "arxiv:0705.1685",
+        "arxiv:0710.4507"
+      ]
+    },
+    {
+      "query": "Spherical brane orbifold Z2 Israel junction Weyl curvature scalar perturbations Schwarzschild AdS black hole master Kodama Ishibashi",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0004160",
+        "arxiv:1909.04049",
+        "arxiv:hep-th/0411267",
+        "arxiv:1306.4927",
+        "arxiv:1512.00723",
+        "arxiv:astro-ph/0107245",
+        "pmcid:PMC5297365",
+        "arxiv:hep-th/0305147",
+        "arxiv:hep-th/0308128",
+        "arxiv:1302.1580"
+      ]
+    },
+    {
+      "query": "Scalar tidal effects Israel conditions moving thin shell metric perturbations gravastar dynamics perturbative junction matching",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2610.03798",
+        "arxiv:2611.07341",
+        "arxiv:2604.05980",
+        "arxiv:1607.03593",
+        "arxiv:2407.11185",
+        "arxiv:0909.0287",
+        "arxiv:1506.06050",
+        "arxiv:2004.09296",
+        "arxiv:2502.09679",
+        "arxiv:1506.06485"
+      ]
+    },
+    {
+      "query": "Einstein vacuum initial boundary value problem timelike Israel junction boundary matter brane well posedness",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2006.01498",
+        "arxiv:2505.07128",
+        "arxiv:2503.12599",
+        "arxiv:2104.08851",
+        "arxiv:2507.15567",
+        "arxiv:0807.3207",
+        "arxiv:1912.07338",
+        "arxiv:2604.24931",
+        "arxiv:0707.4188",
+        "arxiv:0707.2797"
+      ]
+    },
+    {
+      "query": "Brane world gravitational perturbations bulk Weyl boundary data",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.17572",
+        "arxiv:2612.17068",
+        "arxiv:2612.09801",
+        "arxiv:2612.07932",
+        "arxiv:2612.17481",
+        "arxiv:2610.41247",
+        "arxiv:2501.00477",
+        "arxiv:2610.40783",
+        "arxiv:2610.40778",
+        "arxiv:2610.38887"
+      ]
+    },
+    {
+      "query": "Inhomogeneous cosmology spatially modulated bounces numerical relativity turnaround density perturbations",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2024-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2611.31461",
+        "arxiv:2610.32592",
+        "arxiv:2609.21578",
+        "arxiv:2511.18522",
+        "arxiv:2605.02078",
+        "arxiv:2605.16592",
+        "arxiv:2608.16952",
+        "arxiv:2604.00978",
+        "arxiv:2608.06383",
+        "arxiv:2407.04452"
+      ]
+    },
+    {
+      "query": "gravitational perturbations of dynamical self-gravitating shells mode coupling dynamical junction conditions",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2025-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.11816",
+        "arxiv:2612.04386",
+        "arxiv:2611.35017",
+        "arxiv:2611.22970",
+        "arxiv:2611.19102",
+        "arxiv:2611.14243",
+        "arxiv:2610.35407",
+        "arxiv:2605.14410",
+        "arxiv:2610.18977",
+        "arxiv:2610.04577"
+      ]
+    },
+    {
+      "query": "Boundary conditions Einstein equations general relativity incoming radiation worldtube conformal curvature",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.15659",
+        "arxiv:2612.13345",
+        "arxiv:2612.11659",
+        "arxiv:2612.09801",
+        "arxiv:2612.10036",
+        "arxiv:2612.00157",
+        "arxiv:2611.26325",
+        "arxiv:2611.25103",
+        "arxiv:2611.23407",
+        "arxiv:2611.10126"
+      ]
+    },
+    {
+      "query": "bouncing brane universe scalar perturbations dark radiation AdS",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2608.22855",
+        "arxiv:hep-th/0306281",
+        "arxiv:2011.11886",
+        "arxiv:hep-th/0005239",
+        "arxiv:hep-th/0108003",
+        "arxiv:2501.05036",
+        "arxiv:1310.5038",
+        "arxiv:0707.4181",
+        "arxiv:1201.5672",
+        "arxiv:hep-th/0408222"
+      ]
+    },
+    {
+      "query": "brane world Green functions nonlocal memory kernels bulk classical propagator nonlocal perturbations scalar retarded response",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:0807.4238",
+        "arxiv:hep-th/0104185",
+        "arxiv:0903.0570",
+        "arxiv:gr-qc/0112027",
+        "arxiv:hep-th/0004166",
+        "arxiv:1904.12883",
+        "arxiv:gr-qc/0101059",
+        "arxiv:hep-th/0202100",
+        "arxiv:gr-qc/0111033",
+        "arxiv:1905.12015"
+      ]
+    },
+    {
+      "query": "bulk Weyl anisotropic stress on brane metric scalar reconstruction bulk boundary scalar master brane de Sitter",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:astro-ph/0107245",
+        "arxiv:hep-th/0409302",
+        "arxiv:hep-th/0012044",
+        "arxiv:1201.4569",
+        "arxiv:astro-ph/0701015",
+        "arxiv:hep-th/0004160",
+        "arxiv:hep-th/0309001",
+        "arxiv:gr-qc/0303108",
+        "arxiv:hep-th/0308158",
+        "arxiv:hep-th/0205084"
+      ]
+    },
+    {
+      "query": "scalar perturbations non-homogeneous bouncing universe brane Israel junction master equations curvature",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0004160",
+        "arxiv:2608.22855",
+        "arxiv:1310.5038",
+        "arxiv:1206.2382",
+        "arxiv:2011.11886",
+        "arxiv:astro-ph/0107245",
+        "arxiv:0707.4181",
+        "arxiv:astro-ph/0404441",
+        "arxiv:0801.1667",
+        "arxiv:hep-th/0607068"
+      ]
+    },
+    {
+      "query": "Electric and magnetic parts of Weyl tensor extraction 3+1 curvature numerical relativity non-vacuum Weyl invariants inhomogeneous cosmology",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2211.08133",
+        "arxiv:2606.17071",
+        "arxiv:2608.06383",
+        "arxiv:2206.13946",
+        "arxiv:gr-qc/0702001",
+        "arxiv:1309.2768",
+        "arxiv:astro-ph/9410001",
+        "arxiv:astro-ph/9403016",
+        "arxiv:1607.00775",
+        "arxiv:gr-qc/0511112"
+      ]
+    },
+    {
+      "query": "scalar perturbation brane-world no incoming gravitational waves dark radiation initial brane master angle boundary bulk outgoing",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0004160",
+        "arxiv:hep-th/0310282",
+        "arxiv:hep-th/0409302",
+        "arxiv:hep-th/0511186",
+        "arxiv:hep-th/0104185",
+        "arxiv:astro-ph/0107245",
+        "arxiv:hep-th/0306281",
+        "arxiv:hep-th/0205084",
+        "arxiv:hep-th/0005239",
+        "arxiv:1310.8048"
+      ]
+    },
+    {
+      "query": "cosmological bounce initial data inhomogeneous gravity anisotropy trapped regions numerical relativity inhomogeneous bounce numerical clocks",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1308.3044",
+        "arxiv:1510.00699",
+        "pmcid:PMC5255938",
+        "arxiv:1405.7249",
+        "arxiv:0802.1196",
+        "arxiv:1206.2382",
+        "arxiv:2212.04479",
+        "arxiv:0902.0697",
+        "arxiv:2509.03508",
+        "arxiv:1904.07285"
+      ]
+    },
+    {
+      "query": "Boundary radiation controlling Weyl curvature incoming Newman Penrose initial boundary value problem general relativity constraint preserving outer condition",
+      "k": 10,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:0707.2797",
+        "arxiv:gr-qc/0608051",
+        "arxiv:gr-qc/0606053",
+        "arxiv:2604.24931",
+        "arxiv:1807.04212",
+        "pmcid:PMC12612028",
+        "arxiv:0811.3593",
+        "arxiv:0704.0782",
+        "arxiv:0910.5763",
+        "arxiv:2507.05826"
+      ]
+    },
+    {
+      "query": "Scalar gravitational perturbations Schwarzschild Kodama Ishibashi gauge invariant Weyl reconstruction asymptotically AdS boundary curvature",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2024-01-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.13401",
+        "arxiv:2612.09801",
+        "arxiv:2612.05362",
+        "arxiv:2611.39472",
+        "arxiv:2611.35122",
+        "arxiv:2611.21591",
+        "arxiv:2611.18826",
+        "arxiv:2605.11080",
+        "arxiv:2611.18716",
+        "arxiv:2611.06367"
+      ]
+    },
+    {
+      "query": "AdS gravity junction causal branes boundary initial bulk Weyl cosmology",
+      "k": 10,
+      "sort": "date_desc",
+      "from": "2026-06-01",
+      "to": "2026-12-15",
+      "ranked_ids": [
+        "arxiv:2612.17068",
+        "arxiv:2612.11659",
+        "arxiv:2612.07932",
+        "arxiv:2612.07967",
+        "arxiv:2612.02579",
+        "arxiv:2612.17481",
+        "arxiv:2611.39785",
+        "arxiv:2611.31414",
+        "arxiv:2611.25240",
+        "arxiv:2603.13145"
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "primary_id": "arxiv:hep-th/0004160",
+      "url": "https://arxiv.org/pdf/hep-th/0004160v3",
+      "version_date": "7 Aug 2000",
+      "title": "Brane World Cosmology - Gauge-Invariant Formalism for Perturbation",
+      "sha256": "6e1a73c892f605a60b58d4f4bf553a2c7896cd5dee6237da10c9e02a1907dc04",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:hep-th/0005239",
+      "url": "https://arxiv.org/pdf/hep-th/0005239v6",
+      "version_date": "1 Aug 2001",
+      "title": "Evolution of Cosmological Perturbations in the Brane World",
+      "sha256": "24df0e78b01b510ed027cbf931c55019253054140350686d00041e03128b42fc",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0101059",
+      "url": "https://arxiv.org/pdf/gr-qc/0101059v2",
+      "version_date": "17 Apr 2001",
+      "title": "Geometry and dynamics of the brane-world",
+      "sha256": "a3f9feed4c574edd539d001e640ccebb5ae591a0e75601feeff940826d9545f5",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:hep-th/0104185",
+      "url": "https://arxiv.org/pdf/hep-th/0104185v4",
+      "version_date": "6 Jun 2001",
+      "title": "Integro-differential equation for brane-world cosmological perturbations",
+      "sha256": "836396689312ae1fc5525fab59a04b6be7b773f065b546b88588796c691aff1d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:astro-ph/0107245",
+      "url": "https://arxiv.org/pdf/astro-ph/0107245v2",
+      "version_date": "18 Jan 2002",
+      "title": "Cosmological perturbations in the bulk and on the brane",
+      "sha256": "8e11910c596654bcd5db52c24afc9323b127e91fd25b504298faf9c217853453",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:hep-th/0108003",
+      "url": "https://arxiv.org/pdf/hep-th/0108003v2",
+      "version_date": "2 Aug 2001",
+      "title": "Bulk Gravitational Field and Cosmological Perturbations on the Brane",
+      "sha256": "686c601886465309e986538ec5d8427f703100b47415810ee20338d465561244",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:hep-th/0205084",
+      "url": "https://arxiv.org/pdf/hep-th/0205084v1",
+      "version_date": "9 May 2002",
+      "title": "On Brane World Cosmological Perturbations",
+      "sha256": "3d93b5300df411f1e22187eb14beee79395764d1d029ac39df66c9e273577684",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:hep-th/0409302",
+      "url": "https://arxiv.org/pdf/hep-th/0409302v2",
+      "version_date": "22 Dec 2004",
+      "title": "A note on the wellposedness of scalar brane world cosmological perturbations",
+      "sha256": "a44758a0b45625e16064b6756a9f2d345ae12aa5949b658f03c0921dca119675",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0602194",
+      "url": "https://arxiv.org/pdf/hep-th/0602194v2",
+      "version_date": "17 Jul 2006",
+      "title": "Gravitational waves and cosmological braneworlds: a characteristic evolution scheme",
+      "sha256": "7c16cb381b36260f25d286c5b3e78c787675f0ee3bb89cc686dd87abd89b26f3",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0608051",
+      "url": "https://arxiv.org/pdf/gr-qc/0608051v2",
+      "version_date": "16 Sep 2006",
+      "title": "Towards absorbing outer boundaries in General Relativity",
+      "sha256": "3db31247ebd6a4de7f7210c479db3632b5550f0746d51e7fb008df4aa8777284",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:astro-ph/0701015",
+      "url": "https://arxiv.org/pdf/astro-ph/0701015v3",
+      "version_date": "12 Nov 2007",
+      "title": "Gravitational instability on the brane: the role of boundary conditions",
+      "sha256": "66a150812a4593fc494de74b0124cb1abc403ff224b72f02b121a4db29b0ccf5",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:0705.1685",
+      "url": "https://arxiv.org/pdf/0705.1685v1",
+      "version_date": "11 May 2007",
+      "title": "Scalar perturbations in braneworld cosmology",
+      "sha256": "e96f6d0233ce4cf88e3a4133f246693f00d208ddb52c0af3d1690d8d868d2adb",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:0707.2797",
+      "url": "https://arxiv.org/pdf/0707.2797v2",
+      "version_date": "16 Nov 2007",
+      "title": "Outer boundary conditions for Einstein's field equations in harmonic coordinates",
+      "sha256": "5af6aa8dcc26aade1cc78e3eda0a5b50bc058a910d40c71e0bb3910425c75eb1",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0707.4181",
+      "url": "https://arxiv.org/pdf/0707.4181v2",
+      "version_date": "2 Aug 2007",
+      "title": "Cosmological Perturbations on a Bouncing Brane",
+      "sha256": "d17cb57d449fec9b9ba118563521de558bed7b23ddaa0ec235a0460087bc6383",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:0707.4188",
+      "url": "https://arxiv.org/pdf/0707.4188v2",
+      "version_date": "15 Oct 2007",
+      "title": "Well-posed initial-boundary value problem for the harmonic Einstein equations using energy estimates",
+      "sha256": "ed15b0b61514ba08df0e8ba14d632fcfe40e18a1baf7395699f7c8ed7a9b8be5",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0710.4507",
+      "url": "https://arxiv.org/pdf/0710.4507v1",
+      "version_date": "24 Oct 2007",
+      "title": "Scalar perturbations in Randall-Sundrum braneworld cosmology",
+      "sha256": "42861f5409386b41bd8b322a42054012071f2cbc063841e92e6f74dd42a516d8",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0811.3593",
+      "url": "https://arxiv.org/pdf/0811.3593v2",
+      "version_date": "26 Feb 2009",
+      "title": "Implementation of higher-order absorbing boundary conditions for the Einstein equations",
+      "sha256": "1b375fcebc45c9c9b4607aedf72ff14075394f91de9c37054d7ca0c8d7b9214d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0902.0697",
+      "url": "https://arxiv.org/pdf/0902.0697v1",
+      "version_date": "4 Feb 2009",
+      "title": "Big Bounce and inhomogeneities",
+      "sha256": "859fc76b6c479061b9d5b481dad5f62542c43a7ce35ce9f3b59d20fe1d0b73dc",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:0903.0570",
+      "url": "https://arxiv.org/pdf/0903.0570v1",
+      "version_date": "3 Mar 2009",
+      "title": "Evolution of cosmological perturbations in braneworld universes",
+      "sha256": "a06b5ee0e122262de19844442de2006b59ca90b178d69a6313b254df3e615116",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1308.3044",
+      "url": "https://arxiv.org/pdf/1308.3044v1",
+      "version_date": "14 Aug 2013",
+      "title": "Nonperturbative analysis of the evolution of cosmological perturbations through a nonsingular bounce",
+      "sha256": "ce6a50ff2daa668438a16751b166d02f38f4df743a7daa1bbf3fadedcb952cbd",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1310.8048",
+      "url": "https://arxiv.org/pdf/1310.8048v1",
+      "version_date": "30 Oct 2013",
+      "title": "A no-boundary proposal for braneworld perturbations",
+      "sha256": "248d8d9d622d5dc349d055a74d625bf093e8c7f782812792d03c9ec7aa7e74fe",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1904.07285",
+      "url": "https://arxiv.org/pdf/1904.07285v1",
+      "version_date": "15 Apr 2019",
+      "title": "Kerr-NUT-de Sitter as an Inhomogeneous Non-Singular Bouncing Cosmology",
+      "sha256": "70939de9d396f592a88387634552a43a40efb6319e03309dae411095e0245554",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2206.13946",
+      "url": "https://arxiv.org/pdf/2206.13946v1",
+      "version_date": "26 Jun 2022",
+      "title": "Covariant Evolution of Gravitoelectromagnetism",
+      "sha256": "973aeb2c9f979421ca89c990998a0d7713bae4f6dc37b0b14ec8ced61d17002d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2211.08133",
+      "url": "https://arxiv.org/pdf/2211.08133v2",
+      "version_date": "4 Dec 2022",
+      "title": "EBWeyl: a Code to Invariantly Characterize Numerical Spacetimes",
+      "sha256": "eb5b50913f1659c0dba9af62f2d3fd379852b4f3b82abacc1a62855a32e4e9d8",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2503.12599",
+      "url": "https://arxiv.org/pdf/2503.12599v3",
+      "version_date": "18 Jun 2026",
+      "title": "Well-posed geometric boundary data in General Relativity, III: Conformal-mean curvature boundary data",
+      "sha256": "3204e5255317e324fdff1f4bf300874b7d490690d87cdf9ce493bd345d890a62",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2507.05826",
+      "url": "https://arxiv.org/pdf/2507.05826v4",
+      "version_date": "31 Dec 2025",
+      "title": "Gravitational radiation at infinity with negative cosmological constant and AdS$_4$ holography",
+      "sha256": "56fbf65635ef67658f56a2210bf64f9bf9d9c8373aa43088e448b535829e1f76",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2507.15567",
+      "url": "https://arxiv.org/pdf/2507.15567v3",
+      "version_date": "30 May 2026",
+      "title": "Well-posed geometric boundary data in General Relativity, II: twisted Dirichlet boundary data",
+      "sha256": "82c2437d5f37d04115bc9bb1934a6bb50053882b6e0f259705e6de4475caf24b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2604.24931",
+      "url": "https://arxiv.org/pdf/2604.24931v1",
+      "version_date": "27 Apr 2026",
+      "title": "Wellposedness of the initial boundary value problem for the conformal field equations",
+      "sha256": "141b419f1175ff9c2d731f6800ee69398f9bc6a665da375845c3e9bb35f2ffc5",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2605.11080",
+      "url": "https://arxiv.org/pdf/2605.11080v2",
+      "version_date": "12 Nov 2026",
+      "title": "Metric Reconstruction for Generic Black-Hole Perturbations",
+      "sha256": "bd2ed97fbe91f8cb7fe01a92a4c4a076b04b3dd4264f143fe7b7ee64fd19a81b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2606.17071",
+      "url": "https://arxiv.org/pdf/2606.17071v1",
+      "version_date": "8 Jun 2026",
+      "title": "Geometric Phase-Space Structure in Cosmological Solutions of Einstein's Field Equations",
+      "sha256": "772896daef768d44ad2b8c44675cf74f8e93fdc459a6ff80f98a83f50543a753",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2608.06383",
+      "url": "https://arxiv.org/pdf/2608.06383v1",
+      "version_date": "8 Jul 2026",
+      "title": "Reliable Weyl Diagnostics for an Inhomogeneous Universe in Numerical Relativity",
+      "sha256": "4613baa3506e21fb3696eb714f7836bd2c21e947ecdf52f6788c8905884f1d31",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2608.22855",
+      "url": "https://arxiv.org/pdf/2608.22855v1",
+      "version_date": "24 Aug 2026",
+      "title": "Bouncing shellworld embedded in charged AdS spacetime",
+      "sha256": "4d75eb6730cf851f46ff4f146b6f40603a51851f2e94ccc49a0fb82bdf1e1362",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2610.40783",
+      "url": "https://arxiv.org/pdf/2610.40783v1",
+      "version_date": "29 Oct 2026",
+      "title": "Umbilic Observatories",
+      "sha256": "783600832405c88a415bfe0575c756d676dfb4746936cc352ecd1246316311ed",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.22970",
+      "url": "https://arxiv.org/pdf/2611.22970v1",
+      "version_date": "17 Nov 2026",
+      "title": "Shell crossing and the dynamical formation of thin shells in the collapse of self-gravitating relativistic dust",
+      "sha256": "ac625eafedd60f23d6f13859fdd234825e234c209b6a6934011e02b6a7fd1399",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.00157",
+      "url": "https://arxiv.org/pdf/2612.00157v1",
+      "version_date": "30 Nov 2026",
+      "title": "Symmetric hyperbolicity for Bondi--Sachs cone--worldtube evolution",
+      "sha256": "cab916afc514e1a568437fe2315493dec21070a3a5c85c0fe12c0286d1faa47d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.09801",
+      "url": "https://arxiv.org/pdf/2612.09801v1",
+      "version_date": "6 Dec 2026",
+      "title": "Linear perturbations of Anti-de Sitter with dissipative boundary conditions",
+      "sha256": "d8cfe5035c2f8e0e1034de64d30ece70f799adf97f1e35a93046f3508b9ae658",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.13345",
+      "url": "https://arxiv.org/pdf/2612.13345v1",
+      "version_date": "8 Dec 2026",
+      "title": "Scalar-Induced Gravitational Waves in Full Numerical Relativity: Diagnostics and Gauge Dependence",
+      "sha256": "1f8a2d3afbaef85ebe54923d2f18708b2f462dba02d054eb1a7feb23b9ede105",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.17068",
+      "url": "https://arxiv.org/pdf/2612.17068v1",
+      "version_date": "10 Dec 2026",
+      "title": "Holography for AdS gravity with conformal boundary conditions",
+      "sha256": "1a3e6dfde90c151c9991512992f17eacf1e4c07c0ee9ba883d90dbaaa446634d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    }
+  ]
+}
