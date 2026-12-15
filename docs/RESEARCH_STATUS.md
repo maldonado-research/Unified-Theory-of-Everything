@@ -272,3 +272,7 @@ For [analytic slice data](../checkpoint_2026_12_15/scalar/THRESHOLD.md) a total 
 ## Gravitational echo of a spherical pulse
 
 A compensated marker perturbation launches a scalar wave. In the linear [dust study](../checkpoint_2026_12_15/return_wave/00_READ_FIRST.md) its first reflection depends on surface density. The next coefficient separates two polarizations. The numerical test follows both vacuum regions, the dust and the rate-100 receiver until the first minimum. The formal [inverse problem](../checkpoint_2026_12_15/return_wave/INVERSION.md) requires data at the donor.
+
+## Finite internal memory
+
+[The oscillator phases](../checkpoint_2026_12_15/memory/00_READ_FIRST.md) distinguish local volume accelerations even when the initial stresses and each stored energy agree. Explicit driven histories obey the oscillator equations and the final scalar equation. Their earlier driving and volume clocks are prescribed. In the separate quiet launch the four linear dust comparisons persist after replacing the exponential law by a finite reservoir. The response to changing the marker count at transfer exit is more sensitive to the choice of reservoir than the central background is.

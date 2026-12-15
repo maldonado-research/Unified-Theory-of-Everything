@@ -1,0 +1,452 @@
+{
+  "scope": "Public version metadata for the exact creator name, with separate ORCID comparison. Only selected material examined beyond metadata. The ten name-only versions remain unattributed. Times delimit the Zenodo requests.",
+  "start_utc": "2026-12-15T03:58:52Z",
+  "end_utc": "2026-12-15T03:59:17Z",
+  "zenodo": {
+    "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=22&sort=mostrecent",
+    "latest": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&page=1&size=22&sort=mostrecent",
+    "page_lengths": [
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      8
+    ],
+    "versions": 184,
+    "orcid": "0009-0009-3937-6527",
+    "orcid_match_count": 174,
+    "name_only_matches": [
+      17872788,
+      17925419,
+      17934374,
+      17968738,
+      18048513,
+      18050020,
+      18050129,
+      18089007,
+      18103077,
+      18157426
+    ],
+    "concepts": 9,
+    "baseline": "https://github.com/maldonado-research/Unified-Theory-of-Everything/blob/abfdadfd485233a4f141e7e3f750da9c6ef0c641/checkpoint_2026_12_15/return_wave/INVENTORY.json",
+    "added": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.25219223",
+        "version": 25219223,
+        "title": "HDblast — Can a single burst heat enough visible matter?"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.25218502",
+        "version": 25218502,
+        "title": "HDblast — How much energy can go to hidden radiation?"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.25217345",
+        "version": 25217345,
+        "title": "Unified Theory of Everything Research Program — A Spherical Pulse and Its First Gravitational Echo"
+      }
+    ],
+    "removed_or_reassigned": [],
+    "concept_inventory": [
+      {
+        "concept": 17088132,
+        "latest_version": 25219223,
+        "title": "HDblast — Can a single burst heat enough visible matter?",
+        "versions": [
+          17968738,
+          18048513,
+          18089007,
+          18157426,
+          18158842,
+          18236838,
+          18341882,
+          18406745,
+          18807647,
+          19499967,
+          19747409,
+          20313949,
+          21367209,
+          21998599,
+          22285737,
+          22287013,
+          22347452,
+          23114217,
+          23225288,
+          23228395,
+          23244754,
+          23294979,
+          23335485,
+          24351089,
+          24351909,
+          24352252,
+          24352632,
+          24353248,
+          24353557,
+          24354293,
+          24354840,
+          24355584,
+          24355836,
+          24356257,
+          24356734,
+          24356875,
+          24357251,
+          24357388,
+          24358059,
+          24360096,
+          24361277,
+          24374531,
+          24375564,
+          24376497,
+          24377289,
+          24378057,
+          24378925,
+          24379598,
+          24380589,
+          24381850,
+          24382645,
+          24383815,
+          24385102,
+          24386416,
+          24387565,
+          24405438,
+          24406309,
+          24407401,
+          24407984,
+          24408924,
+          24409605,
+          24415138,
+          24423944,
+          24424913,
+          24426913,
+          24427724,
+          24429546,
+          24639135,
+          24738907,
+          24740500,
+          24754450,
+          24758091,
+          24761091,
+          24761858,
+          24762630,
+          24770231,
+          24787742,
+          24797763,
+          24816790,
+          24830916,
+          24840988,
+          24842019,
+          24844189,
+          24845501,
+          25040388,
+          25061640,
+          25109597,
+          25110042,
+          25110959,
+          25112620,
+          25113503,
+          25114652,
+          25128437,
+          25130128,
+          25132061,
+          25134675,
+          25135595,
+          25136221,
+          25137494,
+          25138060,
+          25140746,
+          25141685,
+          25142899,
+          25144818,
+          25149814,
+          25150904,
+          25160852,
+          25163479,
+          25165890,
+          25175926,
+          25177468,
+          25180533,
+          25199545,
+          25215372,
+          25216780,
+          25218502,
+          25219223
+        ]
+      },
+      {
+        "concept": 17872787,
+        "latest_version": 25217345,
+        "title": "Unified Theory of Everything Research Program — A Spherical Pulse and Its First Gravitational Echo",
+        "versions": [
+          17872788,
+          17925419,
+          18050020,
+          18165756,
+          18509529,
+          20241403,
+          22319172,
+          25113144,
+          25113578,
+          25114856,
+          25115404,
+          25128071,
+          25135184,
+          25135889,
+          25163715,
+          25165992,
+          25215354,
+          25216000,
+          25216929,
+          25217345
+        ]
+      },
+      {
+        "concept": 23068055,
+        "latest_version": 25217994,
+        "title": "Mutation by Natural Dominance — Does matching seed origin still help in a different field block?",
+        "versions": [
+          23068056,
+          23075312,
+          23113326,
+          23219776,
+          23970140,
+          24356344,
+          24356808,
+          24377555,
+          24377898,
+          24378187,
+          24379400,
+          24382132,
+          24409045,
+          24427132,
+          24427842,
+          24429958,
+          25115096,
+          25135424,
+          25135974,
+          25163958,
+          25215980,
+          25217994
+        ]
+      },
+      {
+        "concept": 22922927,
+        "latest_version": 23111008,
+        "title": "HDBLAST: Scalar Junction Consistency and a Corrected Static de Sitter Branch",
+        "versions": [
+          22922928,
+          23111008
+        ]
+      },
+      {
+        "concept": 17335714,
+        "latest_version": 22398093,
+        "title": "Theory of Mutation by Natural Dominance (TMD) — v2.6.5: portable campaign execution and stricter result acceptance",
+        "versions": [
+          17934374,
+          18133653,
+          18166188,
+          18501085,
+          20186340,
+          22398093
+        ]
+      },
+      {
+        "concept": 18193771,
+        "latest_version": 22400470,
+        "title": "AntiMatter: Wilson-Line and Cosmology Audit - Efficiency-Dependent Energy Bounds and Reproducibility (v1.23.1)",
+        "versions": [
+          18193772,
+          18489895,
+          20186901,
+          22400470
+        ]
+      },
+      {
+        "concept": 18135951,
+        "latest_version": 22399940,
+        "title": "DMDE Triplepoint + CosmoGate: Five-Channel Weak-Rate Closure and Frozen-Pair Differential-Response Design (v0.9.20)",
+        "versions": [
+          18135952,
+          18165708,
+          18613652,
+          20187862,
+          22399940
+        ]
+      },
+      {
+        "concept": 18050128,
+        "latest_version": 22400638,
+        "title": "Quantized Horizon Response (HRF): Composite-Alternative Separation and Fixed-Conditioning GW250114 Replay - v5.3",
+        "versions": [
+          18050129,
+          18103077,
+          18166094,
+          18806067,
+          20192925,
+          22400638
+        ]
+      },
+      {
+        "concept": 17726159,
+        "latest_version": 20218030,
+        "title": "Einstein Audit for Faster-Than-Light Hidden Sectors (FTL-only): A2 Strict Protocol Freeze and Provider-Return Gate",
+        "versions": [
+          18499411,
+          20218030
+        ]
+      }
+    ]
+  },
+  "websites": {
+    "HDblast": {
+      "url": "https://maldonado-research.github.io/HDblast/",
+      "utc": "2026-12-15T04:01:26Z",
+      "sha256": "82e3d4e063bd9091a8460f23ff51216c6f8a350a096479700a5c9c4f6063e121",
+      "headings": [
+        "The idea",
+        "Earlier findings (through 7 Oct 2026)",
+        "What comes next",
+        "Explore the research"
+      ],
+      "featured_study": "Can a single burst heat enough visible matter?"
+    },
+    "projects/unified-theory-of-everything": {
+      "url": "https://maldonado-research.github.io/projects/unified-theory-of-everything/",
+      "utc": "2026-12-15T04:01:27Z",
+      "sha256": "067aa97d0571b3600c909385d169446caf49f17ee4d1d7f9ad82b2f4b11d1b46",
+      "headings": [
+        "Research status",
+        "What comes back from the falling shell?",
+        "Can a uniform pulse leave a pattern?",
+        "Can one region contract as the shell expands?"
+      ]
+    }
+  },
+  "github_scope": "Main branches sampled on 15 December 2026 UTC. Prior commits refer to the preceding return study. File identifiers identify source versions consulted. The new work applies selected ideas to a different shell model.",
+  "github": {
+    "HDblast": {
+      "branch": "main",
+      "commit": "fcc3c69780783831985c298924ee676dbf771a44",
+      "baseline": "dbba9a9392cf97058ac38eede7bf6782a3373023",
+      "comparison": "ahead",
+      "new_commits": 4,
+      "url": "https://github.com/maldonado-research/HDblast/tree/fcc3c69780783831985c298924ee676dbf771a44",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "a0440015189fdcb8b8ed9d89cf4fcaed16657825"
+        },
+        {
+          "path": "research/HDBLAST_BRANCHING_20261215/perturbations.md",
+          "git_blob_sha1": "3492cd374d59e326c6a4e053815097c4b550ff9a"
+        },
+        {
+          "path": "research/HDBLAST_BRANCHING_20261215/branching.md",
+          "git_blob_sha1": "63c16d51975f5e9102a1ca1d06cc17c8b706d5f1"
+        },
+        {
+          "path": "research/HDBLAST_CROSSING_20261215/README.md",
+          "git_blob_sha1": "cdc5e0f0f79b68ee0addb5a3e6ea979b1bf57ccc"
+        },
+        {
+          "path": "research/HDBLAST_CROSSING_20261215/bound.md",
+          "git_blob_sha1": "c2cd93d926dd44f2d24da2c2a8f2cc6ff257c1ba"
+        },
+        {
+          "path": "research/HDBLAST_CROSSING_20261215/kinetic.md",
+          "git_blob_sha1": "1c92c194fb65a222f98008a55b5a95a5c16a0d6c"
+        },
+        {
+          "path": "research/HDBLAST_THERMAL_BATH_20261215/oscillator.md",
+          "git_blob_sha1": "80043df40d8097b60709f4b2f53859fc83b96a90"
+        }
+      ]
+    },
+    "AntiMatter": {
+      "branch": "main",
+      "commit": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "baseline": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "comparison": "identical",
+      "new_commits": 0,
+      "url": "https://github.com/maldonado-research/AntiMatter/tree/69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "3354272d6ed0fbcdaa0a6cf2c68d0d312b2aaaa5"
+        }
+      ]
+    },
+    "dmde-research": {
+      "branch": "main",
+      "commit": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "baseline": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "comparison": "identical",
+      "new_commits": 0,
+      "url": "https://github.com/maldonado-research/dmde-research/tree/34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "cee2209bd0de762ffcf5d0598455c9c9ff8b0aef"
+        }
+      ]
+    },
+    "black-holes-hrf": {
+      "branch": "main",
+      "commit": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "baseline": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "comparison": "identical",
+      "new_commits": 0,
+      "url": "https://github.com/maldonado-research/black-holes-hrf/tree/5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "486ad1dee022b8f3739a387e7557937cf2ffe3b8"
+        }
+      ]
+    },
+    "faster-than-light": {
+      "branch": "main",
+      "commit": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "baseline": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "comparison": "identical",
+      "new_commits": 0,
+      "url": "https://github.com/maldonado-research/faster-than-light/tree/65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "120646fae5ef915fa135e2aa8926795bd4ecae90"
+        }
+      ]
+    },
+    "Unified-Theory-of-Everything": {
+      "branch": "main",
+      "commit": "abfdadfd485233a4f141e7e3f750da9c6ef0c641",
+      "baseline": "81423cf257a95b460492918f080e714d24834f3d",
+      "comparison": "ahead",
+      "new_commits": 2,
+      "url": "https://github.com/maldonado-research/Unified-Theory-of-Everything/tree/abfdadfd485233a4f141e7e3f750da9c6ef0c641",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "a384f520844089830c671d9decd0d50152c175a1"
+        }
+      ]
+    },
+    "Millennium-Prize-Problems": {
+      "branch": "main",
+      "commit": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+      "comparison": "no prior SHA",
+      "url": "https://github.com/maldonado-research/Millennium-Prize-Problems/tree/ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "e1a4cfbc7f6d697e215feba76782725812c6fd34"
+        }
+      ]
+    }
+  }
+}

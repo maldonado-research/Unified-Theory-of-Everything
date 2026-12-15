@@ -112,3 +112,7 @@ The [local scalar evolution](../checkpoint_2026_12_15/scalar/MASTER.md) resolves
 ## Replacing the exponential response
 
 Carry the [same marker data](../checkpoint_2026_12_15/return_wave/NUMERICS.md) through the coupled return with the finite oscillator reservoir. Compare the change of each output against a matched vacuum control and its discretization error. Account for any independent donor perturbations. Separately test how much information about the local kernel can be recovered from receiver traces with known propagation. A finite local reversal requires a nonlinear evolution or a quantitative remainder bound.
+
+## Testing which states a free launch can reach
+
+The [finite comparison](../checkpoint_2026_12_15/memory/SOLVER.md) treats four degrees, one central spectrum and a quiet donor perturbation. Next test whether the free shell can develop enough scalar curvature of the spatial profile and the required force at the same event. Track the density gradient and lapse along with the oscillator phases. A controlled nonlinear continuation from the incoming data, or an exclusion bound on these joint quantities, would distinguish the possibilities. In parallel, test the [leading cutoff correction](../checkpoint_2026_12_15/memory/INERTIA.md) with simultaneous time refinement and independent donor inputs.
