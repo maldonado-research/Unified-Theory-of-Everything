@@ -263,67 +263,83 @@ For checks 86–115 the runner writes a fresh JSON file and compares its full co
 213. Unforced scalar variation with fixed total energy density.
 214. Coalescence of local turns near homogeneous data.
 
+215. Equal-clock wave reconstruction and characteristic identities.
+216. Causal orders for vacuum scattering and the dust return.
+217. Trigger saturation and the sign of the rate after saturation.
+218. Incident regularity and approximation bounds.
+219. Mass matching and the homogeneous work bound.
+220. Energy adjustment preserving three oscillator moments.
+221. Waiting interval for matching the original cutoff stores.
+222. Sufficient conditions for a turn along a material trajectory.
+223. Force and density restrictions at a local turn.
+224. Angular averages, a frequency cutoff and pointwise signs.
+225. Tidal gradients and equal algebraic curvature data.
+
 The full mode also includes the following numerical comparisons.
 
-215. Nonlinear angular Taylor evolution and scale of the interval.
-216. Independent direct oscillator and conserved momentum evolution.
-217. Evolution after a prescribed preparation with nonzero energy.
-218. Uniform marker change by independent rotating coordinates.
-219. Finite memory and exponential controls at degree 2.
-220. Finite memory and exponential controls at degree 12.
-221. Finite memory and exponential controls at degree 20.
-222. Finite memory and exponential controls at degree 48.
-223. Paired uniform perturbations and causal timing.
-224. Vacuum continuation of the marker perturbation.
-225. Moving donor and material response through the first turn.
-226. Coupled scalar gravity and material evolution on a null triangle.
-227. Moving shell clocks and causal paths.
-228. Ray compression and packet energy transfer.
-229. Exponential reservoir at two resolutions.
-230. Independent conformal time reservoir evolution.
-231. One oscillator and later extrema.
-232. Canonical pair and independent energy return.
-233. Spectral mean and vacuum variance.
-234. Delayed exchange and retuning with LSODA.
-235. Physical response without assigned tracker energy.
-236. Radau with positive mismatch energy.
-237. Matched first events and turn times.
-238. Sensor lag from first light.
-239. Comoving replay of the sensor split.
-240. Local release at two resolutions and delayed controls.
-241. Independent comoving Radau trajectories and long expansion.
-242. Static barriers and matched displacement tests.
-243. Curvature and magnetic amplitude at cutoff.
-244. Capped receiver and finite release at two resolutions.
-245. Independent Radau comparison and thermal swaps.
-246. Local thermal contact and duration scaling.
-247. Thermal transitions in the coupling cap.
-248. Two shared templates and shifted pulses on the wall clock.
-249. One or both amplitudes released on a fixed schedule.
-250. Donor-clock capture and staged release.
-251. Long expansion in logarithmic radius and constraint comparison.
-252. Driven physical-energy calculation at two resolutions.
-253. Separate comoving Radau comparison and first-light scaling.
-254. Incoming amplitude sign on the launch interval and pulse overlap.
-255. Forty-eight time-dependent compression tests.
-256. Complex-step derivatives and the first correction to attenuation.
-257. Seventeen immediate transfers and 84 later preparations.
-258. Independent energy and sound-speed checks on the finite-response backgrounds.
-259. Seventeen heat-carrier trajectories and the sign of the transverse coefficient.
-260. Independent integration of the two reference pulses with two heat laws.
-261. Twelve matched intervals through the first reflected launch pulse.
-262. Separate donor-time calculation of the same twelve intervals.
-263. First echo and fourteen signed input histories.
-264. Independent reservoir energy and displacement calculation.
-265. Seventeen source mixtures, two archived controls and four late states with a conformal echo test.
+226. Reconstruction and forward tests with 16,384 oscillators.
+227. One-sided derivatives of the inverse wave at saturation.
+228. Cubic return of the rate at three angular degrees.
+229. Smooth trigger and the limiting third derivative of the profile.
+230. Nonlinear angular Taylor evolution and scale of the interval.
+231. Independent direct oscillator and conserved momentum evolution.
+232. Evolution after a prescribed preparation with nonzero energy.
+233. Uniform marker change by independent rotating coordinates.
+234. Finite memory and exponential controls at degree 2.
+235. Finite memory and exponential controls at degree 12.
+236. Finite memory and exponential controls at degree 20.
+237. Finite memory and exponential controls at degree 48.
+238. Paired uniform perturbations and causal timing.
+239. Vacuum continuation of the marker perturbation.
+240. Moving donor and material response through the first turn.
+241. Coupled scalar gravity and material evolution on a null triangle.
+242. Moving shell clocks and causal paths.
+243. Ray compression and packet energy transfer.
+244. Exponential reservoir at two resolutions.
+245. Independent conformal time reservoir evolution.
+246. One oscillator and later extrema.
+247. Canonical pair and independent energy return.
+248. Spectral mean and vacuum variance.
+249. Delayed exchange and retuning with LSODA.
+250. Physical response without assigned tracker energy.
+251. Radau with positive mismatch energy.
+252. Matched first events and turn times.
+253. Sensor lag from first light.
+254. Comoving replay of the sensor split.
+255. Local release at two resolutions and delayed controls.
+256. Independent comoving Radau trajectories and long expansion.
+257. Static barriers and matched displacement tests.
+258. Curvature and magnetic amplitude at cutoff.
+259. Capped receiver and finite release at two resolutions.
+260. Independent Radau comparison and thermal swaps.
+261. Local thermal contact and duration scaling.
+262. Thermal transitions in the coupling cap.
+263. Two shared templates and shifted pulses on the wall clock.
+264. One or both amplitudes released on a fixed schedule.
+265. Donor-clock capture and staged release.
+266. Long expansion in logarithmic radius and constraint comparison.
+267. Driven physical-energy calculation at two resolutions.
+268. Separate comoving Radau comparison and first-light scaling.
+269. Incoming amplitude sign on the launch interval and pulse overlap.
+270. Forty-eight time-dependent compression tests.
+271. Complex-step derivatives and the first correction to attenuation.
+272. Seventeen immediate transfers and 84 later preparations.
+273. Independent energy and sound-speed checks on the finite-response backgrounds.
+274. Seventeen heat-carrier trajectories and the sign of the transverse coefficient.
+275. Independent integration of the two reference pulses with two heat laws.
+276. Twelve matched intervals through the first reflected launch pulse.
+277. Separate donor-time calculation of the same twelve intervals.
+278. First echo and fourteen signed input histories.
+279. Independent reservoir energy and displacement calculation.
+280. Seventeen source mixtures, two archived controls and four late states with a conformal echo test.
 
-266. Six pulse cases with midpoint refinement and DOP853 comparison.
-267. A separate Hadamard-rotated Radau review, sign and zero-momentum controls, and weak-pulse comparison.
-268. [GitHub supplement](../checkpoint_2026_12_12/compression/TRANSFER.md) on matching pressure and scalar force across 23 transfer states. The two background solvers use separate coordinates.
+281. Six pulse cases with midpoint refinement and DOP853 comparison.
+282. A separate Hadamard-rotated Radau review, sign and zero-momentum controls, and weak-pulse comparison.
+283. [GitHub supplement](../checkpoint_2026_12_12/compression/TRANSFER.md) on matching pressure and scalar force across 23 transfer states. The two background solvers use separate coordinates.
 
 The baseline input-manifest check is an additional stage. The wrapper reports each stage and exits nonzero on any failure. Temporary outputs are not written over shipped receipts.
 
-Counting the root payload check gives 216 quick stages and 270 full stages. The finite memory edition had 254 full stages. The pulse and echo edition had 238 full stages. The local bounce edition had 218 full stages. The net return edition had 209 full stages. The tensor wave edition had 207 full stages. The oscillator edition had 198 full stages. The finite response edition had 187 full stages. The autonomous transfer edition had 175 full stages. The coherent capture edition had 165 full stages. The previous driven shell edition had 145 full stages. The previous GitHub transfer supplement had 138 full stages. The archived compression edition has 137 full stages. `verification/PUBLICATION_REPLAY.json` preserves the earlier September replay; `verification/OPERATOR_REPLAY_LINUX.json` records the October 1 edition. The root and numerical checkpoint commands must run without `-O`. The scientific derivations and limits are documented in `checkpoint_2026_10_01/`, `checkpoint_2026_10_15/` and `checkpoint_2026_10_16/`; case counts are implementation controls, not proof by sampling or proof of a complete operator basis. The two-B implementations also exhaust the 256 coefficients of their declared degree-one local momentum polynomial, bilinear in polarizations; this completeness statement relies on the proved UV degree bound.
+Counting the root payload check gives 227 quick stages and 285 full stages. The local contraction edition had 270 full stages. The finite memory edition had 254 full stages. The pulse and echo edition had 238 full stages. The local bounce edition had 218 full stages. The net return edition had 209 full stages. The tensor wave edition had 207 full stages. The oscillator edition had 198 full stages. The finite response edition had 187 full stages. The autonomous transfer edition had 175 full stages. The coherent capture edition had 165 full stages. The previous driven shell edition had 145 full stages. The previous GitHub transfer supplement had 138 full stages. The archived compression edition has 137 full stages. `verification/PUBLICATION_REPLAY.json` preserves the earlier September replay; `verification/OPERATOR_REPLAY_LINUX.json` records the October 1 edition. The root and numerical checkpoint commands must run without `-O`. The scientific derivations and limits are documented in `checkpoint_2026_10_01/`, `checkpoint_2026_10_15/` and `checkpoint_2026_10_16/`; case counts are implementation controls, not proof by sampling or proof of a complete operator basis. The two-B implementations also exhaust the 256 coefficients of their declared degree-one local momentum polynomial, bilinear in polarizations; this completeness statement relies on the proved UV degree bound.
 
 An additional independent symbolic review is reproducible in the root pinned environment with `python -B checkpoint_2026_10_01/independent_clifford_checks.py`. Its four exact control groups include a noncommuting gauge connection and a physical-polarization trace. This optional review uses pinned SymPy/mpmath and is separate from the default replay. The same SymPy/mpmath pins are now root requirements because the selected source-packet stage requires them; the historical review requirements file remains unchanged.
 
@@ -449,3 +465,11 @@ The [254-stage record](../verification/MEMORY_REPLAY_LINUX.json) combines the ro
 ## Local contraction and the radiation label correction
 
 The [270-stage record](../verification/REACH_REPLAY_LINUX.json) covers the root manifest, 253 inherited subprocesses rerun on a Git archive in four groups and 16 [new stages](../checkpoint_2026_12_15/reach/00_READ_FIRST.md) in four groups on temporary copies. All earlier baseline and checkpoint files were compared byte for byte except the corrected [preparation note](../checkpoint_2026_12_15/memory/TRANSLATION.md). No inherited computational inputs or scripts changed. The new checks include a direct reconstruction of the intended energy density. For sequential reproduction run `python -B verify.py --full` at the root with the pinned dependencies. These checks cover selected algebra, inequalities, numerical comparisons and file integrity. They do not certify every argument or demonstrate empirical validity.
+
+## Incoming gravitational waves and benchmark provenance
+
+The [285-stage record](../verification/CAUSAL_REPLAY_LINUX.json) covers the root payload manifest, 269 inherited subprocesses and 15 [new stages](../checkpoint_2026_12_15/causal/00_READ_FIRST.md). The publication replay groups subprocesses on temporary copies and reassembles them in runner order. The inherited inputs come from a Git archive of the previous main revision. All earlier baseline and checkpoint files were compared byte for byte to those in this edition. The new checks use temporary copies of the final payload. For sequential reproduction run `python -B verify.py --full --output /tmp/toe-replay.json` with the pinned dependencies, then `python -B verification/check_pair.py /tmp/toe-replay.json`. The second command checks the pulse benchmark and its independent Radau comparison. The release also includes checksums for the files outside the manifest, excluding the checksum list itself.
+
+**Correction to the publication records for Editions 31 through 39.** The grouped replays ran both fermion pulse programs. The independent Radau step used the shipped benchmark on a separate copy. The embedded benchmark in those records identifies NumPy 2.5.3, while the replay environments identify NumPy 2.3.5. Those records therefore cannot document a comparison to the fresh benchmark from the same run. This concerns the archived comparison and leaves the later shell derivations unchanged. The standard sequential command already runs the two programs together.
+
+For this record the benchmark and Radau stages share one temporary tree in that order. We checked the software versions, the SHA-256 of the regenerated benchmark against the input hash reported by Radau, and the Radau output against the embedded review. The older records are preserved. Passing tests check the stated cases, algebra and numerical convergence. They cannot certify every proof or establish empirical validity.

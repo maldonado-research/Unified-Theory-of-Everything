@@ -280,3 +280,7 @@ A compensated marker perturbation launches a scalar wave. In the linear [dust st
 ## Local contraction during a short expansion
 
 In [new analytic families](../checkpoint_2026_12_15/reach/00_READ_FIRST.md) with chosen gravitational data, local and overall motion can separate even when the whole shell starts contracting. The construction uses the branch after the shoulder. It supplies no proof that the original pulse reaches this regime. The [corrected radiation label](../checkpoint_2026_12_15/reach/LABELS.md) in the earlier prescribed example is already outside the original loading range. A separate prepared record preserves several early derivatives without assuming that the oscillator energy has returned to zero.
+
+## Can the gravitational input be inferred?
+
+The [incoming wave calculation](../checkpoint_2026_12_15/causal/00_READ_FIRST.md) recovers a scalar characteristic profile on an early vacuum triangle from a prescribed local expansion contrast. Smooth cancellation fails at saturation for the specified trigger. The inverse requires material data and a time derivative of the rate. One cannot infer the full gravitational environment from a few local observations.

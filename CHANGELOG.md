@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2026.12.15-candidate.40 — Incoming gravitational waves and local expansion
+
+- [Reconstructed an incoming profile](checkpoint_2026_12_15/causal/INVERSE.md) from equal-clock expansion in the linear scalar model. Identified the obstruction to smooth cancellation across the specified trigger and checked the cubic return in forward evolution. Compared a smoothed trigger and quantified the growth of the required third derivative as its transition narrows.
+- Found the mass mismatch in the earlier local example and a retuned family. Derived separate bounds for homogeneous and spatially varying paths. Tested limits of finite angular observations and curvature scalars.
+- [Corrected the replay procedure](docs/VERIFICATION.md#incoming-gravitational-waves-and-benchmark-provenance) for the inherited fermion pulse benchmark and its Radau comparison. Both run on the same temporary copy. Added a file digest and software consistency check. Earlier releases remain available.
+
 ## TOE-GitHub-2026.12.15-candidate.39 — Local contraction during overall expansion
 
 - [Corrected the radiation label](checkpoint_2026_12_15/reach/LABELS.md) in the [two prescribed pulses](checkpoint_2026_12_15/memory/TRANSLATION.md). The previous formula left out the comoving oscillator energy of the reference state. The intended energy density and opposite local signs are recovered with the corrected label. The archived Edition 38 is unchanged.
