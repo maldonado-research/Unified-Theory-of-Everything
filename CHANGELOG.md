@@ -1,5 +1,9 @@
 # Change log
 
+## TOE-GitHub-2026.12.15-candidate.36 — When a shell bounces but a region contracts
+
+The [scalar study](checkpoint_2026_12_15/scalar/00_READ_FIRST.md) bounds the local reversal threshold at a total volume minimum. A time shift removes the singular variables from a coupled wave and matter evolution. Three perturbation types cross the turn at three angular degrees in the exponential comparison. Nine new checks bring the full count to 218.
+
 ## TOE-GitHub-2026.12.14-candidate.35 — Net energy return without a common oscillator period
 
 The [net work estimate](checkpoint_2026_12_14/net/00_READ_FIRST.md) counts both absorption and return. A backward inequality proves a positive balance on a fixed interval. The [spectrum extension](checkpoint_2026_12_14/net/SPECTRA.md) allows groups with incommensurate return times and small independent shifts. Two new checks bring the full count to 209.

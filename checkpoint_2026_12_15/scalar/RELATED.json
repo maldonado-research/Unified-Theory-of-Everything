@@ -1,0 +1,145 @@
+{
+  "scope": "Public main-branch heads checked with GitHub on 15 December 2026 UTC. File identifiers mark selected sources consulted. The comparison uses their documented methods without repeating those projects’ numerical runs.",
+  "prior_inventory": "../../checkpoint_2026_12_14/tensor/RELATED.json",
+  "website": {
+    "url": "https://maldonado-research.github.io/HDblast/",
+    "retrieved_utc": "2026-12-15",
+    "heading": "Can the pulse explain primordial fluctuations?",
+    "report": "https://doi.org/10.5281/zenodo.25215372"
+  },
+  "repositories": {
+    "HDblast": {
+      "commit": "0e43eeb706d1e035612faff623dc52ddd73b826b",
+      "url": "https://github.com/maldonado-research/HDblast/tree/0e43eeb706d1e035612faff623dc52ddd73b826b",
+      "prior_commit": "5ed7cf793c06fdb22229beb7e59499dfdc96c535",
+      "comparison": "ahead",
+      "new_commits": 3,
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "0f41cd4106c6f0dac2be52722754326ad597017f",
+          "range_requested": [
+            1,
+            60
+          ]
+        },
+        {
+          "path": "research/HDBLAST_SCALAR_POWER_20261214/README.md",
+          "git_blob_sha1": "5772ff500786a2c6f347a35f95ff6504b487800a"
+        },
+        {
+          "path": "research/HDBLAST_SCALAR_POWER_20261214/method.md",
+          "git_blob_sha1": "1a35ef50b6560cd032809d223f5d7b5259aa4a93"
+        },
+        {
+          "path": "research/HDBLAST_SCALAR_POWER_20261214/newton.md",
+          "git_blob_sha1": "74024d1e8f524474312482629f21cb3697a51859"
+        },
+        {
+          "path": "research/HDBLAST_SCALAR_POWER_20261214/surfaces.md",
+          "git_blob_sha1": "63b009b89ee3c62d208b54f47c2eed581f187b89"
+        },
+        {
+          "path": "research/HDBLAST_SCALAR_POWER_20261214/seedcost.md",
+          "git_blob_sha1": "6c70d776866a4847ed9abac53858fdb9cc29b10c"
+        },
+        {
+          "path": "research/HDBLAST_SCALAR_POWER_20261214/drag.md",
+          "git_blob_sha1": "7577689c049e1cb5ec5ace5bf9f09955f0a5a644"
+        },
+        {
+          "path": "research/HDBLAST_SCALAR_POWER_20261214/joint.md",
+          "git_blob_sha1": "3c513f8d9d6f4fca65e70215d02d6a278774b450"
+        },
+        {
+          "path": "research/HDBLAST_SCALAR_POWER_20261214/stretch.md",
+          "git_blob_sha1": "446335ceed40303a15ad4c2c97415d5908cc1153"
+        },
+        {
+          "path": "research/HDBLAST_SCALAR_POWER_20261214/flat.py",
+          "git_blob_sha1": "ac98ba0ee4b452856be533b0c523f6f73e9d5c53"
+        },
+        {
+          "path": "research/HDBLAST_SCALAR_POWER_20261214/newton.py",
+          "git_blob_sha1": "45bdc1a42da595913955a3b371eeec8fe072b09b"
+        }
+      ]
+    },
+    "AntiMatter": {
+      "commit": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "url": "https://github.com/maldonado-research/AntiMatter/tree/69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "prior_commit": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "comparison": "identical",
+      "new_commits": 0,
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "3354272d6ed0fbcdaa0a6cf2c68d0d312b2aaaa5",
+          "range_requested": [
+            1,
+            60
+          ]
+        }
+      ]
+    },
+    "dmde-research": {
+      "commit": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "url": "https://github.com/maldonado-research/dmde-research/tree/34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "prior_commit": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "comparison": "identical",
+      "new_commits": 0,
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "cee2209bd0de762ffcf5d0598455c9c9ff8b0aef",
+          "range_requested": [
+            1,
+            60
+          ]
+        }
+      ]
+    },
+    "black-holes-hrf": {
+      "commit": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "url": "https://github.com/maldonado-research/black-holes-hrf/tree/5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "prior_commit": "e5961d73871c9f17437cc6cc73b5a78dfea0d7c1",
+      "comparison": "ahead",
+      "new_commits": 1,
+      "files": [
+        {
+          "path": "research/exterior/README.md",
+          "git_blob_sha1": "c2926689861b6a8c646216349a4d70dc52dec44f",
+          "range_requested": [
+            1,
+            60
+          ]
+        },
+        {
+          "path": "research/exterior/METHOD.md",
+          "git_blob_sha1": "01d1055e251df34c46614a5797395482799f5208"
+        },
+        {
+          "path": "research/exterior/BOUND.md",
+          "git_blob_sha1": "6603d0ecfe248c52ba1cae665fc0871aeca40ce7"
+        }
+      ]
+    },
+    "faster-than-light": {
+      "commit": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "url": "https://github.com/maldonado-research/faster-than-light/tree/65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "prior_commit": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "comparison": "identical",
+      "new_commits": 0,
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "120646fae5ef915fa135e2aa8926795bd4ecae90",
+          "range_requested": [
+            1,
+            60
+          ]
+        }
+      ]
+    }
+  }
+}

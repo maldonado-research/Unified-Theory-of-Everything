@@ -264,3 +264,7 @@ The [two-shell study](../checkpoint_2026_12_14/tensor/00_READ_FIRST.md) matches 
 ## Net work during the first return
 
 The [work bound](../checkpoint_2026_12_14/net/NET.md) proves positive net energy transfer to the scalar during conformal times 5.9 to 6.056 in the specified model. [Mixtures of finite spectra](../checkpoint_2026_12_14/net/SPECTRA.md) show that exact periodicity is unnecessary. The existence of such spectra in any physical material remains open.
+
+## Scalar gravity and local expansion
+
+For [analytic slice data](../checkpoint_2026_12_15/scalar/THRESHOLD.md) a total volume minimum need not be a minimum everywhere. The [master wave system](../checkpoint_2026_12_15/scalar/MASTER.md) evolves perturbations through zero expansion on a vacuum triangle with specified gravitational data. Global stability from the incoming pulse remains open.
