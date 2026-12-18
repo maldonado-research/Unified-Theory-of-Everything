@@ -140,3 +140,7 @@ Use the [changed stress](../checkpoint_2026_12_18/synchronization/DESIGN.md) and
 ## Propagate an angular signal through its own support
 
 Use [both radial profiles](../checkpoint_2026_12_18/budget/COST.md) with a specified matter response. First test the vacuum-collar potential derivative and changed dust jump against direct perturbation. Then compute the mixed mass and angular correction with conserved perturbed matter. Use a spherical control at identical mass and a fixed exterior trajectory. Separate the ray shift from scattering, second-order wave energy and material motion. Test if a common preparation history can survive these corrections without fitting the received signal.
+
+## Test the scalar response of matter
+
+[Two materials](../checkpoint_2026_12_18/medium/SCALAR.md) give the same tensor waveform but different local curvature under compression. First establish a material law with controlled behavior at the vacuum edge. Set common constrained scalar data and solve the coupled Einstein and matter equations to the moving dust and receiver. Compare the expansion at equal proper times. Test conservation, constraints and convergence with and without density, independently of the chosen timing correction. A competing calculation with collisionless matter must evolve the distribution and its memory.
