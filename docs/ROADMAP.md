@@ -132,3 +132,7 @@ Use the [kinetic restrictions](../checkpoint_2026_12_15/incident/KINETIC.md) to 
 ## Predict a preparation from limited initial information
 
 Use the [timing response](../checkpoint_2026_12_18/emitter/TIMING.md) to test an independently specified preparation law. Evolve a finite spectrum with its gravitational constraints and precursors through both boundaries. Compute the order at which wave energy and oscillator feedback enter together. Compare that energy with the allowed change in donor mass and test whether finite preparation errors spoil the cancellation.
+
+## Test preparation against the available mass
+
+Use the [changed stress](../checkpoint_2026_12_18/synchronization/DESIGN.md) and a specified smooth continuation over the whole source to compute the finite-duration support budget. Solve for the allowed marker amplitude with fixed donor mass constraints and include the first change to propagation from that support. Compare with the required alignment precision and the second-order wave energy. Seek an earlier causal dynamics for the angular seed and clocks that fixes their distribution before the response is known.

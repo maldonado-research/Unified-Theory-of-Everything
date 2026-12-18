@@ -292,3 +292,7 @@ The [source analysis](../checkpoint_2026_12_15/incident/00_READ_FIRST.md) gives 
 ## What can prearranged clocks accomplish?
 
 The [internal clock model](../checkpoint_2026_12_18/emitter/00_READ_FIRST.md) realizes smooth conserved stresses with an explicit action on the fixed core. It requires a changed mass budget, internal phases and specialized material near the edge for a uniform linear estimate. The chosen waveform is encoded in initial data. No independent mechanism has selected it.
+
+## What can a shared trigger predict?
+
+A [local material calculation](../checkpoint_2026_12_18/synchronization/00_READ_FIRST.md) supplies approximate initial data across angular degrees from activation information. Forward propagation gives a small, nonzero early expansion contrast in the aligned benchmark. Shifting the launch exposes sensitivity to the synchronization assumption. The [source comparison](../checkpoint_2026_12_18/synchronization/DESIGN.md) shows that the required stress can depend strongly on the preparation. A [mass test](../checkpoint_2026_12_18/synchronization/MASS.md) finds a high cost even in the improved example.

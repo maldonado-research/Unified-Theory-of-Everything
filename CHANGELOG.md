@@ -1,5 +1,12 @@
 # Change log
 
+## TOE-GitHub-2026.12.18-candidate.43 — Shared trigger and wave preparation
+
+- [Predicted initial wave data](checkpoint_2026_12_18/synchronization/PREDICTION.md) from an activation state, shared gate, common angular seed and timing. Tested finite widths, numerical convergence and radial offsets by forward evolution.
+- Derived a short-duration expansion and cancellation of two apparent angular denominators. Compared a common seed with learning the marker pattern from limited angular data.
+- Constructed a nonlinear finite clock readout and compared conserved source designs for identical final master data. Derived a narrow pulse lower bound within the stated gauge family and a finite mass test for spherical support.
+- Tested classical and quantum timing limits in separate models, compared radial containment with HDblast, and updated the literature and project inventory.
+
 ## TOE-GitHub-2026.12.18-candidate.42 — Internal clocks and gravitational waves
 
 - [Derived a free particle obstruction](checkpoint_2026_12_18/emitter/BALLISTIC.md) for the entire stress after a spherical interval, with sharp finite snapshot counts for two moments.

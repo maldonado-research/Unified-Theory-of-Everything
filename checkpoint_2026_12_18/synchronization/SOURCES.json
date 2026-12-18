@@ -1,0 +1,1826 @@
+{
+  "date_utc": "2026-12-18",
+  "index": "Firecrawl research_search_papers",
+  "scope": "Targeted searches on shared causes, classical and quantum clocks, phase estimation, nonlinear oscillator dynamics, gravitational preparation, detection, retardation and wave control. Dates are index filters and can refer to revisions. Primary identifiers can overlap across indexes. All versioned arXiv PDFs listed were retrieved directly and hashed. Only specific passages in the cited subset are used for the comparison. INSPIRE records are metadata checks via https://inspirehep.net/api/arxiv/{id}. An empty DOI list records only that no DOI appeared in that response.",
+  "counts": {
+    "searches": 57,
+    "date_filtered": 10,
+    "ranked_hits": 714,
+    "distinct_primary_ids": 620,
+    "versioned_pdfs": 63,
+    "reused_pdf_files": 0,
+    "cited_in_comparison": 33
+  },
+  "queries": [
+    {
+      "query": "quantum clock synchronization prior shared phase reference standing ambiguity Jozsa Preskill",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1709.08423",
+        "pmcid:PMC9205941",
+        "arxiv:2510.16895",
+        "pmid:10970670",
+        "arxiv:1708.06050",
+        "arxiv:quant-ph/0610030",
+        "arxiv:2212.10820",
+        "arxiv:quant-ph/0010097",
+        "arxiv:1411.3186",
+        "arxiv:quant-ph/0007030",
+        "arxiv:1602.06371",
+        "pmid:30702692"
+      ]
+    },
+    {
+      "query": "quantum reference frames unspeakable phase clock synchronization resource asymmetry timing communication",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:quant-ph/0610030",
+        "arxiv:1806.06107",
+        "arxiv:1008.0967",
+        "arxiv:2007.15592",
+        "arxiv:0711.0043",
+        "pmid:36608209",
+        "arxiv:1709.08423",
+        "arxiv:2009.10218",
+        "arxiv:1812.08214",
+        "arxiv:1104.1144",
+        "pmcid:PMC9205941",
+        "pmcid:PMC4958996"
+      ]
+    },
+    {
+      "query": "relativistic synchronization quantum clocks gravitational redshift local comparison observables quantum correlations",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC12110032",
+        "arxiv:2109.12238",
+        "pmcid:PMC10423269",
+        "arxiv:2101.11628",
+        "arxiv:1507.01955",
+        "pmid:35173346",
+        "arxiv:1810.06744",
+        "pmcid:PMC7584645",
+        "arxiv:2406.03804",
+        "arxiv:1501.01478",
+        "arxiv:2611.41848",
+        "arxiv:2204.07869"
+      ]
+    },
+    {
+      "query": "boundary control Klein Gordon equation scalar anti de Sitter holographic control observability",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1802.00283",
+        "arxiv:2008.07416",
+        "arxiv:2201.06010",
+        "arxiv:2203.04811",
+        "pmcid:PMC7336248",
+        "arxiv:1508.03820",
+        "arxiv:1812.06564",
+        "arxiv:1809.05123",
+        "arxiv:1507.07367",
+        "arxiv:1010.1925",
+        "arxiv:2512.03587",
+        "arxiv:0708.1283"
+      ]
+    },
+    {
+      "query": "conditional variance optimal mean square prediction classical side information MMSE mutual information Gaussian bounds information",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:cs/0412108",
+        "arxiv:2109.00649",
+        "arxiv:0911.3213",
+        "arxiv:1607.01461",
+        "arxiv:1701.05823",
+        "arxiv:1904.04765",
+        "arxiv:1607.02335",
+        "pmcid:PMC7514530",
+        "arxiv:1504.06884",
+        "arxiv:1004.3332",
+        "arxiv:1607.02524",
+        "arxiv:2006.03722"
+      ]
+    },
+    {
+      "query": "spacelike correlations common cause no signalling interventions operational quantum communication no-signaling",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC11275346",
+        "arxiv:1105.4464",
+        "pmcid:PMC6461635",
+        "pmcid:PMC11087468",
+        "arxiv:2607.24445",
+        "arxiv:2512.18603",
+        "pmcid:PMC10509257",
+        "arxiv:quant-ph/0404097",
+        "pmid:28753334",
+        "arxiv:1110.3795",
+        "pmcid:PMC11696493",
+        "arxiv:2506.20516"
+      ]
+    },
+    {
+      "query": "spherically symmetric black hole perturbations master equations maximally symmetric Kodama Ishibashi scalar type higher dimensions",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1909.04049",
+        "arxiv:hep-th/0308128",
+        "arxiv:hep-th/0411267",
+        "arxiv:hep-th/0305147",
+        "arxiv:1809.05144",
+        "arxiv:hep-th/0305185",
+        "arxiv:0708.0017",
+        "arxiv:2611.35122",
+        "arxiv:hep-th/0703283",
+        "arxiv:1103.6148",
+        "arxiv:1512.00723",
+        "arxiv:hep-th/0004067"
+      ]
+    },
+    {
+      "query": "gravitational waves on anti-de Sitter retarded Green functions AdS wave tails boundary conditions",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:gr-qc/9406005",
+        "pmid:10017714",
+        "arxiv:1906.09361",
+        "arxiv:2506.14475",
+        "arxiv:hep-th/0402184",
+        "pmcid:PMC7336248",
+        "arxiv:2612.06194",
+        "arxiv:1501.00977",
+        "arxiv:2101.10290",
+        "arxiv:hep-th/0212072",
+        "arxiv:1407.5597",
+        "arxiv:2510.26963"
+      ]
+    },
+    {
+      "query": "gravitational waves from compact sources odd dimensional spacetime tail retarded radiation",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0212168",
+        "arxiv:2109.10586",
+        "arxiv:2109.10600",
+        "arxiv:2201.11804",
+        "arxiv:2308.08997",
+        "arxiv:2608.06487",
+        "arxiv:2107.14744",
+        "arxiv:hep-th/0307122",
+        "arxiv:1311.3196",
+        "arxiv:2610.18757",
+        "arxiv:1611.00018",
+        "arxiv:2201.10924"
+      ]
+    },
+    {
+      "query": "inverse source problem wave equation unknown source time profile Titchmarsh theorem inverse source",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2105.11987",
+        "arxiv:2112.01312",
+        "arxiv:2512.24647",
+        "arxiv:1609.03555",
+        "arxiv:2304.08869",
+        "arxiv:1509.04453",
+        "arxiv:2011.04855",
+        "arxiv:1803.04895",
+        "arxiv:1806.08412",
+        "arxiv:2612.12975",
+        "arxiv:2503.17404",
+        "arxiv:1606.03251"
+      ]
+    },
+    {
+      "query": "gravitational waves clock comparisons frequency transfer physical redshift observable proper time",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1606.01859",
+        "arxiv:2408.03363",
+        "pmcid:PMC10423269",
+        "arxiv:1711.07730",
+        "arxiv:1501.00996",
+        "arxiv:2109.12238",
+        "arxiv:1809.10317",
+        "pmid:37859216",
+        "arxiv:2409.00927",
+        "arxiv:2506.16377",
+        "arxiv:0801.2896",
+        "arxiv:1711.08315"
+      ]
+    },
+    {
+      "query": "Einstein constraint gluing compact initial gravitational radiation prescribed waves characteristic gluing",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2210.09663",
+        "arxiv:2107.02441",
+        "arxiv:gr-qc/0301073",
+        "arxiv:2107.02449",
+        "arxiv:gr-qc/0109045",
+        "arxiv:2512.22704",
+        "arxiv:2610.35836",
+        "arxiv:2107.02456",
+        "arxiv:1003.4178",
+        "arxiv:1902.05670",
+        "arxiv:1304.1960",
+        "arxiv:2210.13960"
+      ]
+    },
+    {
+      "query": "quantum reference frames clock phase asymmetry common cause causal quantum clocks reference frames no signalling",
+      "k": 15,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-18",
+      "ranked_ids": [
+        "arxiv:2612.16548",
+        "arxiv:2612.11379",
+        "arxiv:2611.41848",
+        "arxiv:2611.39946",
+        "arxiv:2508.09540",
+        "arxiv:2611.22156",
+        "arxiv:2611.21768",
+        "arxiv:2611.21740",
+        "arxiv:2611.11683",
+        "arxiv:2610.40791",
+        "arxiv:2610.40452",
+        "arxiv:2610.37750",
+        "arxiv:2610.31729",
+        "arxiv:2610.28732",
+        "arxiv:2610.17225"
+      ]
+    },
+    {
+      "query": "gravitational redshift clock synchronization relativistic local clocks phase transfer",
+      "k": 15,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-18",
+      "ranked_ids": [
+        "arxiv:2612.26534",
+        "arxiv:2612.22490",
+        "arxiv:2612.22816",
+        "arxiv:2612.22171",
+        "arxiv:2612.16548",
+        "arxiv:2612.16222",
+        "arxiv:2612.08252",
+        "arxiv:2612.03771",
+        "arxiv:2612.00620",
+        "arxiv:2611.41301",
+        "arxiv:2611.41848",
+        "arxiv:2611.30726",
+        "arxiv:2611.27588",
+        "arxiv:2611.19263",
+        "arxiv:2611.15763"
+      ]
+    },
+    {
+      "query": "quantum reference frame time synchronization clock precision common phase entanglement constraints causal communication",
+      "k": 15,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-18",
+      "ranked_ids": [
+        "arxiv:2612.22490",
+        "arxiv:2612.01548",
+        "arxiv:2611.41848",
+        "arxiv:2611.23784",
+        "arxiv:2611.24411",
+        "arxiv:2611.21768",
+        "arxiv:2611.21999",
+        "arxiv:2611.16349",
+        "arxiv:1408.4561",
+        "arxiv:2610.40791",
+        "pmid:43024477",
+        "arxiv:2610.34250",
+        "pmcid:PMC13801959",
+        "arxiv:2506.09856",
+        "arxiv:2610.29980"
+      ]
+    },
+    {
+      "query": "autonomous clocks synchronization dissipation many-body phase entrainment bound",
+      "k": 15,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-18",
+      "ranked_ids": [
+        "arxiv:2612.22490",
+        "arxiv:2612.16360",
+        "arxiv:2612.13522",
+        "arxiv:2612.05863",
+        "arxiv:2611.41024",
+        "arxiv:2611.35416",
+        "arxiv:2611.33776",
+        "arxiv:2611.31985",
+        "arxiv:2611.14139",
+        "arxiv:2611.14657",
+        "arxiv:2611.04994",
+        "arxiv:2611.04989",
+        "arxiv:2610.19904",
+        "arxiv:2610.15686",
+        "arxiv:2610.15905"
+      ]
+    },
+    {
+      "query": "gravitational waves anti de Sitter spacetime scalar wave equation decay gravitational radiation boundary AdS perturbations",
+      "k": 15,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-18",
+      "ranked_ids": [
+        "arxiv:2612.22853",
+        "arxiv:2612.20461",
+        "arxiv:2612.17572",
+        "arxiv:2612.13401",
+        "arxiv:2612.11931",
+        "arxiv:2612.09801",
+        "arxiv:2611.27195",
+        "arxiv:2611.19935",
+        "arxiv:2611.13462",
+        "arxiv:2611.11895",
+        "arxiv:2611.08587",
+        "arxiv:2611.01869",
+        "arxiv:2610.41247",
+        "arxiv:2610.40778",
+        "arxiv:2501.00477"
+      ]
+    },
+    {
+      "query": "classical coupled oscillators synchronization common noise entrainment phase reduction",
+      "k": 15,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-18",
+      "ranked_ids": [
+        "arxiv:2612.21711",
+        "arxiv:2612.22114",
+        "arxiv:2612.20205",
+        "pmid:43130463",
+        "arxiv:2611.41024",
+        "arxiv:2611.21999",
+        "arxiv:2602.13031",
+        "arxiv:2610.30632",
+        "arxiv:2610.29269",
+        "arxiv:2610.21842",
+        "arxiv:2610.19904",
+        "arxiv:2610.15686",
+        "pmcid:PMC13743571",
+        "pmid:42886946",
+        "pmid:42878701"
+      ]
+    },
+    {
+      "query": "Einstein constraint equations gluing initial data localized gravitational waves black holes",
+      "k": 15,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-18",
+      "ranked_ids": [
+        "arxiv:2612.25040",
+        "arxiv:2612.21898",
+        "arxiv:2612.13961",
+        "arxiv:2612.13827",
+        "arxiv:2612.11693",
+        "arxiv:2612.09955",
+        "arxiv:2611.41779",
+        "arxiv:2611.41896",
+        "arxiv:2612.04383",
+        "arxiv:2611.31019",
+        "arxiv:2611.35023",
+        "arxiv:2611.28758",
+        "arxiv:2611.21774",
+        "arxiv:2611.08145",
+        "arxiv:2610.39262"
+      ]
+    },
+    {
+      "query": "inverse source problem wave equation inverse control observation time Titchmarsh missing data partial boundary",
+      "k": 15,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-18",
+      "ranked_ids": [
+        "arxiv:2612.26629",
+        "arxiv:2612.24109",
+        "arxiv:2612.21659",
+        "arxiv:2612.18853",
+        "arxiv:2612.12975",
+        "arxiv:2612.12739",
+        "arxiv:2612.11194",
+        "arxiv:2612.04202",
+        "arxiv:2611.35468",
+        "arxiv:2611.33568",
+        "arxiv:2611.33391",
+        "arxiv:2502.08846",
+        "arxiv:2505.08473",
+        "arxiv:2611.20059",
+        "arxiv:2611.18070"
+      ]
+    },
+    {
+      "query": "gravitational wave timing proper time comparison early universe primordial common cause correlations",
+      "k": 15,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-18",
+      "ranked_ids": [
+        "arxiv:2612.10816",
+        "arxiv:2612.01095",
+        "arxiv:2611.31196",
+        "arxiv:2611.26576",
+        "arxiv:2611.23407",
+        "arxiv:2611.22719",
+        "arxiv:2611.21512",
+        "arxiv:2603.13643",
+        "arxiv:2611.21279",
+        "arxiv:2602.21607",
+        "arxiv:2602.06562",
+        "arxiv:2610.39881",
+        "arxiv:2510.26848",
+        "arxiv:2312.10455",
+        "arxiv:2610.24067"
+      ]
+    },
+    {
+      "query": "gravitational clock clocks phase references quantum metrology gravity backreaction quantum clocks time energy constraints",
+      "k": 15,
+      "sort": "date_desc",
+      "from": "2026-01-01",
+      "to": "2026-12-18",
+      "ranked_ids": [
+        "arxiv:2612.26534",
+        "arxiv:2612.25951",
+        "arxiv:2612.16548",
+        "arxiv:2612.08252",
+        "arxiv:2612.00620",
+        "pmid:43043155",
+        "arxiv:2611.41848",
+        "arxiv:2611.41301",
+        "arxiv:2611.36695",
+        "arxiv:2611.36434",
+        "arxiv:2611.14293",
+        "arxiv:2611.12609",
+        "arxiv:2611.11157",
+        "arxiv:2611.08313",
+        "arxiv:2611.07015"
+      ]
+    },
+    {
+      "query": "quantum conditional mean minimum mean square error BPSK binary coherent state minimum mean square error side information Helstrom",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1110.3234",
+        "pmcid:PMC8871272",
+        "pmcid:PMC9731947",
+        "pmcid:PMC7516629",
+        "pmcid:PMC6928166",
+        "arxiv:1404.5033",
+        "arxiv:2410.21800",
+        "pmcid:PMC6240044",
+        "arxiv:0706.1038",
+        "arxiv:2510.20096",
+        "arxiv:2601.19093",
+        "arxiv:2612.01825"
+      ]
+    },
+    {
+      "query": "quantum state discrimination binary minimum mean squared error Bayes Personick quantum measurements information",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC7825295",
+        "arxiv:quant-ph/0610196",
+        "pmcid:PMC9569384",
+        "arxiv:0808.3844",
+        "arxiv:1206.4145",
+        "arxiv:1110.3234",
+        "arxiv:1701.05152",
+        "pmid:23215260",
+        "arxiv:1804.09693",
+        "arxiv:1210.2845",
+        "arxiv:1905.04690",
+        "arxiv:1501.05744"
+      ]
+    },
+    {
+      "query": "optimal estimation quantum state Fisher information time translation clock quantum reference synchronization entanglement",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1407.6091",
+        "arxiv:1411.3186",
+        "pmcid:PMC5709516",
+        "arxiv:2510.08493",
+        "arxiv:1911.05279",
+        "arxiv:1702.07408",
+        "arxiv:2207.13707",
+        "arxiv:2205.06382",
+        "arxiv:1006.4366",
+        "pmid:25061206",
+        "arxiv:2502.18264",
+        "arxiv:1507.03782"
+      ]
+    },
+    {
+      "query": "mutual information common randomness zero communication Gacs Korner source prediction remote estimation side information",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1208.4415",
+        "arxiv:1010.3613",
+        "arxiv:1206.1282",
+        "arxiv:1604.03877",
+        "arxiv:1502.04430",
+        "pmcid:PMC13703381",
+        "arxiv:1104.3207",
+        "arxiv:1601.06882",
+        "arxiv:2505.07016",
+        "arxiv:1611.05467",
+        "pmcid:PMC7516564",
+        "arxiv:2507.15757"
+      ]
+    },
+    {
+      "query": "quantum communication without shared reference frame time phase synchronization no signalling clock protocol",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:quant-ph/0605206",
+        "arxiv:quant-ph/0406118",
+        "pmid:40984350",
+        "pmid:40515248",
+        "arxiv:1709.08423",
+        "arxiv:1003.1050",
+        "pmid:17358518",
+        "arxiv:1812.08053",
+        "pmcid:PMC3885882",
+        "pmid:33635698",
+        "arxiv:1311.3343",
+        "arxiv:quant-ph/0302111"
+      ]
+    },
+    {
+      "query": "quantum common cause correlations Reichenbach direct cause no signalling correlations relativistic space-like",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC7829866",
+        "arxiv:quant-ph/0108023",
+        "arxiv:1201.4813",
+        "arxiv:1311.6852",
+        "arxiv:1105.4464",
+        "arxiv:1105.0262",
+        "arxiv:quant-ph/9806074",
+        "arxiv:quant-ph/0302115",
+        "arxiv:1609.09487",
+        "pmcid:PMC8151236",
+        "pmcid:PMC11275346",
+        "pmcid:PMC8392567"
+      ]
+    },
+    {
+      "query": "Kuramoto oscillator synchronization causal delay phase locking identical frequencies coupled clocks analytically",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmid:36559456",
+        "arxiv:chao-dyn/9807030",
+        "pmcid:PMC6195523",
+        "arxiv:1906.02643",
+        "pmid:41715755",
+        "arxiv:2406.01208",
+        "arxiv:0909.0043",
+        "arxiv:1808.10436",
+        "pmid:19045490",
+        "arxiv:2502.00884",
+        "arxiv:1910.03435",
+        "pmid:23020472"
+      ]
+    },
+    {
+      "query": "limits precision clock synchronization autonomous classical oscillator Markov chains uncertainty bounds",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmid:35426718",
+        "arxiv:2406.19450",
+        "arxiv:2301.05173",
+        "arxiv:2611.41900",
+        "arxiv:1610.07960",
+        "arxiv:2407.07948",
+        "pmid:29346898",
+        "pmid:38876094",
+        "arxiv:2611.41531",
+        "arxiv:2511.01420",
+        "arxiv:2601.10785",
+        "pmcid:PMC12294463"
+      ]
+    },
+    {
+      "query": "thermodynamics quantum clocks autonomous clock precision entropy information arrow of time",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1609.06704",
+        "arxiv:2006.08670",
+        "pmcid:PMC12263443",
+        "arxiv:2301.05173",
+        "arxiv:2007.02217",
+        "pmid:41320499",
+        "arxiv:1607.04591",
+        "arxiv:2207.07909",
+        "pmcid:PMC13205295",
+        "arxiv:2603.04556",
+        "arxiv:2601.10785",
+        "arxiv:2007.01307"
+      ]
+    },
+    {
+      "query": "observability wave control Klein Gordon boundary waves cost short time exponential convergence control inverse",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2607.24839",
+        "arxiv:2605.11624",
+        "arxiv:1505.05720",
+        "arxiv:1401.0984",
+        "arxiv:1110.4085",
+        "arxiv:1506.04254",
+        "arxiv:2011.12732",
+        "arxiv:1607.01527",
+        "arxiv:2611.23133",
+        "arxiv:1004.2768",
+        "arxiv:1601.05783",
+        "arxiv:2612.20576"
+      ]
+    },
+    {
+      "query": "phase estimation quantum Fourier cost function optimal covariant phase estimation arbitrary spectral gap Berry optimal clock",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:quant-ph/9909046",
+        "arxiv:2606.18169",
+        "arxiv:1102.0786",
+        "arxiv:1704.06612",
+        "arxiv:2211.11973",
+        "pmid:17359143",
+        "pmcid:PMC11811185",
+        "arxiv:2305.04908",
+        "arxiv:2505.00764",
+        "arxiv:0706.4412",
+        "arxiv:2012.11088",
+        "arxiv:2102.05593"
+      ]
+    },
+    {
+      "query": "optimal estimation quantum phase covariant measurement cyclic cost eigenvectors Toeplitz matrix exact bound",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2606.18169",
+        "arxiv:quant-ph/9909046",
+        "arxiv:2505.00764",
+        "arxiv:1901.07991",
+        "arxiv:1705.03687",
+        "arxiv:1704.06612",
+        "arxiv:1711.09132",
+        "arxiv:2009.14080",
+        "arxiv:quant-ph/0410207",
+        "arxiv:2012.11088",
+        "arxiv:quant-ph/0403083",
+        "arxiv:1410.5353"
+      ]
+    },
+    {
+      "query": "optimal finite quantum phase estimation arbitrary periodic cost function Toeplitz sine state Holevo Wiseman Berry",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2606.18169",
+        "arxiv:2505.00764",
+        "arxiv:2310.03011",
+        "arxiv:quant-ph/0609160",
+        "arxiv:1805.03662",
+        "arxiv:0907.0014",
+        "arxiv:2107.04605",
+        "arxiv:1605.03590",
+        "arxiv:0706.4412",
+        "arxiv:1704.06612",
+        "arxiv:quant-ph/0506267",
+        "arxiv:2211.11973"
+      ]
+    },
+    {
+      "query": "optimal quantum clock synchronization Bužek Derka Massar quantum clocks phase reference states periodic error",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1203.0288",
+        "arxiv:1709.08423",
+        "pmcid:PMC4958996",
+        "arxiv:quant-ph/9808042",
+        "arxiv:1411.3186",
+        "arxiv:1609.06704",
+        "arxiv:1507.01955",
+        "arxiv:2207.13707",
+        "arxiv:1203.4300",
+        "arxiv:quant-ph/0010097",
+        "arxiv:1310.6045",
+        "arxiv:quant-ph/0505112"
+      ]
+    },
+    {
+      "query": "Autonomous oscillators continuum phase reduction oscillatory reaction diffusion systems phase response curve synchronization Nakao",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1704.03293",
+        "arxiv:1406.0274",
+        "arxiv:2104.09944",
+        "arxiv:2104.11546",
+        "arxiv:nlin/0309052",
+        "pmid:15089398",
+        "pmid:41773950",
+        "arxiv:2305.04277",
+        "pmid:41560256",
+        "pmid:24387568",
+        "pmcid:PMC3617506",
+        "pmid:31770949"
+      ]
+    },
+    {
+      "query": "nonlinear phase oscillator media spatial continuum synchronization amplitude fluctuations common noise entrainment locking",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1704.03293",
+        "pmcid:PMC5138633",
+        "pmid:24580302",
+        "arxiv:1809.09381",
+        "pmid:23944536",
+        "pmid:25974427",
+        "pmid:9907399",
+        "pmid:20866467",
+        "pmid:11088829",
+        "arxiv:1709.06967",
+        "pmid:10060525",
+        "pmid:27739705"
+      ]
+    },
+    {
+      "query": "relativistic spacetime oscillator field continuum synchronization phase waves curved spacetime proper frequencies clocks scalar phase",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC12373833",
+        "arxiv:2402.10916",
+        "arxiv:1709.06865",
+        "arxiv:1806.08617",
+        "arxiv:1706.05474",
+        "arxiv:2606.25929",
+        "arxiv:1711.03297",
+        "arxiv:1401.2026",
+        "arxiv:2509.12506",
+        "arxiv:1205.1296",
+        "arxiv:1408.0779",
+        "arxiv:math-ph/0508041"
+      ]
+    },
+    {
+      "query": "quantum clocks in curved spacetime synchronization gravitational potentials redshift synchronization phase locking autonomy",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2109.12238",
+        "pmcid:PMC12110032",
+        "pmid:35173346",
+        "arxiv:2612.16548",
+        "arxiv:1810.06744",
+        "arxiv:2611.41848",
+        "arxiv:2204.07869",
+        "arxiv:1507.01955",
+        "pmcid:PMC4980484",
+        "arxiv:2509.09573",
+        "arxiv:1501.01478",
+        "arxiv:1911.05279"
+      ]
+    },
+    {
+      "query": "geometric synchronization time delays common external signals coupled oscillators phase response curve information causality",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC3858834",
+        "pmcid:PMC3549927",
+        "pmcid:PMC6195523",
+        "pmcid:PMC6661323",
+        "arxiv:1704.03293",
+        "pmcid:PMC8049288",
+        "pmid:36559456",
+        "pmid:35193231",
+        "pmcid:PMC3130804",
+        "arxiv:1106.3247",
+        "pmcid:PMC6039010",
+        "arxiv:1606.08613"
+      ]
+    },
+    {
+      "query": "Friedmann brane perturbations anti de sitter bulk gravitational radiation coupling scalar master field Mukohyama brane junction conditions",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0004160",
+        "arxiv:hep-th/0004166",
+        "arxiv:hep-th/0607068",
+        "arxiv:hep-th/0411056",
+        "arxiv:hep-th/0409302",
+        "arxiv:hep-th/0610265",
+        "arxiv:hep-th/0005239",
+        "arxiv:hep-th/0008188",
+        "arxiv:hep-th/0408222",
+        "arxiv:hep-th/0205084",
+        "arxiv:hep-th/0504201",
+        "arxiv:hep-th/0108003"
+      ]
+    },
+    {
+      "query": "characteristic gravitational wave inverse problem narrow pulse source matching AdS spherical brane world Kodama Ishibashi master",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1306.4927",
+        "arxiv:hep-th/0310282",
+        "arxiv:hep-th/0308128",
+        "pmcid:PMC5297365",
+        "arxiv:1302.1580",
+        "arxiv:0708.0017",
+        "arxiv:hep-th/0602194",
+        "arxiv:1004.3962",
+        "arxiv:2202.04866",
+        "arxiv:hep-th/0004067",
+        "arxiv:1607.03388",
+        "arxiv:1809.05144"
+      ]
+    },
+    {
+      "query": "quantum phase estimation optimal taper readout success concentration confidence interval Kean",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2611.15076",
+        "arxiv:2403.18927",
+        "arxiv:2609.06249",
+        "arxiv:0907.0014",
+        "arxiv:2609.40128",
+        "arxiv:2110.09590",
+        "pmcid:PMC3091865",
+        "arxiv:2601.16474",
+        "arxiv:2310.03011",
+        "arxiv:2404.01396",
+        "arxiv:1809.09697",
+        "arxiv:2304.05126"
+      ]
+    },
+    {
+      "query": "optimal finite phase estimation discrete prolate spheroidal sequences DPSS window optimal success probability quantum phase estimation",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2609.06249",
+        "arxiv:2601.16474",
+        "pmcid:PMC5736660",
+        "arxiv:2403.18927",
+        "arxiv:2404.01396",
+        "arxiv:2302.06899",
+        "arxiv:0810.5602",
+        "pmcid:PMC11811185",
+        "arxiv:1704.06612",
+        "arxiv:2110.09590",
+        "pmcid:PMC3091865",
+        "arxiv:2507.22460"
+      ]
+    },
+    {
+      "query": "window functions Slepian prolate wave function minimax phase estimation finite Hilbert space concentration",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2103.11586",
+        "arxiv:math/0408424",
+        "pmcid:PMC5795768",
+        "arxiv:2006.00427",
+        "arxiv:1611.04950",
+        "arxiv:1905.08354",
+        "arxiv:0909.5368",
+        "arxiv:2611.13129",
+        "arxiv:2607.23714",
+        "arxiv:2301.09616",
+        "arxiv:1007.5226",
+        "arxiv:2405.14433"
+      ]
+    },
+    {
+      "query": "common drive synchronization common noise limit cycle oscillators uncoupled reliability Teramae Tanaka",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1704.03293",
+        "pmcid:PMC3280892",
+        "arxiv:0705.2475",
+        "pmcid:PMC5138633",
+        "arxiv:2306.13278",
+        "arxiv:1504.06290",
+        "arxiv:nlin/0406064",
+        "arxiv:1809.09381",
+        "arxiv:2605.29529",
+        "pmcid:PMC9832296",
+        "pmid:30599535",
+        "arxiv:2104.04212"
+      ]
+    },
+    {
+      "query": "gravitating shell anti de Sitter gravity identifiability perturbations retarded wave transmission scalar master thin shell cosmology",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2005.11702",
+        "arxiv:2306.01269",
+        "arxiv:0808.0910",
+        "arxiv:gr-qc/0004021",
+        "arxiv:hep-th/9905227",
+        "arxiv:2011.14952",
+        "arxiv:1212.5234",
+        "arxiv:1404.1565",
+        "arxiv:1411.6052",
+        "arxiv:2612.04386",
+        "arxiv:2504.08059",
+        "arxiv:2507.00315"
+      ]
+    },
+    {
+      "query": "spacetime causality no signalling prior quantum correlations common causes intervention causal models",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1105.4464",
+        "arxiv:2208.02721",
+        "pmcid:PMC7873220",
+        "arxiv:1811.05485",
+        "arxiv:1208.4119",
+        "arxiv:2307.02565",
+        "pmcid:PMC5436107",
+        "arxiv:2311.18465",
+        "pmcid:PMC6461635",
+        "arxiv:1705.05961",
+        "arxiv:2512.18603",
+        "arxiv:1609.09487"
+      ]
+    },
+    {
+      "query": "delay estimation finite quantum clock phase time prior cost bounded Hilbert space optimal timing known waveform Bayesian reference estimation",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:quant-ph/9808042",
+        "arxiv:2102.05593",
+        "pmid:41259808",
+        "pmid:34270289",
+        "arxiv:1311.5576",
+        "arxiv:2107.01304",
+        "arxiv:2411.14944",
+        "arxiv:0902.3034",
+        "arxiv:1404.3810",
+        "arxiv:2405.08930",
+        "arxiv:1602.00508",
+        "arxiv:2502.00096"
+      ]
+    },
+    {
+      "query": "wave equation finite propagation support spectral multiplier local kernels sphere geodesic ball uncertainty principle Laplacian",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1202.4052",
+        "arxiv:1609.01871",
+        "arxiv:1812.02671",
+        "arxiv:math/0307291",
+        "arxiv:1906.08923",
+        "arxiv:1210.4261",
+        "arxiv:2207.02987",
+        "arxiv:0805.1291",
+        "arxiv:0806.2921",
+        "arxiv:0811.4440",
+        "arxiv:0711.3262",
+        "arxiv:1502.06740"
+      ]
+    },
+    {
+      "query": "sphere S3 Green function Laplacian kernel zero eigenvalue spherical harmonics addition theorem closed Helmholtz fundamental solution",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1405.4847",
+        "arxiv:1803.07149",
+        "pmcid:PMC11995377",
+        "pmcid:PMC9721331",
+        "arxiv:1204.2621",
+        "pmid:24690648",
+        "pmcid:PMC4916209",
+        "arxiv:math/0408424",
+        "arxiv:math/0304409",
+        "arxiv:2310.19585",
+        "arxiv:2508.00515",
+        "arxiv:1108.3679"
+      ]
+    },
+    {
+      "query": "boundary control waves retarded inverse source transmission angular dependent spherical initial data causal support",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2005.10447",
+        "arxiv:2112.01312",
+        "arxiv:math/0701426",
+        "arxiv:2007.01096",
+        "arxiv:1501.07808",
+        "arxiv:1710.02749",
+        "arxiv:1901.05402",
+        "arxiv:2407.20191",
+        "arxiv:2212.04466",
+        "arxiv:2609.10222",
+        "arxiv:1110.4085",
+        "arxiv:2109.02286"
+      ]
+    },
+    {
+      "query": "cuscuton asymptotic null dust anisotropic Einstein dominant energy condition radial momentum thin shell corollary radiative transfer",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1801.01981",
+        "arxiv:0807.2051",
+        "arxiv:2610.00131",
+        "arxiv:1711.07572",
+        "arxiv:gr-qc/0212124",
+        "arxiv:gr-qc/9708012",
+        "arxiv:2512.13575",
+        "arxiv:2306.07326",
+        "arxiv:2612.09265",
+        "arxiv:2610.35407",
+        "arxiv:1704.08685",
+        "arxiv:2611.38068"
+      ]
+    },
+    {
+      "query": "zero mass constraints pulse formation massless scalar wave in anti de Sitter spacetime AdS5 Einstein angular momentum radial",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmid:23952381",
+        "arxiv:1303.3186",
+        "arxiv:1711.06811",
+        "arxiv:1104.3702",
+        "arxiv:1404.7783",
+        "pmcid:PMC5255938",
+        "arxiv:1210.0890",
+        "arxiv:1506.03519",
+        "arxiv:1203.4776",
+        "arxiv:1706.04199",
+        "arxiv:2312.06620",
+        "pmid:29219506"
+      ]
+    },
+    {
+      "query": "energy conditions arbitrary dimensions stress tensor inequalities spherically symmetric energy flux dominant energy condition Maeda Martinez type null vectors",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC8622313",
+        "arxiv:2306.07326",
+        "arxiv:1810.02487",
+        "arxiv:2107.04791",
+        "arxiv:1706.01572",
+        "arxiv:hep-th/9904017",
+        "arxiv:gr-qc/9906087",
+        "arxiv:2502.00502",
+        "arxiv:0801.4342",
+        "arxiv:gr-qc/9408002",
+        "arxiv:2612.03733",
+        "arxiv:2009.12057"
+      ]
+    },
+    {
+      "query": "limits local energy-momentum tensor energy conditions energy flow dominant energy condition Lorentzian radiation stress flux higher dimensional",
+      "k": 12,
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC8622313",
+        "arxiv:gr-qc/9906087",
+        "arxiv:2306.07326",
+        "arxiv:1810.02487",
+        "arxiv:2511.13086",
+        "arxiv:gr-qc/0010095",
+        "arxiv:2404.03095",
+        "arxiv:1612.03299",
+        "arxiv:astro-ph/0702728",
+        "arxiv:1008.4061",
+        "arxiv:1507.04496",
+        "pmid:28452547"
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "primary_id": "arxiv:0705.2475",
+      "url": "https://arxiv.org/pdf/0705.2475v1",
+      "version_date": "17 May 2007",
+      "title": "Noise-Induced Synchronization and Clustering in Ensembles of Uncoupled Limit-Cycle Oscillators",
+      "sha256": "a6fc071c64bd69fdfb4e5386e9f947df4444186fc7b027bb7fac8ec63d0a7640",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:0907.0014",
+      "url": "https://arxiv.org/pdf/0907.0014v2",
+      "version_date": "15 Oct 2009",
+      "title": "How to perform the most accurate possible phase measurements",
+      "sha256": "bf5e6cc8840835d58a7fb1418844c37ad81b0dfbcf203f2606094cf0166ed6ac",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1008.0967",
+      "url": "https://arxiv.org/pdf/1008.0967v3",
+      "version_date": "25 Jul 2012",
+      "title": "Teleportation transfers only speakable quantum information",
+      "sha256": "20eb3b7259e6abd91452c4f2035a048baeaf38e7438a78dc2307bcb5d42baa7e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1102.0786",
+      "url": "https://arxiv.org/pdf/1102.0786v2",
+      "version_date": "17 Oct 2011",
+      "title": "Beyond quantum Fisher information: optimal phase estimation with arbitrary a priori knowledge",
+      "sha256": "99e717342289d0c9e9ffe21b5e3ac201732ff1bf3be5ad8032a5703f203cfe93",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1104.3207",
+      "url": "https://arxiv.org/pdf/1104.3207v3",
+      "version_date": "18 Jun 2012",
+      "title": "Common information revisited",
+      "sha256": "2400030d0d01969039ff6c6137086ac406d9c292391ca8829d0ac0bb3b99dbc4",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1202.4052",
+      "url": "https://arxiv.org/pdf/1202.4052v1",
+      "version_date": "18 Feb 2012",
+      "title": "Restriction estimates, sharp spectral multipliers and endpoint estimates for Bochner-Riesz means",
+      "sha256": "09f7cc8ba20f1ed5e7934d67dbf460811789e60fd46e4b9101eb39c76f562a7b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1206.1282",
+      "url": "https://arxiv.org/pdf/1206.1282v3",
+      "version_date": "25 Mar 2014",
+      "title": "Assisted Common Information with an Application to Secure Two-Party Sampling",
+      "sha256": "63c8254cc3fa3a5b5d362c94d4855352c52cab9e6c65bbb6e6fcafe810074700",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1208.4119",
+      "url": "https://arxiv.org/pdf/1208.4119v2",
+      "version_date": "5 Dec 2014",
+      "title": "The lesson of causal discovery algorithms for quantum correlations: Causal explanations of Bell-inequality violations require fine-tuning",
+      "sha256": "31fe9101c6038f4111ab4761f2ed01a24fe8245a2b78e067d8ff59fd97fbb709",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1303.3186",
+      "url": "https://arxiv.org/pdf/1303.3186v2",
+      "version_date": "6 Apr 2013",
+      "title": "Time-periodic solutions in Einstein AdS - massless scalar field system",
+      "sha256": "4974b28ea211f38c41e5331ceaad0127955593c597a343c119c51eba64cd2c49",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1405.4847",
+      "url": "https://arxiv.org/pdf/1405.4847v3",
+      "version_date": "14 Feb 2015",
+      "title": "Fourier and Gegenbauer Expansions for a Fundamental Solution of Laplace's Equation in Hyperspherical Geometry",
+      "sha256": "695b50a802651f845cd8d6288c5db42e01d0526cd959589e62a3e34c528a3efb",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1406.0274",
+      "url": "https://arxiv.org/pdf/1406.0274v1",
+      "version_date": "2 Jun 2014",
+      "title": "Phase reduction approach to synchronization of spatiotemporal rhythms in reaction-diffusion systems",
+      "sha256": "5eceae6c2e8affd4a735e9ea7699c6e487c1c0b85d439c94180f40ee3feab629",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1604.03877",
+      "url": "https://arxiv.org/pdf/1604.03877v2",
+      "version_date": "14 Apr 2016",
+      "title": "Maximum Entropy Functions: Approximate Gacs-Korner for Distributed Compression",
+      "sha256": "1a5ef2aff32b18b10ced394cd828751e772a6fe9243e4589d839c7b3b12be292",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1609.06704",
+      "url": "https://arxiv.org/pdf/1609.06704v3",
+      "version_date": "4 Aug 2017",
+      "title": "Autonomous quantum clocks: does thermodynamics limit our ability to measure time?",
+      "sha256": "4424ecec571943b3c97efbf20f8b44dcdfd1a9d9e093083b1a9baafd138b95b9",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1609.09487",
+      "url": "https://arxiv.org/pdf/1609.09487v2",
+      "version_date": "20 Apr 2017",
+      "title": "Quantum common causes and quantum causal models",
+      "sha256": "768e4b1c629401fe2fb53b2232f1c27238a9e47fe963059428c8b8fc0ecff0b7",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1704.03293",
+      "url": "https://arxiv.org/pdf/1704.03293v1",
+      "version_date": "11 Apr 2017",
+      "title": "Phase reduction approach to synchronization of nonlinear oscillators",
+      "sha256": "9025555806090166b9bf82ebca94f8d7b3b99afde53a87e279684708d3539cd5",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1704.06612",
+      "url": "https://arxiv.org/pdf/1704.06612v3",
+      "version_date": "14 Sep 2017",
+      "title": "Discrete-to-continuous transition in quantum phase estimation",
+      "sha256": "75212f29796562b0d715a274a8055d0b01db15c542fe7685166ea2c7af244155",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1709.08423",
+      "url": "https://arxiv.org/pdf/1709.08423v1",
+      "version_date": "25 Sep 2017",
+      "title": "Remote quantum clock synchronization without synchronized clocks",
+      "sha256": "ebc90a9243e04b1cdaae942a7fb6d8869dff4d1915ca81f6471fd2bf9c272dae",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1803.07149",
+      "url": "https://arxiv.org/pdf/1803.07149v2",
+      "version_date": "31 Dec 2018",
+      "title": "Fundamental Solutions and Gegenbauer Expansions of Helmholtz Operators in Riemannian Spaces of Constant Curvature",
+      "sha256": "7e6e51a5bf2be14720441206d4ba0193e8c33b69aa5784a27471c996959c6125",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1809.09381",
+      "url": "https://arxiv.org/pdf/1809.09381v3",
+      "version_date": "24 Mar 2019",
+      "title": "Interplay of the mechanisms of synchronization by common noise and global coupling for a general class of limit-cycle oscillators",
+      "sha256": "648d4fbbb1c55f0bde4af488d471aa399b3f47d24e2f3b68fc52c4fbdcee9007",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1810.02487",
+      "url": "https://arxiv.org/pdf/1810.02487v5",
+      "version_date": "16 Mar 2020",
+      "title": "Energy conditions in arbitrary dimensions",
+      "sha256": "19467446d1595a44dad4c80bcdf27856a4af91c0bef1316208e50cca96c25317",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1811.05485",
+      "url": "https://arxiv.org/pdf/1811.05485v2",
+      "version_date": "22 Nov 2019",
+      "title": "Quantum Causal Influence",
+      "sha256": "627686a68de58647300051fd01a5aaff8d759162fe119205847bcca6d79b005d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1906.09361",
+      "url": "https://arxiv.org/pdf/1906.09361v2",
+      "version_date": "29 Sep 2019",
+      "title": "Memory Effect in Anti-de Sitter Spacetime",
+      "sha256": "6e727fb59e6d195434e3f8a1372fa2650214b7905456e57dc8a95ff09681930e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2006.00427",
+      "url": "https://arxiv.org/pdf/2006.00427v2",
+      "version_date": "28 Sep 2020",
+      "title": "Improved bounds for the eigenvalues of prolate spheroidal wave functions and discrete prolate spheroidal sequences",
+      "sha256": "7c56255db5bd6454e3fc926952052fe466ffd49c4961ad8206638dcac1dd39a0",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2101.11628",
+      "url": "https://arxiv.org/pdf/2101.11628v2",
+      "version_date": "17 Jul 2021",
+      "title": "Spacetime Quantum Reference Frames and superpositions of proper times",
+      "sha256": "74a2b5d7d07af133d05ba0377f07953e431fcb786a258bbe8e649efb84854d91",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2104.11546",
+      "url": "https://arxiv.org/pdf/2104.11546v1",
+      "version_date": "23 Apr 2021",
+      "title": "Phase and amplitude description of complex oscillatory patterns in reaction-diffusion systems",
+      "sha256": "9f0495d7cf686329545b6cecc0b12847d95d10bbd1464308f33dab00201e3519",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2105.11987",
+      "url": "https://arxiv.org/pdf/2105.11987v1",
+      "version_date": "25 May 2021",
+      "title": "Uniqueness of Inverse Source Problems for General Evolution Equations",
+      "sha256": "20c22eb6e791c63e14f8eeb9e568eee566cd6895fa988d806f59853138e35f9a",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2109.10586",
+      "url": "https://arxiv.org/pdf/2109.10586v2",
+      "version_date": "23 Sep 2021",
+      "title": "Retarded potentials and radiation in odd dimensions",
+      "sha256": "c157386f0fbfc5517fa52f8efdc9ffaef45e80c6ea6ed735b3464b5dea1e5648",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2109.12238",
+      "url": "https://arxiv.org/pdf/2109.12238v1",
+      "version_date": "24 Sep 2021",
+      "title": "Resolving the gravitational redshift within a millimeter atomic sample",
+      "sha256": "5e8cea4af4a6dae2b563dd2a0e0393714f9ccc5d2d3b1a8accbfe2e5f37d1afc",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2201.06010",
+      "url": "https://arxiv.org/pdf/2201.06010v2",
+      "version_date": "2 Jun 2022",
+      "title": "A gauge-invariant unique continuation criterion for waves in asymptotically Anti-de Sitter spacetimes",
+      "sha256": "b84246a8a802aebe30f21dddada5db15737085403f7b1b7521435c9af1de44bb",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2210.09663",
+      "url": "https://arxiv.org/pdf/2210.09663v1",
+      "version_date": "18 Oct 2022",
+      "title": "Obstruction-free gluing for the Einstein equations",
+      "sha256": "4f050d1417a9c4fcdaf3e2f4e3da9019e81f0437908545c84a764d065b2542fd",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2301.05173",
+      "url": "https://arxiv.org/pdf/2301.05173v3",
+      "version_date": "29 Nov 2023",
+      "title": "Fundamental accuracy-resolution trade-off for timekeeping devices",
+      "sha256": "21e61c0d14b8897904b9cff142a7189376123fc38f777eb61146992d37f567f8",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2403.18927",
+      "url": "https://arxiv.org/pdf/2403.18927v3",
+      "version_date": "17 Apr 2026",
+      "title": "Optimal Coherent Quantum Phase Estimation via Tapering",
+      "sha256": "3bb6c8d993df4ab36987c20daf5fc50e27cb6a3417ac8a87039d0e02c6bd590b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2406.19450",
+      "url": "https://arxiv.org/pdf/2406.19450v2",
+      "version_date": "1 Jul 2025",
+      "title": "Optimal time estimation and the clock uncertainty relation for stochastic processes",
+      "sha256": "8b8c9f376f557c58f0a3aba86334f2da32d50d4e237f2b69e63473d88dda5f3f",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2408.03363",
+      "url": "https://arxiv.org/pdf/2408.03363v2",
+      "version_date": "3 Jul 2025",
+      "title": "Proper Time Observables of General Gravitational Perturbations in Laser Interferometry-based Gravitational Wave Detectors",
+      "sha256": "4df13cbfd541332505f7edb3180cbb1d6b252f31e07596803da398af54cf4c95",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2505.00764",
+      "url": "https://arxiv.org/pdf/2505.00764v1",
+      "version_date": "1 May 2025",
+      "title": "Risk-minimizing states for the quantum-phase-estimation algorithm",
+      "sha256": "73bd53e05b81828163bde6ded5e27dcb1d04860d97b41ecd3c4a60cb4eb8f8f3",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2510.16895",
+      "url": "https://arxiv.org/pdf/2510.16895v2",
+      "version_date": "2 Dec 2025",
+      "title": "Phase assumption-free multiparty quantum clock synchronization",
+      "sha256": "1fc809ed4987cbc8a23c4223fef3adc15088920a64b8d890b12fcd0471d82e6c",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2601.16474",
+      "url": "https://arxiv.org/pdf/2601.16474v3",
+      "version_date": "7 Aug 2026",
+      "title": "Quantum phase estimation with optimal confidence interval using three control qubits",
+      "sha256": "06a4e307ad99b12499f2936ebb20e2bb2adcd8e0e8ce405b7ab56634d230f16d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2605.11624",
+      "url": "https://arxiv.org/pdf/2605.11624v1",
+      "version_date": "12 May 2026",
+      "title": "Moving localized observations and Ces{\\`a}ro asymptotic observability for conservative PDEs",
+      "sha256": "e6ca4a17967f80c0ad104cfcdde692dd6f54de89a3f01afe806defc83ac87b73",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2606.18169",
+      "url": "https://arxiv.org/pdf/2606.18169v1",
+      "version_date": "16 Jun 2026",
+      "title": "Optimal Probe State for Phase Estimation Under Covariant Measurement",
+      "sha256": "c37f1c1932cf405e3d8e0bdb6c329770bd7b74af4c8e85265113d050f5e48f8e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2611.15076",
+      "url": "https://arxiv.org/pdf/2611.15076v1",
+      "version_date": "11 Nov 2026",
+      "title": "Scalable Compilation of Resource-Efficient Tapers for High-Confidence Quantum Phase Estimation",
+      "sha256": "a5eb219fb7b2e6aa0285a212f4fc3aea82545c7cd482892dc17658625fbee4a4",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.23407",
+      "url": "https://arxiv.org/pdf/2611.23407v1",
+      "version_date": "17 Nov 2026",
+      "title": "Filling the interior of the light cone",
+      "sha256": "490f95234b1a01d019b246c9322b31ac05b8d57f1d2b5118d0d94a5b64964454",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2611.41848",
+      "url": "https://arxiv.org/pdf/2611.41848v1",
+      "version_date": "30 Nov 2026",
+      "title": "A Microscopic Approach to Gravitationally Induced Entanglement of Quantum Clocks",
+      "sha256": "028db169805ea21723b5ae68ce1db9e5f7f6c3cdb1b074cdbafbbde34d69c6f6",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.01548",
+      "url": "https://arxiv.org/pdf/2612.01548v1",
+      "version_date": "1 Dec 2026",
+      "title": "Single Photons Carry the Clock: Deterministic Quantum Synchronization over an Intercity Fiber Link",
+      "sha256": "bc057d5caf95cc4329b58e315a90087059b0f459fc20174ef24b68f2fda3ebdd",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.05863",
+      "url": "https://arxiv.org/pdf/2612.05863v1",
+      "version_date": "3 Dec 2026",
+      "title": "Causal Speed Limit, Self-Coherence and Locking Time of a Polariton Graph Simulator",
+      "sha256": "1594c120427212b1ff62b119e8365af5603f9e3af3c8a0275ba08de31a8bca73",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.08252",
+      "url": "https://arxiv.org/pdf/2612.08252v1",
+      "version_date": "4 Dec 2026",
+      "title": "Permanent and time-varying tidal contributions to relativistic redshifts of atomic clocks on Earth",
+      "sha256": "b04a8ec49b220862c22803cfca81aae18b335adf093dd0eb1a7d8dd5b8100063",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.09801",
+      "url": "https://arxiv.org/pdf/2612.09801v1",
+      "version_date": "6 Dec 2026",
+      "title": "Linear perturbations of Anti-de Sitter with dissipative boundary conditions",
+      "sha256": "d8cfe5035c2f8e0e1034de64d30ece70f799adf97f1e35a93046f3508b9ae658",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.16360",
+      "url": "https://arxiv.org/pdf/2612.16360v1",
+      "version_date": "10 Dec 2026",
+      "title": "Equilibria and Synchronization of Quantum Oscillator Networks",
+      "sha256": "f540524990fef8de1de96074ff90b4355c742cb69722268db38d3aef891d7a9b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.16548",
+      "url": "https://arxiv.org/pdf/2612.16548v1",
+      "version_date": "10 Dec 2026",
+      "title": "Fundamental Limits and Calibration-Free Spacetime Geometry of Gravitating Quantum Clocks",
+      "sha256": "a4ef9793d288703bc93a33d8446efabb281f39d9ca486acb3db0e21601217259",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.21711",
+      "url": "https://arxiv.org/pdf/2612.21711v1",
+      "version_date": "14 Dec 2026",
+      "title": "Statistics of noise induced desynchronization",
+      "sha256": "e9dcbceaa41031e5d5c240ecacf41eaf162cc2795f15d276769e80471ade5a1c",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.22490",
+      "url": "https://arxiv.org/pdf/2612.22490v2",
+      "version_date": "15 Dec 2026",
+      "title": "Information Thermodynamics of Electronic Frequency and Phase Synchronization",
+      "sha256": "60e9db6b9baa7c2e30fcf963cbfc11f7c3be051abfac8dd3423ab9e9b8fe0e53",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.25951",
+      "url": "https://arxiv.org/pdf/2612.25951v1",
+      "version_date": "16 Dec 2026",
+      "title": "Design Principles of Efficient and Precise Quantum Clocks",
+      "sha256": "29d73cac658a19f214fa3b23a6b10295e6dc92b1e375f57f51b47646a4626951",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.26534",
+      "url": "https://arxiv.org/pdf/2612.26534v1",
+      "version_date": "16 Dec 2026",
+      "title": "Subdaily geopotential sensing with paired optical lattice clocks",
+      "sha256": "f3a3ea4e79be2f1612a38dd6cc2ba74ee6363ccb2b9e0abc4d5be64bb2719dd3",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.26629",
+      "url": "https://arxiv.org/pdf/2612.26629v1",
+      "version_date": "16 Dec 2026",
+      "title": "Point-source control of waves on the Bethe lattice: reachable sets and sharp control costs",
+      "sha256": "a9dd1dc7104f8fb633746b37819b38a94d73f47545e69fa41d329fb7905fd10e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:chao-dyn/9807030",
+      "url": "https://arxiv.org/pdf/chao-dyn/9807030v1",
+      "version_date": "22 Jul 1998",
+      "title": "Time Delay in the Kuramoto Model of Coupled Oscillators",
+      "sha256": "0d769750439074c4fec8dd05d99f6e2ded3294037e95156e7bc59f9c65184911",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:hep-th/0004160",
+      "url": "https://arxiv.org/pdf/hep-th/0004160v3",
+      "version_date": "7 Aug 2000",
+      "title": "Brane World Cosmology - Gauge-Invariant Formalism for Perturbation",
+      "sha256": "6e1a73c892f605a60b58d4f4bf553a2c7896cd5dee6237da10c9e02a1907dc04",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0108003",
+      "url": "https://arxiv.org/pdf/hep-th/0108003v2",
+      "version_date": "2 Aug 2001",
+      "title": "Bulk Gravitational Field and Cosmological Perturbations on the Brane",
+      "sha256": "686c601886465309e986538ec5d8427f703100b47415810ee20338d465561244",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0305147",
+      "url": "https://arxiv.org/pdf/hep-th/0305147v3",
+      "version_date": "30 Sep 2003",
+      "title": "A master equation for gravitational perturbations of maximally symmetric black holes in higher dimensions",
+      "sha256": "e1f58faac2dcad3759d9aa092eccc1ba9d0fc857b44bc4025fb5b62af5706c6e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0310282",
+      "url": "https://arxiv.org/pdf/hep-th/0310282v3",
+      "version_date": "15 Aug 2004",
+      "title": "Causal Structure and Gravitational Waves in Brane World Cosmology",
+      "sha256": "bd250b335e01f7634dbfb4313b3a207ee3bb4f3b04dd7170219b04de6cb0ffe1",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:hep-th/0402184",
+      "url": "https://arxiv.org/pdf/hep-th/0402184v4",
+      "version_date": "6 May 2004",
+      "title": "Dynamics in Non-Globally-Hyperbolic Static Spacetimes III: Anti-de Sitter Spacetime",
+      "sha256": "e3c5c16f387fdf0b8b059aae9a8cd85ab5ffd8bbdbf81ee6e1e848c7706939d8",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0409302",
+      "url": "https://arxiv.org/pdf/hep-th/0409302v2",
+      "version_date": "22 Dec 2004",
+      "title": "A note on the wellposedness of scalar brane world cosmological perturbations",
+      "sha256": "a44758a0b45625e16064b6756a9f2d345ae12aa5949b658f03c0921dca119675",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:hep-th/0602194",
+      "url": "https://arxiv.org/pdf/hep-th/0602194v2",
+      "version_date": "17 Jul 2006",
+      "title": "Gravitational waves and cosmological braneworlds: a characteristic evolution scheme",
+      "sha256": "7c16cb381b36260f25d286c5b3e78c787675f0ee3bb89cc686dd87abd89b26f3",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:quant-ph/0609160",
+      "url": "https://arxiv.org/pdf/quant-ph/0609160v1",
+      "version_date": "20 Sep 2006",
+      "title": "Optimal quantum circuits for general phase estimation",
+      "sha256": "26539cfe2adfef88e9cc3e61170d69da7faadbb3f42f1a7282cf4120945cd68f",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:quant-ph/9808042",
+      "url": "https://arxiv.org/pdf/quant-ph/9808042v2",
+      "version_date": "1 Dec 1998",
+      "title": "Optimal Quantum Clocks",
+      "sha256": "ffc2f1be6dfa90b43f5112cf94debc635306fed21a0a45d84e661cfb832c8a37",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    }
+  ],
+  "inspire": [
+    {
+      "primary_id": "arxiv:hep-th/0108003",
+      "url": "https://inspirehep.net/literature/560938",
+      "dois": [
+        "10.1103/PhysRevD.65.023514"
+      ],
+      "title": "Bulk gravitational field and cosmological perturbations on the brane"
+    },
+    {
+      "primary_id": "arxiv:2612.09801",
+      "url": "https://inspirehep.net/literature/3238991",
+      "dois": [],
+      "title": "Linear perturbations of Anti-de Sitter with dissipative boundary conditions"
+    },
+    {
+      "primary_id": "arxiv:2612.16548",
+      "url": "https://inspirehep.net/literature/3241040",
+      "dois": [],
+      "title": "Fundamental Limits and Calibration-Free Spacetime Geometry of Gravitating Quantum Clocks"
+    },
+    {
+      "primary_id": "arxiv:2611.23407",
+      "url": "https://inspirehep.net/literature/3230797",
+      "dois": [],
+      "title": "Filling the interior of the light cone"
+    },
+    {
+      "primary_id": "arxiv:2408.03363",
+      "url": "https://inspirehep.net/literature/2816008",
+      "dois": [
+        "10.1103/6q7d-jz26"
+      ],
+      "title": "Proper time observables of general gravitational perturbations in laser interferometry-based gravitational wave detectors"
+    },
+    {
+      "primary_id": "arxiv:1906.09361",
+      "url": "https://inspirehep.net/literature/1741012",
+      "dois": [
+        "10.1103/PhysRevD.100.104034"
+      ],
+      "title": "Memory effect in anti–de Sitter spacetime"
+    },
+    {
+      "primary_id": "arxiv:hep-th/0305147",
+      "url": "https://inspirehep.net/literature/619043",
+      "dois": [
+        "10.1143/PTP.110.701"
+      ],
+      "title": "A Master equation for gravitational perturbations of maximally symmetric black holes in higher dimensions"
+    },
+    {
+      "primary_id": "arxiv:hep-th/0402184",
+      "url": "https://inspirehep.net/literature/645061",
+      "dois": [
+        "10.1088/0264-9381/21/12/012"
+      ],
+      "title": "Dynamics in nonglobally hyperbolic static space-times. 3. Anti-de Sitter space-time"
+    },
+    {
+      "primary_id": "arxiv:hep-th/0004160",
+      "url": "https://inspirehep.net/literature/526475",
+      "dois": [
+        "10.1103/PhysRevD.62.064022"
+      ],
+      "title": "Brane world cosmology: Gauge invariant formalism for perturbation"
+    },
+    {
+      "primary_id": "arxiv:hep-th/0409302",
+      "url": "https://inspirehep.net/literature/660700",
+      "dois": [
+        "10.1103/PhysRevD.71.023520"
+      ],
+      "title": "A Note on the wellposedness of scalar brane world cosmological perturbations"
+    },
+    {
+      "primary_id": "arxiv:2109.10586",
+      "url": "https://inspirehep.net/literature/1925761",
+      "dois": [
+        "10.1142/9789811269776_0053"
+      ],
+      "title": "Retarded potentials and radiation in odd dimensions"
+    },
+    {
+      "primary_id": "arxiv:1810.02487",
+      "url": "https://inspirehep.net/literature/1697102",
+      "dois": [
+        "10.1093/ptep/ptaa009"
+      ],
+      "title": "Energy conditions in arbitrary dimensions"
+    },
+    {
+      "primary_id": "arxiv:1303.3186",
+      "url": "https://inspirehep.net/literature/1223621",
+      "dois": [
+        "10.1103/PhysRevLett.111.051102"
+      ],
+      "title": "Time-Periodic Solutions in an Einstein AdS–Massless-Scalar-Field System"
+    },
+    {
+      "primary_id": "arxiv:1811.05485",
+      "url": "https://inspirehep.net/literature/1703591",
+      "dois": [
+        "10.1007/JHEP07(2019)042"
+      ],
+      "title": "Quantum Causal Influence"
+    }
+  ]
+}
