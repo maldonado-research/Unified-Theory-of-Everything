@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2026.12.18-candidate.45 — Tensor waves and matter
+
+- Propagated a [tensor pulse](checkpoint_2026_12_18/medium/PROPAGATION.md) through four mass profiles to the moving receiver and compared two numerical methods.
+- Derived a two-degree inverse, an [optical bound and pulse design](checkpoint_2026_12_18/medium/PRECISION.md). Reported the failure of finite estimates near the cloud edge.
+- Constructed materials with equal tensor response and [unequal scalar curvature response](checkpoint_2026_12_18/medium/SCALAR.md). Tested a static HDblast shell, thin layers and collisionless stress.
+
 ## TOE-GitHub-2026.12.18-candidate.44 — Full pulse budget and gravitational timing
 
 - Integrated the [complete switched source](checkpoint_2026_12_18/budget/COST.md) with two explicit tails and preparation times. Compared angular energy conditions with a bounded-gain clock construction and derived the thin-tail tradeoff.
