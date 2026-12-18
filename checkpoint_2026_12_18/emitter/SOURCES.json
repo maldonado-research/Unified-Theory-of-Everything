@@ -1,0 +1,1500 @@
+{
+  "date_utc": "2026-12-18",
+  "index": "Firecrawl research_search_papers",
+  "scope": "Targeted searches on AdS geodesics, kinetic theory, stress conservation, gravitational waves, elastic matter, material coordinates, wave maps, dynamical tides, oscillator reservoirs, tomography and unique continuation. Date filters record search inputs. The index may return fewer results than requested or versions outside the specified dates. Different identifiers may describe the same work. The versioned arXiv PDFs are a selection. Comparison is limited to specific passages in cited papers.",
+  "counts": {
+    "searches": 53,
+    "date_filtered": 12,
+    "ranked_hits": 529,
+    "distinct_primary_ids": 452,
+    "versioned_pdfs": 62,
+    "reused_pdf_files": 0,
+    "cited_in_comparison": 26
+  },
+  "queries": [
+    {
+      "k": 10,
+      "query": "Timelike geodesics anti de Sitter orbits exact coordinate time Klein coordinates conserved geodesics oscillator Cotăescu",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1009.6117",
+        "arxiv:1505.07973",
+        "arxiv:1505.07955",
+        "arxiv:gr-qc/0405095",
+        "pmid:18518268",
+        "arxiv:1702.06835",
+        "arxiv:1610.08212",
+        "arxiv:1902.00145",
+        "arxiv:1706.01785",
+        "arxiv:2604.05901"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "anti de Sitter special relativity relativistic Boltzmann equations kinetic gases particles Cartesians conserved quantities",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2106.09235",
+        "arxiv:1408.7048",
+        "arxiv:1802.01959",
+        "arxiv:cond-mat/0507311",
+        "pmcid:PMC7818102",
+        "arxiv:0901.1058",
+        "arxiv:1708.03148",
+        "arxiv:1703.04605",
+        "arxiv:1207.3977",
+        "arxiv:1202.4667"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "anti de Sitter timelike geodesic closed orbits periodic hyperboloid focusing geodesics",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1009.6117",
+        "arxiv:2609.15278",
+        "arxiv:1902.00145",
+        "arxiv:1602.07111",
+        "arxiv:1507.03602",
+        "arxiv:1505.07973",
+        "arxiv:1912.10320",
+        "arxiv:gr-qc/0408016",
+        "arxiv:gr-qc/0405095",
+        "arxiv:1402.6511"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "Einstein Vlasov negative cosmological constant static steady states shells massless",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2612.13982",
+        "arxiv:1610.08908",
+        "arxiv:2102.08170",
+        "arxiv:1704.08685",
+        "arxiv:1511.01290",
+        "arxiv:1409.5333",
+        "arxiv:2103.13714",
+        "arxiv:2001.08645",
+        "arxiv:0903.4092",
+        "arxiv:gr-qc/0112009"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "collisionless Vlasov Einstein equations massless AdS geodesic flow instability",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1704.08685",
+        "arxiv:1812.04274",
+        "arxiv:1812.04268",
+        "pmcid:PMC6507450",
+        "arxiv:1704.08681",
+        "pmcid:PMC7336248",
+        "arxiv:2612.09826",
+        "arxiv:2103.13714",
+        "arxiv:2003.03346",
+        "arxiv:1708.07191"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "Einstein Vlasov cosmology negative cosmological constant asymptotically anti-de Sitter",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.13982",
+        "arxiv:2612.09826",
+        "arxiv:2612.09801",
+        "arxiv:2611.28989",
+        "arxiv:2611.08587",
+        "arxiv:2610.27246",
+        "arxiv:2610.09436",
+        "arxiv:2410.04758",
+        "arxiv:2608.25860",
+        "arxiv:2608.24446"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "collisionless periodic evolutions geodesic flow Vlasov harmonic oscillator",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.09826",
+        "arxiv:2611.37638",
+        "arxiv:2611.23084",
+        "arxiv:2611.12831",
+        "arxiv:2611.12743",
+        "arxiv:2611.06527",
+        "arxiv:2307.12268",
+        "arxiv:2610.29017",
+        "arxiv:2610.23405",
+        "arxiv:2610.23740"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "geodesic motion Klauder anti de Sitter oscillators Cotăescu classical orbits conserved quantities",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:math-ph/0512084",
+        "arxiv:1505.07973",
+        "arxiv:1702.06835",
+        "arxiv:0709.2572",
+        "arxiv:1009.6117",
+        "arxiv:1706.01785",
+        "arxiv:1812.01381",
+        "arxiv:1505.07955",
+        "arxiv:0812.2428",
+        "pmid:18518268"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "Einstein cluster anti de Sitter periodic timelike geodesics Einstein Vlasov bound orbit",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1704.08685",
+        "arxiv:1812.04274",
+        "arxiv:gr-qc/0405095",
+        "arxiv:2103.13714",
+        "arxiv:1505.07973",
+        "arxiv:2008.05326",
+        "arxiv:1505.07955",
+        "arxiv:2507.20661",
+        "arxiv:2604.11844",
+        "arxiv:2202.10245"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "covariant worldline action dynamical tides neutron stars internal oscillators effective Lagrangian quadrupoles",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1608.01907",
+        "arxiv:2602.07115",
+        "arxiv:2610.18952",
+        "arxiv:2011.03508",
+        "arxiv:2611.14077",
+        "arxiv:2012.09637",
+        "arxiv:2103.06100",
+        "arxiv:1805.07266",
+        "arxiv:1602.00599",
+        "pmid:33216604"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "quadrupole internal dynamics effective action tidal response covariant worldline effective theory gravitation",
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmid:33216604",
+        "pmid:36179196",
+        "arxiv:2307.10391",
+        "arxiv:2212.13095",
+        "arxiv:1608.01907",
+        "arxiv:2611.14077",
+        "arxiv:2602.07115",
+        "arxiv:1805.07266",
+        "arxiv:2010.08559",
+        "pmid:33275008"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "gravitational dynamical tide neutron stars quadrupolar modes inspiral response worldline effective theory",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.22738",
+        "arxiv:2611.30466",
+        "arxiv:2611.22417",
+        "arxiv:2611.14077",
+        "arxiv:2611.14243",
+        "arxiv:2611.14628",
+        "arxiv:2602.04951",
+        "arxiv:2605.08569",
+        "arxiv:2604.21990",
+        "arxiv:2610.35602"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "relativistic elasticity gravity material action stored energy hyperbolicity elastic star",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.06782",
+        "arxiv:2611.40066",
+        "arxiv:2611.31819",
+        "arxiv:2611.26547",
+        "arxiv:2611.14243",
+        "arxiv:2303.05870",
+        "arxiv:2611.09974",
+        "arxiv:2610.36814",
+        "arxiv:2610.32757",
+        "arxiv:2610.18952"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "causal relativistic elasticity generally covariant action stored energy material elasticity longitudinal transverse waves",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2004.03641",
+        "arxiv:gr-qc/0211054",
+        "arxiv:2202.00043",
+        "arxiv:1912.08221",
+        "arxiv:2605.28932",
+        "arxiv:gr-qc/0605025",
+        "arxiv:2409.10602",
+        "arxiv:2301.09437",
+        "arxiv:1107.2551",
+        "arxiv:0707.0110"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "Einstein equations relativistic elasticity self gravitating solids hyperbolicity constitutive laws",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2004.03641",
+        "arxiv:gr-qc/0605025",
+        "arxiv:2107.12272",
+        "arxiv:gr-qc/0211054",
+        "arxiv:gr-qc/0611108",
+        "arxiv:1107.2551",
+        "arxiv:1410.4894",
+        "arxiv:2307.03146",
+        "arxiv:gr-qc/0603103",
+        "arxiv:2202.00043"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "relativistic elasticity time dependent stresses gravitational waves Einstein nonspherical perturbations spheres",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2605.28932",
+        "arxiv:2210.04618",
+        "arxiv:0803.3804",
+        "arxiv:gr-qc/0602078",
+        "arxiv:2403.16550",
+        "arxiv:2407.07547",
+        "arxiv:gr-qc/0501041",
+        "arxiv:astro-ph/0001136",
+        "arxiv:gr-qc/0305058",
+        "arxiv:2004.03641"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "anti de Sitter gravitational radiation source particles master equation Kodama Ishibashi higher dimensions",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:hep-th/0308128",
+        "arxiv:1909.04049",
+        "arxiv:1501.06570",
+        "arxiv:2609.31928",
+        "arxiv:hep-th/0305147",
+        "arxiv:hep-th/0411267",
+        "arxiv:1809.05144",
+        "arxiv:1504.07580",
+        "arxiv:1512.00723",
+        "arxiv:1306.4927"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "Klein Gordon sources time periodic AdS gravitational waves autonomous oscillons massless standing waves geons",
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmid:23952381",
+        "pmcid:PMC5684349",
+        "arxiv:1303.3186",
+        "arxiv:1708.09228",
+        "arxiv:1312.7562",
+        "arxiv:1612.00042",
+        "arxiv:1705.03065",
+        "arxiv:1701.07804",
+        "arxiv:1707.00952",
+        "arxiv:hep-th/0609023"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "gravitational radiation AdS timelike source emission dynamical quadrupole",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.26662",
+        "arxiv:2612.13617",
+        "arxiv:2612.06194",
+        "arxiv:2612.02501",
+        "arxiv:2611.27195",
+        "arxiv:2611.07596",
+        "arxiv:2611.09975",
+        "arxiv:2610.41247",
+        "arxiv:2610.37525",
+        "arxiv:2610.24303"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "relativistic fluid action causal matter adiabatic clocks and cosmological Einstein solids",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.22816",
+        "arxiv:2612.04493",
+        "arxiv:2611.28735",
+        "arxiv:2611.16864",
+        "arxiv:2611.13100",
+        "arxiv:2611.13269",
+        "arxiv:2610.34341",
+        "arxiv:2512.25053",
+        "arxiv:2610.02416",
+        "arxiv:2412.21093"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "conserved stress tensor null energy condition compact support vacuum conservation theorem general relativity",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1406.5915",
+        "arxiv:gr-qc/0404074",
+        "arxiv:gr-qc/9712019",
+        "arxiv:gr-qc/9602052",
+        "arxiv:0710.5618",
+        "arxiv:1412.3808",
+        "arxiv:0705.3193",
+        "arxiv:gr-qc/9703001",
+        "arxiv:2109.11567",
+        "arxiv:2301.00826"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "dominant energy condition compact stress virial spacetime theorem conserved forces",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.21104",
+        "arxiv:2612.19023",
+        "arxiv:2612.17621",
+        "arxiv:2612.04127",
+        "arxiv:2612.03733",
+        "arxiv:2611.34800",
+        "arxiv:2611.33076",
+        "arxiv:2611.19617",
+        "arxiv:2603.01543",
+        "arxiv:2605.03428"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "Figotin Schenker Hamiltonian extension hidden strings conservative dispersive dissipative systems baths",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:math-ph/0608003",
+        "arxiv:math-ph/0604001",
+        "arxiv:1704.02448",
+        "arxiv:2507.18658",
+        "arxiv:2404.09284",
+        "arxiv:1705.00498",
+        "pmid:41998996",
+        "arxiv:math-ph/0404070",
+        "pmid:34232645",
+        "arxiv:1210.2745"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "canonical oscillator reservoir macroscopic field theory susceptibility classical quantization dielectric field Huttner Barnett",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1304.0977",
+        "pmid:9911965",
+        "arxiv:1207.0090",
+        "arxiv:0801.1902",
+        "arxiv:1612.00289",
+        "arxiv:quant-ph/0407045",
+        "pmid:9913735",
+        "arxiv:quant-ph/0409161",
+        "arxiv:0911.2736",
+        "arxiv:2610.31406"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "material coordinates maps spacetime body action relativistic elasticity covariant configuration metric",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2004.03641",
+        "arxiv:gr-qc/0211054",
+        "arxiv:2202.06560",
+        "arxiv:2511.18383",
+        "arxiv:2308.07963",
+        "arxiv:gr-qc/0605025",
+        "arxiv:2301.09437",
+        "arxiv:1107.2551",
+        "arxiv:2512.19143",
+        "arxiv:0903.4096"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "wave maps Einstein sigma model stress energy identity wave map Minkowski curved spacetime",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2201.00671",
+        "arxiv:1311.4495",
+        "arxiv:1305.2110",
+        "pmcid:PMC11832623",
+        "arxiv:math/0605023",
+        "arxiv:0909.3085",
+        "arxiv:1511.09371",
+        "pmcid:PMC6190925",
+        "pmcid:PMC11703941",
+        "arxiv:math-ph/9910026"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "material reference systems general relativity clocks dust action covariant scalar labels",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:gr-qc/9509026",
+        "arxiv:0711.0119",
+        "arxiv:2307.09338",
+        "arxiv:2412.20520",
+        "arxiv:1808.10469",
+        "arxiv:0711.0115",
+        "arxiv:2609.22890",
+        "arxiv:2010.15445",
+        "arxiv:2612.28868"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "effective field theory solids relativistic solids internal fields Lagrangian phonon strain",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2204.06672",
+        "arxiv:1807.07474",
+        "arxiv:2006.05429",
+        "arxiv:1910.05281",
+        "pmid:35749174",
+        "arxiv:cond-mat/9709298",
+        "arxiv:2503.16390",
+        "arxiv:1307.0517",
+        "arxiv:2112.13873",
+        "arxiv:1807.08771"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "relativistic continuum viscoelasticity fluctuation constitutive relations elastic waves symmetry",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.19183",
+        "arxiv:2611.39788",
+        "arxiv:2611.40066",
+        "arxiv:2611.35027",
+        "pmcid:PMC13804401",
+        "arxiv:2611.18871",
+        "arxiv:2611.09314",
+        "arxiv:2303.05870",
+        "arxiv:2507.13030",
+        "pmid:43074226"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "harmonic oscillator reservoir susceptibility initial conditions homogeneous solution noise polarization macroscopic QED Philbin",
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC12617716",
+        "pmid:9903081",
+        "arxiv:1501.06594",
+        "arxiv:physics/9610001",
+        "arxiv:2303.04829",
+        "arxiv:quant-ph/0306061",
+        "arxiv:1205.2545",
+        "arxiv:2611.11557",
+        "arxiv:2504.12485",
+        "arxiv:2202.01819"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "elastic metamaterial resonators microstructure strain coupling oscillator mass in mass equations",
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC5764965",
+        "pmcid:PMC8432458",
+        "arxiv:1612.03130",
+        "arxiv:2306.13096",
+        "arxiv:1911.00455",
+        "arxiv:1909.09039",
+        "pmcid:PMC4804290",
+        "pmcid:PMC13764138",
+        "pmid:25417671",
+        "pmcid:PMC5014117"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "compact support compactness positive conserved stress energy tensor Minkowski virial theorem conservation",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:gr-qc/0404074",
+        "arxiv:2612.04127",
+        "arxiv:astro-ph/0312414",
+        "arxiv:1811.09844",
+        "arxiv:2504.00064",
+        "arxiv:1406.5915",
+        "arxiv:0807.3620",
+        "arxiv:2508.00487",
+        "arxiv:1306.0722",
+        "arxiv:0812.4001"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "dynamical Einstein elasticity stress energy first integral relativistic actions matter material coordinates pressure compact bodies",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2004.03641",
+        "arxiv:2107.12272",
+        "arxiv:2107.06643",
+        "pmcid:PMC8391829",
+        "arxiv:gr-qc/0605025",
+        "arxiv:gr-qc/0304012",
+        "arxiv:1410.4894",
+        "arxiv:1703.03289",
+        "arxiv:2605.25417",
+        "arxiv:1107.2551"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "hidden modes mechanical resonator field coupling spacetime wave Lagrangian covariant Casimir polarization reservoir oscillator fields",
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmid:23160956",
+        "pmid:19661913",
+        "pmid:30735421",
+        "arxiv:2202.01819",
+        "pmcid:PMC13484937",
+        "pmcid:PMC8433440",
+        "arxiv:2204.08238",
+        "arxiv:1011.3067",
+        "arxiv:1711.07072",
+        "arxiv:1706.04134"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "boundary observability wave string observation 1D d'Alembert characteristic solution controllability",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2101.00473",
+        "arxiv:1702.04818",
+        "arxiv:1803.08254",
+        "arxiv:2308.04906",
+        "arxiv:1505.05720",
+        "arxiv:1612.00332",
+        "arxiv:1607.01527",
+        "arxiv:1602.07567",
+        "arxiv:0908.1302",
+        "arxiv:1112.4297"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "covariant tidal resonances dynamical stars elastic matter gravitation nonradial response relativistic",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.24507",
+        "arxiv:2612.22738",
+        "arxiv:2612.04617",
+        "arxiv:2611.31172",
+        "arxiv:2611.30466",
+        "arxiv:2611.22417",
+        "arxiv:2611.14243",
+        "arxiv:2611.14077",
+        "arxiv:2602.04951",
+        "arxiv:2611.14628"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "analytic moments Vlasov harmonic trap breathing mode geodesics collisionless gas",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1209.3863",
+        "arxiv:cond-mat/0305624",
+        "arxiv:0705.3603",
+        "arxiv:cond-mat/9907370",
+        "arxiv:0902.0734",
+        "arxiv:1807.02541",
+        "arxiv:0806.4895",
+        "arxiv:0804.3676",
+        "arxiv:1608.08417",
+        "arxiv:cond-mat/0111562"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "AdS spherical shell global anti de Sitter gravitational waves sources nonradial ejecta causal source",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1602.03535",
+        "arxiv:2405.08062",
+        "arxiv:1701.09100",
+        "arxiv:hep-th/9905227",
+        "arxiv:1407.5597",
+        "arxiv:gr-qc/0306002",
+        "arxiv:0808.0910",
+        "arxiv:hep-th/0512074",
+        "arxiv:hep-th/0310282",
+        "arxiv:gr-qc/9710049"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "relativistic rigid elastic fluids Natario scalar massless fields inclusion energy conditions",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2504.20332",
+        "pmcid:PMC8622313",
+        "arxiv:gr-qc/0401115",
+        "arxiv:gr-qc/0003025",
+        "arxiv:hep-th/0003095",
+        "arxiv:2609.36211",
+        "arxiv:astro-ph/0703744",
+        "arxiv:1605.05304",
+        "arxiv:1407.7293",
+        "arxiv:0811.0578"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "harmonic oscillator phase space tomography quadrature distributions rotated Radon moments trigonometric polynomial quantum optics",
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC8146045",
+        "arxiv:0912.3384",
+        "arxiv:1104.3857",
+        "arxiv:quant-ph/9609026",
+        "arxiv:quant-ph/9607021",
+        "arxiv:2104.09721",
+        "pmid:9913780",
+        "arxiv:quant-ph/9706024",
+        "arxiv:1903.00882",
+        "arxiv:1204.0670"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "quantum homodyne tomography finite angle Radon transform moments reconstruction trigonometric polynomial Helgason Ludwig conditions",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:quant-ph/9706024",
+        "arxiv:quant-ph/0311097",
+        "arxiv:math/0611117",
+        "arxiv:1107.0526",
+        "pmcid:PMC5541827",
+        "arxiv:2401.09978",
+        "arxiv:quant-ph/0511173",
+        "arxiv:quant-ph/0511044",
+        "pmcid:PMC7064107",
+        "arxiv:quant-ph/0101051"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "classical phase space tomography beam emittance rotation projections phase advances distribution reconstruction accelerator",
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmid:42012313",
+        "arxiv:2102.08028",
+        "pmcid:PMC7878911",
+        "arxiv:1311.6533",
+        "arxiv:1301.6765",
+        "arxiv:1811.04114",
+        "arxiv:2209.00814",
+        "arxiv:2603.02733",
+        "arxiv:1910.10515",
+        "arxiv:2505.13724"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "discrete tomography finite angles quadrature projection moments moments reconstruction null space ghosts Radon transform",
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC12250546",
+        "arxiv:1707.05231",
+        "pmid:21435983",
+        "arxiv:1006.1965",
+        "arxiv:2010.05868",
+        "arxiv:1211.2379",
+        "pmid:19269094",
+        "arxiv:1101.0076",
+        "pmid:9914096",
+        "pmid:18285131"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "homodyne tomography rotation quadrature moments reconstruction angles",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2611.36981",
+        "arxiv:2410.02583",
+        "arxiv:2611.09322",
+        "arxiv:2611.07776",
+        "pmcid:PMC13766364",
+        "arxiv:2609.39941",
+        "pmcid:PMC13598319",
+        "arxiv:2610.00210",
+        "arxiv:2609.15662",
+        "arxiv:2609.11868"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "moments quadrature optical tomogram time evolution harmonic oscillator polynomial conditions Radon",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1104.3857",
+        "pmcid:PMC7517105",
+        "arxiv:2510.21225",
+        "arxiv:1507.03724",
+        "arxiv:quant-ph/9706024",
+        "pmcid:PMC8160885",
+        "pmcid:PMC11202595",
+        "arxiv:quant-ph/9609026",
+        "pmcid:PMC10216897",
+        "arxiv:quant-ph/0511173"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "Laurent Léautaud unique continuation wave equations Tataru time independent coefficients qualitative tutorial finite time",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2307.02155",
+        "arxiv:1506.04318",
+        "arxiv:1506.04254",
+        "arxiv:1603.08778",
+        "arxiv:2210.04634",
+        "arxiv:2502.13040",
+        "arxiv:2302.05215",
+        "arxiv:1901.02864",
+        "arxiv:2401.14820",
+        "arxiv:1406.7798"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "quantitative unique continuation waves partially analytic coefficients Laurent Léautaud",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1506.04254",
+        "arxiv:2302.05215",
+        "arxiv:1603.08778",
+        "arxiv:2210.04634",
+        "arxiv:2502.13040",
+        "arxiv:2107.00494",
+        "arxiv:2401.14820",
+        "arxiv:1704.01446",
+        "arxiv:1406.7798",
+        "arxiv:2201.06010"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "Léautaud geodesic wave control unique continuation and propagation Carleman estimates",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.19750",
+        "arxiv:2612.12119",
+        "arxiv:2612.08915",
+        "arxiv:2612.02102",
+        "arxiv:2611.22747",
+        "arxiv:2611.11410",
+        "arxiv:2511.17468",
+        "arxiv:2611.09963",
+        "arxiv:2610.38933",
+        "arxiv:2610.27658"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "elasticity compressed pre stressed surface instability Biot Rayleigh waves surface wrinkling free boundary",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2310.04745",
+        "pmcid:PMC6452033",
+        "pmid:38134776",
+        "pmcid:PMC2516952",
+        "arxiv:2312.10162",
+        "arxiv:1304.6751",
+        "arxiv:1803.03757",
+        "arxiv:2504.19932",
+        "arxiv:2003.07245",
+        "pmid:42003494"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "hyperbolic elastodynamics Rayleigh surface waves Lopatinskii stability boundary estimates Hamiltonian nonlinear variational",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:1801.00323",
+        "arxiv:1604.04546",
+        "arxiv:1304.6751",
+        "arxiv:1509.02611",
+        "arxiv:1308.6686",
+        "arxiv:math/0511066",
+        "arxiv:1804.07850",
+        "arxiv:2506.23572",
+        "arxiv:1203.0479",
+        "arxiv:2305.19880"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "elastodynamics elastic waves degenerate density physical vacuum free boundary compressible fluid weighted estimates",
+      "sort": "relevance",
+      "ranked_ids": [
+        "arxiv:2102.07979",
+        "arxiv:1705.11120",
+        "arxiv:0706.3825",
+        "arxiv:1804.07850",
+        "arxiv:2503.16758",
+        "arxiv:1701.03987",
+        "arxiv:1407.6111",
+        "pmcid:PMC9226119",
+        "arxiv:1511.02366",
+        "arxiv:2611.40066"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "physical vacuum relativistic Euler weighted Sobolev boundary degeneracy estimates",
+      "sort": "relevance",
+      "ranked_ids": [
+        "pmcid:PMC9226119",
+        "arxiv:2411.13726",
+        "arxiv:1003.4721",
+        "arxiv:1301.7121",
+        "arxiv:0910.3136",
+        "arxiv:0806.1782",
+        "arxiv:1402.3640",
+        "arxiv:1511.07467",
+        "arxiv:2411.17153",
+        "arxiv:1701.03987"
+      ]
+    },
+    {
+      "k": 10,
+      "query": "elastodynamics free boundary weighted physical vacuum Euler compressible elastic stress Taylor sign ill-posedness",
+      "from": "2025-01-01",
+      "to": "2026-12-18",
+      "sort": "date_desc",
+      "ranked_ids": [
+        "arxiv:2612.20308",
+        "arxiv:2612.18132",
+        "arxiv:2612.13466",
+        "arxiv:2612.10248",
+        "arxiv:2611.40066",
+        "arxiv:2611.20525",
+        "arxiv:2611.19555",
+        "arxiv:2611.15083",
+        "arxiv:2601.06620",
+        "arxiv:2610.32893"
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "primary_id": "arxiv:gr-qc/0211054",
+      "url": "https://arxiv.org/pdf/gr-qc/0211054v2",
+      "version_date": "28 Apr 2003",
+      "title": "Relativistic Elasticity",
+      "sha256": "28718eb228629eb48109de538bc60334c3dff487022120fd7b3ee719add9cb79",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:math-ph/0604001",
+      "url": "https://arxiv.org/pdf/math-ph/0604001v2",
+      "version_date": "6 Feb 2007",
+      "title": "Hamiltonian extension and eigenfunctions for a time dispersive dissipative string",
+      "sha256": "bcdc181fc0d2cd2fdd7d76ff4813bcbaa4b6e064c46888c635f5bb613467765e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:gr-qc/0605025",
+      "url": "https://arxiv.org/pdf/gr-qc/0605025v1",
+      "version_date": "4 May 2006",
+      "title": "Relativistic elastodynamics",
+      "sha256": "08c869849d89698536911751b8326703382e5fe7f130ca1cc8260eba1c29709d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:math-ph/0608003",
+      "url": "https://arxiv.org/pdf/math-ph/0608003v2",
+      "version_date": "15 Jan 2007",
+      "title": "Hamiltonian structure for dispersive and dissipative dynamical systems",
+      "sha256": "32cfb336f8a34d2e9b8292c893d638f15e5d8860d4ec99b6d4265652775758ec",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:0912.3384",
+      "url": "https://arxiv.org/pdf/0912.3384v1",
+      "version_date": "17 Dec 2009",
+      "title": "On the complementarity of the quadrature observables",
+      "sha256": "841d11cbfa4658913aa51baff3b6d1f269daa39366f73c68e33a6c7c88c9567e",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1104.3857",
+      "url": "https://arxiv.org/pdf/1104.3857v2",
+      "version_date": "17 Aug 2011",
+      "title": "Measuring microwave quantum states: tomogram and moments",
+      "sha256": "b8c3bc1ba9b1c16be8b3e0596f9dae0a32b908ca0657df9ca99d43529ba9ee5c",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1107.0526",
+      "url": "https://arxiv.org/pdf/1107.0526v3",
+      "version_date": "11 Nov 2011",
+      "title": "Optical homodyne tomography with polynomial series expansion",
+      "sha256": "91cc47445c12deda044afae5323d29457e0befc1f0aab1c631828b777552ccbe",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1303.3186",
+      "url": "https://arxiv.org/pdf/1303.3186v2",
+      "version_date": "6 Apr 2013",
+      "title": "Time-periodic solutions in Einstein AdS - massless scalar field system",
+      "sha256": "4974b28ea211f38c41e5331ceaad0127955593c597a343c119c51eba64cd2c49",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1304.6751",
+      "url": "https://arxiv.org/pdf/1304.6751v1",
+      "version_date": "24 Apr 2013",
+      "title": "Surface waves in a deformed isotropic hyperelastic material subject to an isotropic internal constraint",
+      "sha256": "0dafd4781521e8bab96a801ec6d9de21d9b49c384afab3ce41bd6a66d228ab11",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1305.2110",
+      "url": "https://arxiv.org/pdf/1305.2110v1",
+      "version_date": "8 May 2013",
+      "title": "Harmonic and Wave Maps Coupled with Einstein's gravitation",
+      "sha256": "e5e8ce72d3d84cd6d9d2df304515babfa74dfe2106806632dd0b2a16399581d1",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1307.0517",
+      "url": "https://arxiv.org/pdf/1307.0517v1",
+      "version_date": "1 Jul 2013",
+      "title": "Relativistic Fluids, Superfluids, Solids and Supersolids from a Coset Construction",
+      "sha256": "3c83a66479470e98d8dc55d63b762c42d84a3353315009d77c4cdeab54ebedd3",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1311.6533",
+      "url": "https://arxiv.org/pdf/1311.6533v1",
+      "version_date": "26 Nov 2013",
+      "title": "A review of beam tomography research at Daresbury Laboratory",
+      "sha256": "1129f3da828c5687ac031e0f739463d2e8802da09b01e747d4cb53f4e0b88da9",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1406.5915",
+      "url": "https://arxiv.org/pdf/1406.5915v3",
+      "version_date": "28 Feb 2015",
+      "title": "The vacuum conservation theorem",
+      "sha256": "765248076f66215650d14c23ef101e9e9d4b52b1c51f062fca95c163d3a29bd7",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1409.5333",
+      "url": "https://arxiv.org/pdf/1409.5333v1",
+      "version_date": "18 Sep 2014",
+      "title": "Static solutions to the Einstein-Vlasov system with non-vanishing cosmological constant",
+      "sha256": "f0059d347a4e3b5ee29e60273524eb5d4bd74be97169b9cc838e94e5c087ca11",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1410.4894",
+      "url": "https://arxiv.org/pdf/1410.4894v1",
+      "version_date": "18 Oct 2014",
+      "title": "Dynamical compact elastic bodies in general relativity",
+      "sha256": "51aea85a82f25495561ee455689e3810470346be68ef6f09d1f540c26474818f",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1501.06594",
+      "url": "https://arxiv.org/pdf/1501.06594v1",
+      "version_date": "26 Jan 2015",
+      "title": "Dissipative noninteracting scalar field theory: A covariant formulation",
+      "sha256": "47bec2c13275d77c2572fcc1a05d72c028e9a51681ef65cb444dce9b70470c3a",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1506.04254",
+      "url": "https://arxiv.org/pdf/1506.04254v1",
+      "version_date": "13 Jun 2015",
+      "title": "Quantitative unique continuation for operators with partially analytic coefficients. Application to approximate control for waves",
+      "sha256": "adec7fbca5392cf9b10984344055ba5bd807db5f1b8cb4a021a9febe8c10c3dd",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1506.04318",
+      "url": "https://arxiv.org/pdf/1506.04318v2",
+      "version_date": "14 Aug 2015",
+      "title": "Stability of the unique continuation for the wave operator via Tataru inequality and applications",
+      "sha256": "128a64a52d6e575dccc3ba6ba63654577ba760816a93cc3f9ff009527d80eeca",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1602.03535",
+      "url": "https://arxiv.org/pdf/1602.03535v3",
+      "version_date": "23 Jul 2016",
+      "title": "Two worlds collide: Interacting shells in AdS spacetime and chaos",
+      "sha256": "fc09d24da27ad74a7d469bd2cfb493b0e6ac99621963eaa4e16c0667d5b1464a",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1602.07111",
+      "url": "https://arxiv.org/pdf/1602.07111v1",
+      "version_date": "23 Feb 2016",
+      "title": "Every timelike geodesic in anti--de Sitter spacetime is a circle of the same radius",
+      "sha256": "54a1c8836868c8f4a507ea91d846c7050eeb543f87235caf61aa9c21c616068c",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1604.04546",
+      "url": "https://arxiv.org/pdf/1604.04546v1",
+      "version_date": "15 Apr 2016",
+      "title": "Geometric optics for surface waves in nonlinear elasticity",
+      "sha256": "8af560e5e50c0ca101e52c7100bedc652a07cbad0da25cb92f7de2dfd25e7da1",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1608.01907",
+      "url": "https://arxiv.org/pdf/1608.01907v2",
+      "version_date": "15 Nov 2016",
+      "title": "Dynamical Tides in General Relativity: Effective Action and Effective-One-Body Hamiltonian",
+      "sha256": "f338af0f07b455f4e8f02f830a278e9ede36cfa4c8c0208e7df685c7912d07c6",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1610.08212",
+      "url": "https://arxiv.org/pdf/1610.08212v3",
+      "version_date": "30 Jan 2017",
+      "title": "Coset construction of AdS particle dynamics",
+      "sha256": "c8826042e4d54ecc29c2206365ab3c1bfde4d6aea66bf265a31f7cc77ec23792",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1701.07804",
+      "url": "https://arxiv.org/pdf/1701.07804v2",
+      "version_date": "30 Mar 2017",
+      "title": "Higher order perturbations of Anti-de Sitter space and time-periodic solutions of vacuum Einstein equations",
+      "sha256": "fd69708c1fd1e43f44d4f6914ac673b18b6ebaaeb1c8ca97848d5e1555f37834",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1701.09100",
+      "url": "https://arxiv.org/pdf/1701.09100v3",
+      "version_date": "16 May 2017",
+      "title": "Gravitational geons in asymptotically anti-de Sitter spacetimes",
+      "sha256": "02d4ca21b3160b385a5e05d76d5cabccd855a439ea1417092eb892a1104ac222",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1702.06835",
+      "url": "https://arxiv.org/pdf/1702.06835v2",
+      "version_date": "14 May 2017",
+      "title": "Physical meaning of the conserved quantities on anti-de Sitter geodesics",
+      "sha256": "0db36e6d79932f44de7916db94fc7bb10987fbbe0d160df061715ca61d1d437d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1705.11120",
+      "url": "https://arxiv.org/pdf/1705.11120v3",
+      "version_date": "18 Sep 2017",
+      "title": "Well-posedness of the free boundary problem in compressible elastodynamics",
+      "sha256": "e6539b2cceca7dd1a75e315905086eb74e0f25f2184a2bba71f8d4680d8fb40d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1706.01785",
+      "url": "https://arxiv.org/pdf/1706.01785v4",
+      "version_date": "6 Aug 2017",
+      "title": "Anti-de Sitter relativity",
+      "sha256": "8d84ae1ee2b0d3f94ee13527f8ef495d54cce59360dfcae91b397a558f078c58",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1708.09228",
+      "url": "https://arxiv.org/pdf/1708.09228v2",
+      "version_date": "10 Oct 2017",
+      "title": "Anti-de Sitter geon families",
+      "sha256": "4750d6c7bf519d7aaff1c9fc1d341cb37cfa166e0f8650fc8ab7194929906aec",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1801.00323",
+      "url": "https://arxiv.org/pdf/1801.00323v1",
+      "version_date": "31 Dec 2017",
+      "title": "Geometric optics for Rayleigh wavetrains in d-dimensional nonlinear elasticity",
+      "sha256": "bea3d75d01482d0e516d1f950e38188fdd894e69af62455e990ffd363368e573",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:1802.01959",
+      "url": "https://arxiv.org/pdf/1802.01959v4",
+      "version_date": "14 Apr 2019",
+      "title": "Collective classical motion on hyperbolic spacetimes of any dimensions",
+      "sha256": "382f6b9b6e4ed3c0239d60955ac2f22e4d41ff690c2bdc98287ce362105b1492",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1812.04268",
+      "url": "https://arxiv.org/pdf/1812.04268v1",
+      "version_date": "11 Dec 2018",
+      "title": "A proof of the instability of AdS for the Einstein--massless Vlasov system",
+      "sha256": "fca33b20d28c797fe6a7d654a40014257517764b6d079a83a412dd0f20abe880",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:1912.08221",
+      "url": "https://arxiv.org/pdf/1912.08221v2",
+      "version_date": "19 Apr 2020",
+      "title": "Rigid elastic solids in relativity",
+      "sha256": "6f1dda3413dbe4119061a76d5f4e74c96495680ae4be46ab072b05d1a88b0933",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2004.03641",
+      "url": "https://arxiv.org/pdf/2004.03641v2",
+      "version_date": "2 Feb 2021",
+      "title": "Elasticity Theory in General Relativity",
+      "sha256": "a30579e83a5804647788863c454f6c7e41446fb8d6a540ac4dacf054d6d5c62d",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2101.00473",
+      "url": "https://arxiv.org/pdf/2101.00473v5",
+      "version_date": "5 Dec 2021",
+      "title": "Sidewise control of 1-d waves",
+      "sha256": "1402300a070b57c1d1252a9bd3e4d6bc7d2ac05beaff392f30a31ae8841ae054",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2103.13714",
+      "url": "https://arxiv.org/pdf/2103.13714v4",
+      "version_date": "29 Jun 2021",
+      "title": "Thermal equilibrium states and instability of self-gravitating particles in an asymptotically AdS spacetime",
+      "sha256": "3d5a0eb2fb0cdd8a73b299dfec00c319426f601509a6d65ef762c60c595ee973",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2106.09235",
+      "url": "https://arxiv.org/pdf/2106.09235v2",
+      "version_date": "2 Mar 2022",
+      "title": "An introduction to the relativistic kinetic theory on curved spacetimes",
+      "sha256": "b188edc6bc36b43db34d3c0b8cd8af719171d8e11956ce44118584b7d461ff63",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2107.12272",
+      "url": "https://arxiv.org/pdf/2107.12272v3",
+      "version_date": "3 Jun 2022",
+      "title": "Compact elastic objects in general relativity",
+      "sha256": "ea381f3e1bfb954d99cc377456eb8098d109f1678f4c2fb40052e22a8c8da134",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2202.06560",
+      "url": "https://arxiv.org/pdf/2202.06560v2",
+      "version_date": "20 Sep 2024",
+      "title": "General relativistic Lagrangian continuum theories -- Part I: reduced variational principles and junction conditions for hydrodynamics and elasticity",
+      "sha256": "7ba86eb420a6501e0f579ec581418fdcac6855c8077c183ccc1adf9fa01bfade",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2204.06672",
+      "url": "https://arxiv.org/pdf/2204.06672v2",
+      "version_date": "31 Aug 2022",
+      "title": "Effective Field Theory of Gravitating Continuum: Solids, Fluids, and Aether Unified",
+      "sha256": "7400e4a1950b26bd425b8e77c39444d9b49e601cb45a3a7ec548502bec41885a",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2302.05215",
+      "url": "https://arxiv.org/pdf/2302.05215v1",
+      "version_date": "10 Feb 2023",
+      "title": "Whispering gallery modes for a transmission problem",
+      "sha256": "fc415fe31ae7858eb39f9250fa50652f2196d07f87f71a49eb6ca2503ecd8e7a",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2303.05870",
+      "url": "https://arxiv.org/pdf/2303.05870v3",
+      "version_date": "4 Nov 2026",
+      "title": "Relativistic Elasticity II",
+      "sha256": "55bdc55764e236a8a03af93e77b328b4c0bdb241a0437940fe7d1549efd5df74",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2307.02155",
+      "url": "https://arxiv.org/pdf/2307.02155v1",
+      "version_date": "5 Jul 2023",
+      "title": "Lectures on unique continuation for waves",
+      "sha256": "4bbd415d119914391e608f73107d83bb7e1aa0f15b4e4d3d6256ba0b70104fa2",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2310.04745",
+      "url": "https://arxiv.org/pdf/2310.04745v2",
+      "version_date": "28 Jun 2025",
+      "title": "Incremental dynamics of prestressed viscoelastic solids and its applications in shear wave elastography",
+      "sha256": "1beda7c9d4c4567bcf0ed1ee812647e39718c2fb0d7e72f663e7194a2304f56b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2411.13726",
+      "url": "https://arxiv.org/pdf/2411.13726v1",
+      "version_date": "20 Nov 2024",
+      "title": "A priori estimates for the linearized relativistic Euler equations with a physical vacuum boundary and an ideal gas equation of state",
+      "sha256": "59a179e73ff2c9ce73162d2bda5d89f34e0080bc0e12b570b92dcc87d7d3a5b8",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2504.20332",
+      "url": "https://arxiv.org/pdf/2504.20332v2",
+      "version_date": "21 Jul 2025",
+      "title": "Solitons and singularities in relativistic ultrastiff fluids",
+      "sha256": "a6ddda9f03e1a82c08d1451ad47c1cb02e18a06affb5e9b787bce0478730d8d2",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2507.20661",
+      "url": "https://arxiv.org/pdf/2507.20661v1",
+      "version_date": "28 Jul 2025",
+      "title": "Geometric reflective boundary conditions for asymptotically Anti-de Sitter spaces",
+      "sha256": "4c59f76ce3a31cb65f42e03392e4a0838bcf01a7b0157422373ee5335c32f25b",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2605.08569",
+      "url": "https://arxiv.org/pdf/2605.08569v2",
+      "version_date": "6 Nov 2026",
+      "title": "Relativistic mode sums for neutron-star tidal response",
+      "sha256": "a69e14a7b007782d784fb3bea7cf44d2fced526ba3e95f888d08cd31a767f090",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2605.25417",
+      "url": "https://arxiv.org/pdf/2605.25417v3",
+      "version_date": "17 Sep 2026",
+      "title": "Relativistic elastic shells: material support and cavity geometry",
+      "sha256": "2d894b74f2e0e02db26fba9586fcdc998030569849407f77c33297e49ff87b72",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2605.28932",
+      "url": "https://arxiv.org/pdf/2605.28932v3",
+      "version_date": "1 Dec 2026",
+      "title": "Relativistic Elastic Response to Gravitational Waves: Explicit Solutions for a Rectangular Plate",
+      "sha256": "d17bca5aae19bdf3f9f2b32c8589658428fb6857d3217fd55e10d9da489086d5",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2609.31928",
+      "url": "https://arxiv.org/pdf/2609.31928v1",
+      "version_date": "25 Sep 2026",
+      "title": "General Relativity with Finite Boundaries",
+      "sha256": "4e9048e7dc3bd6bc054977667a60e247f5bab99421dd088ea6caa6a8ca796554",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.14077",
+      "url": "https://arxiv.org/pdf/2611.14077v2",
+      "version_date": "3 Dec 2026",
+      "title": "Renormalized dynamical tidal response of neutron stars in binary dynamics",
+      "sha256": "5656fd555808728d9d93601c47d540658712eb13a6e9a6f89b62667ab29c1b81",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2611.15083",
+      "url": "https://arxiv.org/pdf/2611.15083v1",
+      "version_date": "11 Nov 2026",
+      "title": "Rayleigh--Taylor instability and Hadamard ill-posedness for the rotating free-boundary Euler equations in three dimensions",
+      "sha256": "c5941f96d2df509d1c36c2aaa9ac562f1017c1cc93bea90c70686e7bff01aa2f",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.22417",
+      "url": "https://arxiv.org/pdf/2611.22417v1",
+      "version_date": "17 Nov 2026",
+      "title": "Relativistic tidal excitation of g- and i-modes in neutron star binaries",
+      "sha256": "c6e3a233fe11dcde026d21683e43cfda86d0ee5923617dda3f880af9f3b87753",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.35027",
+      "url": "https://arxiv.org/pdf/2611.35027v1",
+      "version_date": "24 Nov 2026",
+      "title": "Theory of viscoelasticity and sound speed",
+      "sha256": "d6438967003e38bae87fa3f392c4d036eb195fdf362ea9d903d3d11a1db685c8",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2611.40066",
+      "url": "https://arxiv.org/pdf/2611.40066v1",
+      "version_date": "29 Nov 2026",
+      "title": "A theory of nonlinear relativistic elastodynamics with shocks, cavitation, and rank loss",
+      "sha256": "923470773a9397321be1f1fc2c3834108d193f48f38d2374434a3c2dac3836ef",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.06782",
+      "url": "https://arxiv.org/pdf/2612.06782v1",
+      "version_date": "4 Dec 2026",
+      "title": "Polar perturbations of relativistic elastic stars with background shear",
+      "sha256": "9fca9e19df4fc45f1e102b8b1fcc28f4c293cf3b3b4fef8cf8b6cfda2532b413",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.09801",
+      "url": "https://arxiv.org/pdf/2612.09801v1",
+      "version_date": "6 Dec 2026",
+      "title": "Linear perturbations of Anti-de Sitter with dissipative boundary conditions",
+      "sha256": "d8cfe5035c2f8e0e1034de64d30ece70f799adf97f1e35a93046f3508b9ae658",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:2612.10248",
+      "url": "https://arxiv.org/pdf/2612.10248v1",
+      "version_date": "7 Dec 2026",
+      "title": "Linear Hadamard ill-posedness of the 3D free-boundary incompressible ideal MHD at a rotating equilibrium",
+      "sha256": "8b184aa559565e169cfbd3d90280a2ed94552aa94df9c7367f058ee51fcb05b8",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:2612.13982",
+      "url": "https://arxiv.org/pdf/2612.13982v1",
+      "version_date": "8 Dec 2026",
+      "title": "Self-gravitating photon shells with a non-vanishing cosmological constant",
+      "sha256": "bf8c74fd5133a356f8c5c4d1cf9f4e2f4ede0bc4ea33492b59e3186b135ac642",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    },
+    {
+      "primary_id": "arxiv:gr-qc/9509026",
+      "url": "https://arxiv.org/pdf/gr-qc/9509026v1",
+      "version_date": "14 Sep 1995",
+      "title": "On Relativistic Material Reference Systems",
+      "sha256": "a5bcae36d8278e8c41ca432810ae2b60331c9528157497a1b60412de8e2433af",
+      "source": "retrieved for this study",
+      "cited_in_comparison": false
+    },
+    {
+      "primary_id": "arxiv:quant-ph/9706024",
+      "url": "https://arxiv.org/pdf/quant-ph/9706024v1",
+      "version_date": "12 Jun 1997",
+      "title": "Radon transform and pattern functions in quantum tomography",
+      "sha256": "53e5533b07508c6800ec45462ff563a735a7f561e3600a7f9286dd3b96338822",
+      "source": "retrieved for this study",
+      "cited_in_comparison": true
+    }
+  ]
+}

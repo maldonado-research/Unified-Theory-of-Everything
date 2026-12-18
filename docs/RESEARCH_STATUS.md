@@ -288,3 +288,7 @@ The [incoming wave calculation](../checkpoint_2026_12_15/causal/00_READ_FIRST.md
 ## Can matter generate the wave?
 
 The [source analysis](../checkpoint_2026_12_15/incident/00_READ_FIRST.md) gives a linear initial wave and a minimum quadratic energy in the core. The original quiet preparation does not contain this disturbance. A prescribed redistribution can match particle moments with a changed spherical budget. A physical law generating that redistribution remains open.
+
+## What can prearranged clocks accomplish?
+
+The [internal clock model](../checkpoint_2026_12_18/emitter/00_READ_FIRST.md) realizes smooth conserved stresses with an explicit action on the fixed core. It requires a changed mass budget, internal phases and specialized material near the edge for a uniform linear estimate. The chosen waveform is encoded in initial data. No independent mechanism has selected it.

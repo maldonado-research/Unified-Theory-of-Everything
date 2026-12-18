@@ -1,5 +1,12 @@
 # Change log
 
+## TOE-GitHub-2026.12.18-candidate.42 — Internal clocks and gravitational waves
+
+- [Derived a free particle obstruction](checkpoint_2026_12_18/emitter/BALLISTIC.md) for the entire stress after a spherical interval, with sharp finite snapshot counts for two moments.
+- [Constructed an autonomous source](checkpoint_2026_12_18/emitter/ACTION.md) with specified initial oscillator phases. Derived a preparation cost and tested finite spectra at one radius and coherent timing errors through the two interfaces.
+- Tested local propagation and exposed the loss of a frequency-independent edge estimate. A different material under tension at each edge admits a weighted linear evolution on the fixed background.
+- Compared the cost of synchronization in a separate statistical pair model with HDblast and updated the literature and project inventory.
+
 ## TOE-GitHub-2026.12.15-candidate.41 — Wave preparation and matter sources
 
 - [Propagated the required input](checkpoint_2026_12_15/incident/00_READ_FIRST.md) through moving dust into the core. Derived causal restrictions and a sharp minimum for a positive master-field energy. Tested two initial waves and a reversed-velocity control.
