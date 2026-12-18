@@ -136,3 +136,7 @@ Use the [timing response](../checkpoint_2026_12_18/emitter/TIMING.md) to test an
 ## Test preparation against the available mass
 
 Use the [changed stress](../checkpoint_2026_12_18/synchronization/DESIGN.md) and a specified smooth continuation over the whole source to compute the finite-duration support budget. Solve for the allowed marker amplitude with fixed donor mass constraints and include the first change to propagation from that support. Compare with the required alignment precision and the second-order wave energy. Seek an earlier causal dynamics for the angular seed and clocks that fixes their distribution before the response is known.
+
+## Propagate an angular signal through its own support
+
+Use [both radial profiles](../checkpoint_2026_12_18/budget/COST.md) with a specified matter response. First test the vacuum-collar potential derivative and changed dust jump against direct perturbation. Then compute the mixed mass and angular correction with conserved perturbed matter. Use a spherical control at identical mass and a fixed exterior trajectory. Separate the ray shift from scattering, second-order wave energy and material motion. Test if a common preparation history can survive these corrections without fitting the received signal.

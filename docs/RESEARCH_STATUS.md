@@ -296,3 +296,7 @@ The [internal clock model](../checkpoint_2026_12_18/emitter/00_READ_FIRST.md) re
 ## What can a shared trigger predict?
 
 A [local material calculation](../checkpoint_2026_12_18/synchronization/00_READ_FIRST.md) supplies approximate initial data across angular degrees from activation information. Forward propagation gives a small, nonzero early expansion contrast in the aligned benchmark. Shifting the launch exposes sensitivity to the synchronization assumption. The [source comparison](../checkpoint_2026_12_18/synchronization/DESIGN.md) shows that the required stress can depend strongly on the preparation. A [mass test](../checkpoint_2026_12_18/synchronization/MASS.md) finds a high cost even in the improved example.
+
+## What changes when the full pulse is counted?
+
+[Complete launches](../checkpoint_2026_12_18/budget/00_READ_FIRST.md) quantify the cost of an unseen tail. A longer preparation reduces two model-dependent estimates sharply. [Spherical gravity](../checkpoint_2026_12_18/budget/TIMING.md) changes the relative placement of the rays after retuning the dust. This tests the ray geometry. The amplitude and material response in the perturbed system remain open.
