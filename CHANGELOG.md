@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2026.12.18-candidate.44 — Full pulse budget and gravitational timing
+
+- Integrated the [complete switched source](checkpoint_2026_12_18/budget/COST.md) with two explicit tails and preparation times. Compared angular energy conditions with a bounded-gain clock construction and derived the thin-tail tradeoff.
+- Solved the spherical timing problem through a retuned dust interface. Derived an optical inversion and a counterexample for partial observations.
+- Tested radial stability of an isolated stream model. Connected a thin HDblast emitter to smooth static layers and reviewed the literature and project inventory.
+
 ## TOE-GitHub-2026.12.18-candidate.43 — Shared trigger and wave preparation
 
 - [Predicted initial wave data](checkpoint_2026_12_18/synchronization/PREDICTION.md) from an activation state, shared gate, common angular seed and timing. Tested finite widths, numerical convergence and radial offsets by forward evolution.

@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "Cite the 18 December 2026 research edition archived on Zenodo. The conclusions depend on the specified shell and perturbation laws."
 type: software
-title: "Unified Theory of Everything Research Program — Can a Shared Trigger Synchronize a Gravitational Wave?"
+title: "Unified Theory of Everything Research Program — What Does a Gravitational Wave Source Cost?"
 authors:
   - family-names: Maldonado
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0009-3937-6527"
-version: "TOE-GitHub-2026.12.18-candidate.43"
-doi: "10.5281/zenodo.25396995"
+version: "TOE-GitHub-2026.12.18-candidate.44"
+doi: "10.5281/zenodo.25399685"
 date-released: "2026-12-18"
 url: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 repository-code: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
@@ -17,6 +17,7 @@ keywords:
   - dust shells
   - kinetic theory
   - material stability
+  - optical delay
   - synchronization
   - energy conditions
   - inverse problems

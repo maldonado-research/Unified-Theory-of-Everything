@@ -1,0 +1,593 @@
+{
+  "scope": "Public Zenodo metadata, selected GitHub texts and page hashes. Version IDs, concept IDs, titles and creator lists agreed across the two creator-name searches. Name-only matches remain unconfirmed. No full-archive or independent peer review.",
+  "zenodo": {
+    "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=20&sort=mostrecent",
+    "start_utc": "2026-12-18T22:09:06Z",
+    "page_lengths": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      12
+    ],
+    "versions": 212,
+    "end_utc": "2026-12-18T22:09:29Z",
+    "cross_check": {
+      "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=25&sort=mostrecent",
+      "start_utc": "2026-12-18T22:09:06Z",
+      "page_lengths": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        12
+      ],
+      "versions": 212,
+      "end_utc": "2026-12-18T22:09:28Z"
+    },
+    "orcid_search": {
+      "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0009-3937-6527%22&allversions=true&page=1&size=25&sort=mostrecent",
+      "start_utc": "2026-12-18T22:09:06Z",
+      "page_lengths": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        2
+      ],
+      "versions": 202,
+      "end_utc": "2026-12-18T22:09:27Z",
+      "extra": [],
+      "missing": []
+    },
+    "orcid": "0009-0009-3937-6527",
+    "concepts": 9,
+    "name_only_matches": [
+      17872788,
+      17925419,
+      17934374,
+      17968738,
+      18048513,
+      18050020,
+      18050129,
+      18089007,
+      18103077,
+      18157426
+    ],
+    "orcid_match_count": 202,
+    "concept_inventory": [
+      {
+        "concept": 17088132,
+        "latest_version": 25398462,
+        "title": "HDblast — When should a pulse reach an expanding shell?",
+        "versions": [
+          17968738,
+          18048513,
+          18089007,
+          18157426,
+          18158842,
+          18236838,
+          18341882,
+          18406745,
+          18807647,
+          19499967,
+          19747409,
+          20313949,
+          21367209,
+          21998599,
+          22285737,
+          22287013,
+          22347452,
+          23114217,
+          23225288,
+          23228395,
+          23244754,
+          23294979,
+          23335485,
+          24351089,
+          24351909,
+          24352252,
+          24352632,
+          24353248,
+          24353557,
+          24354293,
+          24354840,
+          24355584,
+          24355836,
+          24356257,
+          24356734,
+          24356875,
+          24357251,
+          24357388,
+          24358059,
+          24360096,
+          24361277,
+          24374531,
+          24375564,
+          24376497,
+          24377289,
+          24378057,
+          24378925,
+          24379598,
+          24380589,
+          24381850,
+          24382645,
+          24383815,
+          24385102,
+          24386416,
+          24387565,
+          24405438,
+          24406309,
+          24407401,
+          24407984,
+          24408924,
+          24409605,
+          24415138,
+          24423944,
+          24424913,
+          24426913,
+          24427724,
+          24429546,
+          24639135,
+          24738907,
+          24740500,
+          24754450,
+          24758091,
+          24761091,
+          24761858,
+          24762630,
+          24770231,
+          24787742,
+          24797763,
+          24816790,
+          24830916,
+          24840988,
+          24842019,
+          24844189,
+          24845501,
+          25040388,
+          25061640,
+          25109597,
+          25110042,
+          25110959,
+          25112620,
+          25113503,
+          25114652,
+          25128437,
+          25130128,
+          25132061,
+          25134675,
+          25135595,
+          25136221,
+          25137494,
+          25138060,
+          25140746,
+          25141685,
+          25142899,
+          25144818,
+          25149814,
+          25150904,
+          25160852,
+          25163479,
+          25165890,
+          25175926,
+          25177468,
+          25180533,
+          25199545,
+          25215372,
+          25216780,
+          25218502,
+          25219223,
+          25221041,
+          25222231,
+          25224331,
+          25226079,
+          25228049,
+          25229469,
+          25231629,
+          25236515,
+          25238973,
+          25241420,
+          25243579,
+          25245465,
+          25247511,
+          25249393,
+          25251113,
+          25253009,
+          25254481,
+          25256720,
+          25394712,
+          25395571,
+          25398462
+        ]
+      },
+      {
+        "concept": 17335714,
+        "latest_version": 22398093,
+        "title": "Theory of Mutation by Natural Dominance (TMD) — v2.6.5: portable campaign execution and stricter result acceptance",
+        "versions": [
+          17934374,
+          18133653,
+          18166188,
+          18501085,
+          20186340,
+          22398093
+        ]
+      },
+      {
+        "concept": 17726159,
+        "latest_version": 20218030,
+        "title": "Einstein Audit for Faster-Than-Light Hidden Sectors (FTL-only): A2 Strict Protocol Freeze and Provider-Return Gate",
+        "versions": [
+          18499411,
+          20218030
+        ]
+      },
+      {
+        "concept": 17872787,
+        "latest_version": 25396995,
+        "title": "Unified Theory of Everything Research Program — Can a Shared Trigger Synchronize a Gravitational Wave?",
+        "versions": [
+          17872788,
+          17925419,
+          18050020,
+          18165756,
+          18509529,
+          20241403,
+          22319172,
+          25113144,
+          25113578,
+          25114856,
+          25115404,
+          25128071,
+          25135184,
+          25135889,
+          25163715,
+          25165992,
+          25215354,
+          25216000,
+          25216929,
+          25217345,
+          25221373,
+          25226729,
+          25244238,
+          25248996,
+          25395417,
+          25396995
+        ]
+      },
+      {
+        "concept": 18050128,
+        "latest_version": 22400638,
+        "title": "Quantized Horizon Response (HRF): Composite-Alternative Separation and Fixed-Conditioning GW250114 Replay - v5.3",
+        "versions": [
+          18050129,
+          18103077,
+          18166094,
+          18806067,
+          20192925,
+          22400638
+        ]
+      },
+      {
+        "concept": 18135951,
+        "latest_version": 22399940,
+        "title": "DMDE Triplepoint + CosmoGate: Five-Channel Weak-Rate Closure and Frozen-Pair Differential-Response Design (v0.9.20)",
+        "versions": [
+          18135952,
+          18165708,
+          18613652,
+          20187862,
+          22399940
+        ]
+      },
+      {
+        "concept": 18193771,
+        "latest_version": 22400470,
+        "title": "AntiMatter: Wilson-Line and Cosmology Audit - Efficiency-Dependent Energy Bounds and Reproducibility (v1.23.1)",
+        "versions": [
+          18193772,
+          18489895,
+          20186901,
+          22400470
+        ]
+      },
+      {
+        "concept": 22922927,
+        "latest_version": 23111008,
+        "title": "HDBLAST: Scalar Junction Consistency and a Corrected Static de Sitter Branch",
+        "versions": [
+          22922928,
+          23111008
+        ]
+      },
+      {
+        "concept": 23068055,
+        "latest_version": 25221538,
+        "title": "Mutation by Natural Dominance — Does picking the winner more often mean smaller losses?",
+        "versions": [
+          23068056,
+          23075312,
+          23113326,
+          23219776,
+          23970140,
+          24356344,
+          24356808,
+          24377555,
+          24377898,
+          24378187,
+          24379400,
+          24382132,
+          24409045,
+          24427132,
+          24427842,
+          24429958,
+          25115096,
+          25135424,
+          25135974,
+          25163958,
+          25215980,
+          25217994,
+          25221538
+        ]
+      }
+    ],
+    "added": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.25398462",
+        "version": 25398462,
+        "title": "HDblast — When should a pulse reach an expanding shell?"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.25396995",
+        "version": 25396995,
+        "title": "Unified Theory of Everything Research Program — Can a Shared Trigger Synchronize a Gravitational Wave?"
+      }
+    ],
+    "removed": [],
+    "latest_search": {
+      "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&page=1&size=20&sort=mostrecent",
+      "utc": "2026-12-18T22:09:28Z",
+      "concepts": 9,
+      "versions": [
+        25398462,
+        25396995,
+        25221538,
+        23111008,
+        22398093,
+        22400470,
+        22399940,
+        22400638,
+        20218030
+      ]
+    }
+  },
+  "websites": {
+    "HDblast": {
+      "url": "https://maldonado-research.github.io/HDblast/",
+      "sha256": "35a98bfc53a2d62022dcbaff665f43412147480d0a1dd39b43151889026fab26",
+      "utc": "2026-12-18T22:10:46Z"
+    },
+    "arrival": {
+      "url": "https://maldonado-research.github.io/HDblast/arrival/",
+      "sha256": "fccc186d7e9f88cedd4a401a6a1e81e6c6b30a94c2360cf146ce9d881d383879",
+      "utc": "2026-12-18T22:10:46Z"
+    },
+    "pairs": {
+      "url": "https://maldonado-research.github.io/HDblast/pairs/",
+      "sha256": "69c3ec0a7e35f40baa96e181044edd2bf2a5563f40f415ff1a33243a70823ccf",
+      "utc": "2026-12-18T22:10:46Z"
+    },
+    "Unified Theory": {
+      "url": "https://maldonado-research.github.io/projects/unified-theory-of-everything/",
+      "sha256": "9cd10a679a4af1a9969f20db9d02ef74d7ec34d0bc14cea183d70e8cb8922d59",
+      "utc": "2026-12-18T22:10:46Z"
+    }
+  },
+  "comparison_reference": "../synchronization/INVENTORY.json",
+  "github": {
+    "dmde-research": {
+      "checked_utc": "2026-12-18 22:08:43 UTC",
+      "branch": "main",
+      "commit": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "baseline": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "url": "https://github.com/maldonado-research/dmde-research/tree/34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+      "comparison": "identical",
+      "new_commits": 0,
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "cee2209bd0de762ffcf5d0598455c9c9ff8b0aef"
+        }
+      ]
+    },
+    "faster-than-light": {
+      "checked_utc": "2026-12-18 22:08:43 UTC",
+      "branch": "main",
+      "commit": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "baseline": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "url": "https://github.com/maldonado-research/faster-than-light/tree/65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+      "comparison": "identical",
+      "new_commits": 0,
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "120646fae5ef915fa135e2aa8926795bd4ecae90"
+        }
+      ]
+    },
+    "AntiMatter": {
+      "checked_utc": "2026-12-18 22:08:43 UTC",
+      "branch": "main",
+      "commit": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "baseline": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "url": "https://github.com/maldonado-research/AntiMatter/tree/69c01f5e3fb6567933383cbaca8b1760371c34d8",
+      "comparison": "identical",
+      "new_commits": 0,
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "3354272d6ed0fbcdaa0a6cf2c68d0d312b2aaaa5"
+        }
+      ]
+    },
+    "black-holes-hrf": {
+      "checked_utc": "2026-12-18 22:08:43 UTC",
+      "branch": "main",
+      "commit": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "baseline": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "url": "https://github.com/maldonado-research/black-holes-hrf/tree/5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+      "comparison": "identical",
+      "new_commits": 0,
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "486ad1dee022b8f3739a387e7557937cf2ffe3b8"
+        }
+      ]
+    },
+    "Millennium-Prize-Problems": {
+      "checked_utc": "2026-12-18 22:08:43 UTC",
+      "branch": "main",
+      "commit": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+      "baseline": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+      "url": "https://github.com/maldonado-research/Millennium-Prize-Problems/tree/ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+      "comparison": "identical",
+      "new_commits": 0,
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "e1a4cfbc7f6d697e215feba76782725812c6fd34"
+        }
+      ]
+    },
+    "Unified-Theory-of-Everything": {
+      "checked_utc": "2026-12-18 22:08:44 UTC",
+      "branch": "main",
+      "commit": "9dd03b9a48f23ba4b6b49dd95ae4ed943f6d9b67",
+      "baseline": "b672d4e95d2215fc0e364fa3c1157d4314f98335",
+      "url": "https://github.com/maldonado-research/Unified-Theory-of-Everything/tree/9dd03b9a48f23ba4b6b49dd95ae4ed943f6d9b67",
+      "comparison": "ahead",
+      "new_commits": 2,
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "c012b58bf690b09625ede509e499a8299e70bf02"
+        }
+      ]
+    },
+    "HDblast": {
+      "checked_utc": "2026-12-18 22:08:44 UTC",
+      "branch": "main",
+      "commit": "76f96f6b28d26f37da6e1d4dc06339cfff3abd77",
+      "baseline": "fd352f8cd7a4654dcac07f0f0f927424738a8162",
+      "url": "https://github.com/maldonado-research/HDblast/tree/76f96f6b28d26f37da6e1d4dc06339cfff3abd77",
+      "comparison": "ahead",
+      "new_commits": 7,
+      "selected_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "05a237b2d13ec174f9fa457a059c58ef34d516ca"
+        },
+        {
+          "path": "research/HDBLAST_EMITTER_LAUNCH_20261218/launch.md",
+          "git_blob_sha1": "c5392cffa409e9d7743e7dacadd93516b1ece7da"
+        },
+        {
+          "path": "research/HDBLAST_EMITTER_LAUNCH_20261218/motion.md",
+          "git_blob_sha1": "089a1f4ff615a04366d0f337900f238e3d6f1337"
+        },
+        {
+          "path": "research/HDBLAST_EMITTER_LAUNCH_20261218/radii.md",
+          "git_blob_sha1": "c176f5d9372a95bdc5cbd3f2426e08bf1e608c03"
+        },
+        {
+          "path": "research/HDBLAST_EMITTER_LAUNCH_20261218/README.md",
+          "git_blob_sha1": "82fb9c9e4222a923f1a17bee16ebf0c1db606fe0"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/audit.md",
+          "git_blob_sha1": "6e0e511db1792f455179d5c13de0759dc58538f3"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/budget.md",
+          "git_blob_sha1": "1006a2e622b2dc8065778a9e3629cc13f368ce6b"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/bulk.md",
+          "git_blob_sha1": "120a340ee6048bbecf6a3bb99ac77bfa464fa8e8"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/collar.md",
+          "git_blob_sha1": "c5c07a919ca56fc33376da7e3fdb76fa28f39b83"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/context.md",
+          "git_blob_sha1": "1725b90bac2e532da93ac46dc82b7d2057140b9c"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/histories.md",
+          "git_blob_sha1": "837359e5aadcef3096291a1d882f6678a1d96467"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/README.md",
+          "git_blob_sha1": "693fc235a3dd7b86ae1f8532d23e003ae73be252"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/tangent.md",
+          "git_blob_sha1": "f5d958912933c275a02c17af19766cf93856d90d"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/timing.md",
+          "git_blob_sha1": "8f724817c8ca75bc8899497021acfd60be077c6c"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/vaidya.md",
+          "git_blob_sha1": "ffcf03335bb0fd5a979027cdb3724426564d5c96"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/visible_bound.md",
+          "git_blob_sha1": "8f4089250c3778a778329ae075588950f7abc3dc"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/visible.md",
+          "git_blob_sha1": "c7e965708af015c4fea15296c04e7501a9e67a47"
+        },
+        {
+          "path": "research/HDBLAST_SHELL_TIMING_20261218/warm.md",
+          "git_blob_sha1": "ec5a5bcac0e1619ffbc5cc063c2916106e7b0da7"
+        },
+        {
+          "path": "research/HDBLAST_STATIC_EMITTER_20261218/checks.md",
+          "git_blob_sha1": "e0148c230741f632e220f8635c436adba060e775"
+        },
+        {
+          "path": "research/HDBLAST_STATIC_EMITTER_20261218/optimum.md",
+          "git_blob_sha1": "87885b78b0d04791c3dc20fef00e482000f49025"
+        },
+        {
+          "path": "research/HDBLAST_STATIC_EMITTER_20261218/README.md",
+          "git_blob_sha1": "d8c2f36e2295cf137136b46ea9cc828fb4e680ee"
+        },
+        {
+          "path": "research/HDBLAST_STATIC_EMITTER_20261218/source.md",
+          "git_blob_sha1": "c11a133c849ddde637570f92e490cd8ee9259bd0"
+        }
+      ]
+    }
+  }
+}

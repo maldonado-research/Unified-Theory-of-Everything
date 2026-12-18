@@ -1,6 +1,6 @@
 {
   "schema": "toe-github-public-sha256-v1",
-  "release": "TOE-GitHub-2026.12.18-candidate.43",
+  "release": "TOE-GitHub-2026.12.18-candidate.44",
   "excluded_self_and_receipts": [
     "PUBLIC_MANIFEST.json",
     "SHA256SUMS.txt",
@@ -48,7 +48,8 @@
     "verification/CAUSAL_REPLAY_LINUX.json",
     "verification/INCIDENT_REPLAY_LINUX.json",
     "verification/EMITTER_REPLAY_LINUX.json",
-    "verification/SYNC_REPLAY_LINUX.json"
+    "verification/SYNC_REPLAY_LINUX.json",
+    "verification/BUDGET_REPLAY_LINUX.json"
   ],
   "files": [
     {
@@ -58,13 +59,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 49139,
-      "sha256": "33d1e18b2800a3313a4c38915406778d2f5b1f45d4163c11598b0b946df3bb1e"
+      "bytes": 49776,
+      "sha256": "586593b32172c45010da3e7dc0cdbb08cb428c0493a10760334051a185792a9d"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1381,
-      "sha256": "a11e9311cef8ccdc25b09a971ccedf68cc0057673e006328c1c5075f55f95341"
+      "bytes": 1388,
+      "sha256": "23f88afbb2a2c47f349e9f291d41eacd5f43c9537871bb0314b5d683668fbe6a"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -78,8 +79,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 38595,
-      "sha256": "ab9a55d08a1a60639e990cf6faa635a4b318b8dbef0dec2602fae5c81d5de07f"
+      "bytes": 39631,
+      "sha256": "4753fcb58572e3d4c184e904308786599ab748340d929f61ede252fba1b9da96"
     },
     {
       "path": "baseline/TOE_N00AK_r1_PUBLIC/00_READ_FIRST.md",
@@ -4917,6 +4918,151 @@
       "sha256": "11618873e9d49a111a6323d6b4b9159b5f10e2ba72cb60a9e45cb676416e3636"
     },
     {
+      "path": "checkpoint_2026_12_18/budget/00_READ_FIRST.md",
+      "bytes": 3579,
+      "sha256": "f569cecd0ffc5aded0e2da953eb1ba54e27088b3662b23bdc0c5e0f19e19ba58"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/COST.md",
+      "bytes": 11681,
+      "sha256": "51e73fb24cca12526f24f8020c209a39b49bce573458fd97bb88cf64e58bcfea"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/DEC.md",
+      "bytes": 9299,
+      "sha256": "eacf6909ad48387a78c9681ef25b9889be43cc02a79cbba52107e279485aae0f"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/INVENTORY.json",
+      "bytes": 17426,
+      "sha256": "771c757fb3a97ad7fc9ec8e858ada447b9fed15d4e9dd68274064e9e072a04d7"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/INVERSE.md",
+      "bytes": 6918,
+      "sha256": "640e59a22265b7e47af46a839d82a0387f452f117dd4720999fe75104a9d96dc"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/RELATED.md",
+      "bytes": 13557,
+      "sha256": "87e519f440586978f879dc476aa5fb74417cdde81882bd0a6db065fb9ccbbf0a"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/SOURCES.json",
+      "bytes": 37483,
+      "sha256": "22197a5785b980a841790c036e8c24b94d0c3bd91dafda4ff942e5e7fd2cdba8"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/SOURCES.md",
+      "bytes": 8533,
+      "sha256": "8926aa04842f95c9dd16d7e03417c578449775689150d89b8cd54293acca2a70"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/STATIC.md",
+      "bytes": 14596,
+      "sha256": "bbdd1f9bfe2d75846151d521a4aabe4b9609218fdc3b5f811b90169b9e5314fc"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/TAIL.md",
+      "bytes": 8203,
+      "sha256": "73f0c7ac2f9a9734c7cffb9552cd3010e4a9afb7e4231f21ecf589749f16d622"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/TIMING.md",
+      "bytes": 9724,
+      "sha256": "f33fae4a4ba7222185a403d1a9a141431bfe3ef2ded25df759dc07f989a031db"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/budget.png",
+      "bytes": 104333,
+      "sha256": "143353b00257f7fb7fc25975f1194d2b695031259add23b8ef0dfa48b5c24342"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/budget.py",
+      "bytes": 3094,
+      "sha256": "d93985f98c2b8e57a89df93f4e431d4e9029cd0a568a37b87566e4f245ba4b3d"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_budget.py",
+      "bytes": 2359,
+      "sha256": "7f0668f077b466ac4f2754071aec671237f69703f2d23f3cd7ddaa44d07ba744"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_envelope.py",
+      "bytes": 5232,
+      "sha256": "bfd2c5ac6497a9d80e2e3ebb1c566c18f65f74f51a3ef339eba96586f4a70efb"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_inverse.py",
+      "bytes": 4130,
+      "sha256": "db1e7446995b9cec7dfb4402da60a5e138a5fa1d9e30a63c98c97565368c914a"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_pulse.py",
+      "bytes": 4104,
+      "sha256": "cfdefe91754796bd13733bcec55fc506ef80a303b273e446cbc97ff1767937f6"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_related.py",
+      "bytes": 6490,
+      "sha256": "c31fe9ee127c18c26d6c4c61901b30424e4e27a31bd645831151bfa69cd7f6cc"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_scan.py",
+      "bytes": 1218,
+      "sha256": "f5f1750038f4edff04bbc055f92a778a708b9d1a4025d16a9295f3c22da49dba"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_sources.py",
+      "bytes": 3465,
+      "sha256": "2b583d2374e65bc232363301a94333a71b58fb1679a2b95bdda9f60ba26495f6"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_static_cloud.py",
+      "bytes": 7218,
+      "sha256": "acf8c2a4e032a7b6cf1a8330cd223332201feafb959a851cc2cd0b5bd3272d67"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_tail.py",
+      "bytes": 2495,
+      "sha256": "b1cec1afa6a0c6e1113d5a46ab9827c5d82b6f30952e4ff367b2ecdbb8d75c62"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_timing.py",
+      "bytes": 5339,
+      "sha256": "808fb9ba5b176ccab5efec690939c1a4c4066a9952649a2c4d38ec07de1404f8"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/check_tradeoff.py",
+      "bytes": 1157,
+      "sha256": "6028549a2e4e423b87faa4f9cb7f5d5fcca48cc072d6f04d6a5306b2614d3ef7"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/envelope.py",
+      "bytes": 3868,
+      "sha256": "425d5bd9847f4306d7c6fc42a04e78d16166f3cc028bbe60b67a8a84517dd6aa"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/pulse.py",
+      "bytes": 5862,
+      "sha256": "ab10aca2e2de9f36b2395261bd306f79a6041b6e4f310805bff8ea33202729aa"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/static_cloud.py",
+      "bytes": 6922,
+      "sha256": "faf212af05fe678204b09f0ec169fc2e9ac617983484e2a81d37dcd1b1763d25"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/tails.csv",
+      "bytes": 3269,
+      "sha256": "dbcd2143139b0fd56ce17e2adde87df3a2e6ece6b6409bef1e7f3c31e8376932"
+    },
+    {
+      "path": "checkpoint_2026_12_18/budget/timing.py",
+      "bytes": 6738,
+      "sha256": "9f5e026393a01239e3fe9702041b037b4b008a0fd7c6e674663d929de7fa7be9"
+    },
+    {
       "path": "checkpoint_2026_12_18/emitter/00_READ_FIRST.md",
       "bytes": 4426,
       "sha256": "4f4887987cf1db1b2fbd20b42825b279c48425afe512e409ef5a7456cbfca51a"
@@ -5233,18 +5379,18 @@
     },
     {
       "path": "docs/RESEARCH_STATUS.md",
-      "bytes": 57546,
-      "sha256": "d2d01ad8e5437476511a06b1c0c243da4437bec46a8e99fa41f6e509132eb588"
+      "bytes": 58004,
+      "sha256": "d99a7f04fbc01ffb7e4f7e4b78817be7375f578a8d01254c3befecd50a7dc8c4"
     },
     {
       "path": "docs/ROADMAP.md",
-      "bytes": 24722,
-      "sha256": "fcd1d6694ddb3e05b23b9c622910f65c26545c34ddcc42fd41846bf5344f4393"
+      "bytes": 25331,
+      "sha256": "390f9eec3e637f1528960134b0c2286a5279c5af8989a2a53363b043ed6391b4"
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 64096,
-      "sha256": "6de752c966a0b88c0c2978822394e19548e8187bfdef536e8b3bbfba500f41b4"
+      "bytes": 65870,
+      "sha256": "04aa7883e2334e69b0c47436d04405b4927bc77a4bfc439e046eb99c63986965"
     },
     {
       "path": "docs/ZENODO_OPERATOR_UPDATE.md",
@@ -5268,8 +5414,8 @@
     },
     {
       "path": "verify.py",
-      "bytes": 57700,
-      "sha256": "0a8483deb38845bca29cbb3906df0231e6d034ec27a5e81ef3621a8c9b5fa39b"
+      "bytes": 59093,
+      "sha256": "a79fb8238d57c765668b7ec564c9bd537673daeb9a164d27989694b759a21efe"
     }
   ]
 }
