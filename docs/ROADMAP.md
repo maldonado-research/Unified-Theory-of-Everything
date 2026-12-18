@@ -128,3 +128,7 @@ The [smoothed gate](../checkpoint_2026_12_15/causal/GATE.md) permits cancellatio
 ## Evolve the emitter as well as the wave
 
 Use the [kinetic restrictions](../checkpoint_2026_12_15/incident/KINETIC.md) to test an explicit source with its own momentum and entropy balance. Check the changed spherical mass budget during the emission phase and evolve the coupled system through the later turn. Determine which angular correlations can be prepared before the causal deadline.
+
+## Predict a preparation from limited initial information
+
+Use the [timing response](../checkpoint_2026_12_18/emitter/TIMING.md) to test an independently specified preparation law. Evolve a finite spectrum with its gravitational constraints and precursors through both boundaries. Compute the order at which wave energy and oscillator feedback enter together. Compare that energy with the allowed change in donor mass and test whether finite preparation errors spoil the cancellation.
