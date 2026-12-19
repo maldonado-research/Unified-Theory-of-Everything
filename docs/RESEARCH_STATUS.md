@@ -304,3 +304,7 @@ A [local material calculation](../checkpoint_2026_12_18/synchronization/00_READ_
 ## How much does the medium tell us?
 
 [A tensor probe](../checkpoint_2026_12_18/medium/00_READ_FIRST.md) distinguishes the timing and shear contributions under a specified stress law. Two angular degrees resolve a mass ambiguity in the ideal model. [An exterior mass bound](../checkpoint_2026_12_18/medium/PRECISION.md) rejects every tested finite estimate near the edge. Even complete tensor data leave a scalar compression ambiguity.
+
+## Can a receiver sense the compression law?
+
+[At fixed angular degree](../checkpoint_2026_12_19/compression/00_READ_FIRST.md) the mixed signal at a moving receiver distinguishes materials hidden from a tensor wave. The initial state strongly affects sensitivity. The new [noise limit](../checkpoint_2026_12_19/compression/DESIGN.md) assumes calibrated inputs. The stability of a complete finite-mass configuration remains unresolved.

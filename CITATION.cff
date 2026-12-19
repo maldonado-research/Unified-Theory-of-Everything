@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "Cite the 18 December 2026 research edition archived on Zenodo. The conclusions depend on the specified shell and perturbation laws."
+message: "Cite the 19 December 2026 research edition archived on Zenodo. The conclusions depend on the specified shell and perturbation laws."
 type: software
-title: "Unified Theory of Everything Research Program — What Can Gravitational Waves Reveal About Matter?"
+title: "Unified Theory of Everything Research Program — Can a Gravitational Wave Reveal How Matter Compresses?"
 authors:
   - family-names: Maldonado
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0009-3937-6527"
-version: "TOE-GitHub-2026.12.18-candidate.45"
-doi: "10.5281/zenodo.25400740"
-date-released: "2026-12-18"
+version: "TOE-GitHub-2026.12.19-candidate.46"
+doi: "10.5281/zenodo.25401842"
+date-released: "2026-12-19"
 url: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 repository-code: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 license: CC-BY-4.0
@@ -19,6 +19,7 @@ keywords:
   - material stability
   - optical delay
   - tensor perturbations
+  - compression
   - synchronization
   - energy conditions
   - inverse problems
