@@ -1,5 +1,9 @@
 # Change log
 
+## GitHub supplement to candidate.46 — 19 December 2026
+
+[What if the starting state is unknown?](checkpoint_2026_12_19/compression/PREPARATION.md) The six-reading inverse attains the full worst-case bound on the archived and finer tables separately. A test across grids fails. The Zenodo edition stays unchanged.
+
 ## TOE-GitHub-2026.12.19-candidate.46 — Scalar response of matter
 
 - Calculated the [expansion difference](checkpoint_2026_12_19/compression/SIGNAL.md) between compression laws at first order in both wave amplitude and cloud mass. Tested two initial states, three overlapping profiles and two methods for the incident signal.
