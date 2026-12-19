@@ -144,3 +144,7 @@ Use [both radial profiles](../checkpoint_2026_12_18/budget/COST.md) with a speci
 ## Test the scalar response of matter
 
 [Two materials](../checkpoint_2026_12_18/medium/SCALAR.md) give the same tensor waveform but different local curvature under compression. First establish a material law with controlled behavior at the vacuum edge. Set common constrained scalar data and solve the coupled Einstein and matter equations to the moving dust and receiver. Compare the expansion at equal proper times. Test conservation, constraints and convergence with and without density, independently of the chosen timing correction. A competing calculation with collisionless matter must evolve the distribution and its memory.
+
+## Separate preparation from compression
+
+[Prepared and initially compressed layers](../checkpoint_2026_12_19/compression/SIGNAL.md) give very different responses to the same probe. Derive the initial strain and velocity from a causal launch through an initially quiet cloud. Test whether a second pulse or angular mode can separate preparation errors from changes of compression law. Carry the constraints and boundary mass changes to second order before extrapolating to finite mass. Test a material with radial restoring forces against the [instability and boundary obstruction](../checkpoint_2026_12_19/compression/EDGE.md).

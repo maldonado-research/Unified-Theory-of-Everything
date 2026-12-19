@@ -1,0 +1,989 @@
+{
+  "date_utc": "2026-12-19",
+  "index": "Firecrawl research_search_papers",
+  "scope": "Bounded searches on scalar gravitational perturbations, the Einstein equations with sources, material responses, interfaces and radiationless sources. Date filters can include revisions. PDF screening includes direct follow-ups. Only selected passages of the cited subset were checked. The file hashes identify the retrieved versions.",
+  "counts": {
+    "searches": 27,
+    "ranked_hits": 405,
+    "distinct_primary_ids": 266,
+    "pdfs": 53,
+    "cited": 11
+  },
+  "queries": [
+    {
+      "query": "Kodama Ishibashi gravitational perturbations higher dimensional black hole nonvacuum source terms scalar master equation",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:1909.04049",
+        "arxiv:1306.4927",
+        "arxiv:hep-th/0308128",
+        "arxiv:hep-th/0411267",
+        "arxiv:1809.05144",
+        "pmcid:PMC5700430",
+        "arxiv:0709.2388",
+        "arxiv:hep-th/0609028",
+        "arxiv:hep-th/0305147",
+        "arxiv:1302.1580",
+        "arxiv:2307.06801",
+        "arxiv:hep-th/0605001",
+        "arxiv:2611.35122",
+        "pmcid:PMC5255938",
+        "arxiv:1103.6148"
+      ]
+    },
+    {
+      "query": "Scalar master equation sources five-dimensional AdS perturbations point particle Einstein reciprocity",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:hep-th/0004067",
+        "arxiv:1909.04049",
+        "arxiv:hep-th/0205084",
+        "arxiv:hep-th/0305147",
+        "arxiv:hep-th/0104185",
+        "arxiv:hep-th/0308128",
+        "arxiv:2610.41247",
+        "arxiv:hep-th/0409302",
+        "arxiv:hep-th/0607068",
+        "arxiv:astro-ph/0107245",
+        "arxiv:hep-th/0411056",
+        "pmid:26340178",
+        "arxiv:2508.20937",
+        "arxiv:hep-th/0610265",
+        "arxiv:1103.6148"
+      ]
+    },
+    {
+      "query": "Matter sources gauge invariant master variable AdS5 scalar metric perturbation stress energy Kodama Ishibashi bulk",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:astro-ph/0107245",
+        "arxiv:1306.4927",
+        "arxiv:1909.04049",
+        "arxiv:1302.1580",
+        "arxiv:1004.3962",
+        "arxiv:hep-th/0004160",
+        "arxiv:hep-th/0004067",
+        "arxiv:hep-th/0104185",
+        "arxiv:hep-th/0607068",
+        "arxiv:2410.23545",
+        "arxiv:1809.05144",
+        "arxiv:hep-th/0305147",
+        "arxiv:hep-th/0408222",
+        "arxiv:1512.00723",
+        "arxiv:hep-th/0609028"
+      ]
+    },
+    {
+      "query": "gravitational perturbations brane cosmology bulk scalar junction conditions moving shell anti-de Sitter",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:astro-ph/0107245",
+        "arxiv:hep-th/0104185",
+        "arxiv:hep-th/0004166",
+        "arxiv:hep-th/0006146",
+        "arxiv:hep-th/0004160",
+        "arxiv:hep-th/0108003",
+        "arxiv:hep-th/0607068",
+        "arxiv:astro-ph/0407263",
+        "arxiv:hep-th/0411056",
+        "arxiv:hep-th/0610265",
+        "arxiv:gr-qc/0303108",
+        "arxiv:hep-th/0404011",
+        "arxiv:gr-qc/0004021",
+        "arxiv:hep-th/0005239",
+        "arxiv:hep-th/0609092"
+      ]
+    },
+    {
+      "query": "gravitational waves scalar perturbations Kodama Ishibashi symplectic product graviton anti-de Sitter de Sitter",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:hep-th/0308128",
+        "arxiv:2609.31928",
+        "arxiv:hep-th/0609028",
+        "arxiv:hep-th/0411267",
+        "arxiv:1909.04049",
+        "arxiv:0709.2388",
+        "arxiv:1306.4927",
+        "arxiv:2006.05735",
+        "arxiv:2410.23545",
+        "arxiv:1405.3827",
+        "arxiv:1104.2846",
+        "arxiv:hep-th/0006007",
+        "arxiv:1602.08475",
+        "arxiv:1501.06570",
+        "arxiv:hep-th/0402184"
+      ]
+    },
+    {
+      "query": "master equation conserved sources scalar gravitational perturbations in global AdS nonlinear perturbation theory radiation",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:hep-th/0004067",
+        "arxiv:2610.41247",
+        "arxiv:1412.3249",
+        "arxiv:hep-th/0305147",
+        "arxiv:1403.6471",
+        "arxiv:1302.1580",
+        "arxiv:1104.3702",
+        "arxiv:1407.6273",
+        "arxiv:1602.03890",
+        "arxiv:1501.06570",
+        "arxiv:hep-th/0104185",
+        "arxiv:1612.07701",
+        "arxiv:hep-th/0512074",
+        "arxiv:hep-th/0612065",
+        "arxiv:1810.04753"
+      ]
+    },
+    {
+      "query": "sourced Zerilli master equation conserved stress tensor stellar perturbed matter Einstein equations",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:1009.5605",
+        "arxiv:gr-qc/0502028",
+        "arxiv:hep-th/0305147",
+        "arxiv:2605.04147",
+        "arxiv:1209.3731",
+        "arxiv:1706.05455",
+        "pmcid:PMC5255938",
+        "arxiv:1702.02843",
+        "arxiv:gr-qc/0211060",
+        "arxiv:1505.05278",
+        "pmid:9956799",
+        "arxiv:1306.4927",
+        "arxiv:2612.05362",
+        "arxiv:2108.08668",
+        "arxiv:gr-qc/0409005"
+      ]
+    },
+    {
+      "query": "gauge invariant Kodama Ishibashi scalar gravitational perturbations energy symplectic form Schwarzschild AdS",
+      "k": 15,
+      "from": "2025-01-01",
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2609.31928",
+        "arxiv:2610.24625",
+        "arxiv:2510.19939",
+        "arxiv:2501.03926",
+        "arxiv:2610.40778",
+        "arxiv:2611.35122",
+        "arxiv:2604.27046",
+        "pmcid:PMC12494651",
+        "arxiv:2503.00083",
+        "arxiv:2609.10805",
+        "arxiv:2510.21920",
+        "arxiv:2512.10664",
+        "arxiv:2508.03799",
+        "arxiv:2505.12122",
+        "arxiv:2503.22903"
+      ]
+    },
+    {
+      "query": "perturbation conservation shell junction gravitational waves polar star anisotropic stability",
+      "k": 15,
+      "from": "2025-01-01",
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2610.03798",
+        "arxiv:2604.05980",
+        "arxiv:2512.03016",
+        "arxiv:2506.00367",
+        "arxiv:2507.15720",
+        "arxiv:2612.23158",
+        "arxiv:2601.01028",
+        "arxiv:2609.07878",
+        "arxiv:2608.21546",
+        "arxiv:2610.39346",
+        "arxiv:2603.27386",
+        "arxiv:2512.19825",
+        "arxiv:2612.06782",
+        "arxiv:2610.39916",
+        "arxiv:2611.19026"
+      ]
+    },
+    {
+      "query": "canonical energy gravitational perturbations moving boundaries anti-de Sitter Robin symplectic currents",
+      "k": 15,
+      "from": "2025-01-01",
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2507.20661",
+        "arxiv:2609.31928",
+        "arxiv:2503.09372",
+        "arxiv:2610.40778",
+        "arxiv:2512.03170",
+        "arxiv:2612.09801",
+        "arxiv:2510.07712",
+        "pmcid:PMC12494651",
+        "arxiv:2608.00363",
+        "arxiv:2610.41247",
+        "arxiv:2510.26963",
+        "arxiv:2608.17064",
+        "arxiv:2601.15976",
+        "arxiv:2610.38887",
+        "arxiv:2609.10805"
+      ]
+    },
+    {
+      "query": "reciprocity theorem gravitational self-force sourced Regge Wheeler Zerilli source Green functions",
+      "k": 15,
+      "from": "2025-01-01",
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2508.00087",
+        "arxiv:2512.02274",
+        "arxiv:2603.07747",
+        "arxiv:2510.17954",
+        "arxiv:2609.02635",
+        "arxiv:2511.02372",
+        "arxiv:2610.27048",
+        "arxiv:2501.12377",
+        "arxiv:2605.04147",
+        "arxiv:2611.03511",
+        "arxiv:2601.22015",
+        "arxiv:2608.14752",
+        "arxiv:2603.27284",
+        "arxiv:2506.02189",
+        "arxiv:2609.23192"
+      ]
+    },
+    {
+      "query": "relativistic elastic matter shells scalar perturbation junction constraints gravitational stability compression",
+      "k": 15,
+      "from": "2025-01-01",
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2604.05980",
+        "arxiv:2609.02066",
+        "arxiv:2602.22141",
+        "arxiv:2612.23674",
+        "arxiv:2610.35407",
+        "pmcid:PMC12840486",
+        "arxiv:2605.25417",
+        "arxiv:2507.15720",
+        "arxiv:2610.17629",
+        "arxiv:2508.17823",
+        "arxiv:2507.00315",
+        "arxiv:2603.04645",
+        "arxiv:2610.18977",
+        "arxiv:2612.04386",
+        "arxiv:2604.11888"
+      ]
+    },
+    {
+      "query": "adS black hole perturbations boundary conditions Kodama Ishibashi scalar higher dimensions",
+      "k": 15,
+      "from": "2025-01-01",
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2609.31928",
+        "arxiv:2609.10805",
+        "pmcid:PMC13588838",
+        "arxiv:2610.40778",
+        "arxiv:2512.01694",
+        "arxiv:2503.22903",
+        "arxiv:2607.15731",
+        "arxiv:2605.18947",
+        "arxiv:2610.24625",
+        "arxiv:2611.35122",
+        "arxiv:2501.03926",
+        "arxiv:2508.03951",
+        "arxiv:2503.22805",
+        "arxiv:2609.28158",
+        "arxiv:2612.23119"
+      ]
+    },
+    {
+      "query": "polar perturbations fluctuations anisotropic stars thin shell moving tidal perturbations",
+      "k": 15,
+      "from": "2025-01-01",
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2610.03798",
+        "arxiv:2610.18952",
+        "arxiv:2604.05980",
+        "arxiv:2609.07878",
+        "arxiv:2612.06782",
+        "arxiv:2506.00367",
+        "arxiv:2605.06418",
+        "arxiv:2612.24507",
+        "arxiv:2612.23158",
+        "arxiv:2511.05139",
+        "arxiv:2603.24719",
+        "arxiv:2610.39346",
+        "arxiv:2606.11380",
+        "arxiv:2509.12438",
+        "arxiv:2605.03305"
+      ]
+    },
+    {
+      "query": "metric reconstruction stress-energy source term Zerilli scalar gravitational perturbation radiation Green function",
+      "k": 15,
+      "from": "2025-01-01",
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2610.32692",
+        "arxiv:2501.12377",
+        "arxiv:2605.04147",
+        "arxiv:2605.11080",
+        "arxiv:2510.17954",
+        "arxiv:2606.28297",
+        "arxiv:2612.05362",
+        "arxiv:2511.08673",
+        "arxiv:2608.05061",
+        "arxiv:2610.12082",
+        "arxiv:2503.00520",
+        "arxiv:2507.07746",
+        "arxiv:2508.03799",
+        "arxiv:2603.07747",
+        "arxiv:2611.15853"
+      ]
+    },
+    {
+      "query": "graviton modes scalar type normalization symplectic current de Sitter static patch Higuchi Kodama Ishibashi",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:1109.4942",
+        "arxiv:2609.31928",
+        "arxiv:1405.3827",
+        "arxiv:2109.05845",
+        "arxiv:1803.01204",
+        "arxiv:1610.07211",
+        "arxiv:0810.5163",
+        "arxiv:1603.07338",
+        "arxiv:1403.3319",
+        "arxiv:astro-ph/9812465",
+        "arxiv:1909.04049",
+        "arxiv:2412.14749",
+        "arxiv:0809.2996",
+        "arxiv:2511.05417",
+        "arxiv:1205.4468"
+      ]
+    },
+    {
+      "query": "scalar gravitational perturbations symplectic normalization inner product global anti de Sitter AdS5 Ishibashi Wald",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2609.10805",
+        "arxiv:hep-th/0004067",
+        "arxiv:hep-th/0402184",
+        "arxiv:2410.23545",
+        "arxiv:2006.05735",
+        "arxiv:gr-qc/0305037",
+        "arxiv:0709.2388",
+        "arxiv:hep-th/0411056",
+        "arxiv:gr-qc/0105103",
+        "arxiv:hep-th/0609028",
+        "arxiv:1201.2132",
+        "arxiv:gr-qc/0301052",
+        "arxiv:1602.01188",
+        "arxiv:astro-ph/0107245",
+        "arxiv:0812.0152"
+      ]
+    },
+    {
+      "query": "higher-dimensional gravitational radiation sourced scalar particle anti-de Sitter space Kodama stress tensor emission",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:hep-th/0308128",
+        "pmcid:PMC5255938",
+        "arxiv:1010.3874",
+        "arxiv:hep-th/0609028",
+        "arxiv:hep-th/0206084",
+        "arxiv:hep-th/0212168",
+        "arxiv:1909.04049",
+        "arxiv:2006.05735",
+        "arxiv:hep-th/0601126",
+        "arxiv:hep-th/0512074",
+        "arxiv:hep-th/0612068",
+        "arxiv:hep-th/0411267",
+        "arxiv:2410.23545",
+        "arxiv:2201.01573",
+        "pmid:32469546"
+      ]
+    },
+    {
+      "query": "gauge invariant perturbations AdS bulk cosmological brane scalar master equation characteristic integration junction",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:hep-th/0104185",
+        "arxiv:hep-th/0004160",
+        "arxiv:hep-th/0004067",
+        "arxiv:astro-ph/0107245",
+        "arxiv:gr-qc/0303108",
+        "arxiv:hep-th/0610265",
+        "arxiv:hep-th/0411056",
+        "arxiv:hep-th/0108003",
+        "arxiv:hep-th/0409302",
+        "arxiv:hep-th/0408222",
+        "arxiv:hep-th/0006146",
+        "arxiv:hep-th/0206147",
+        "arxiv:hep-th/0005239",
+        "arxiv:hep-th/0012132",
+        "arxiv:hep-th/0012073"
+      ]
+    },
+    {
+      "query": "Noether identity adjoint gravitational wave master operator source conserved stress energy reciprocity",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2611.15321",
+        "arxiv:1710.08863",
+        "arxiv:2310.15322",
+        "arxiv:2507.22588",
+        "arxiv:gr-qc/0004042",
+        "arxiv:1210.0837",
+        "arxiv:1211.3268",
+        "arxiv:1807.03000",
+        "arxiv:2103.17160",
+        "arxiv:2504.11956",
+        "arxiv:0903.0501",
+        "arxiv:2512.22958",
+        "arxiv:1604.05974",
+        "arxiv:0712.3551",
+        "arxiv:2301.04023"
+      ]
+    },
+    {
+      "query": "Green identity gravitational waves tensor perturbations master equations source adjoint trace interaction Ward identity",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2610.32692",
+        "arxiv:hep-th/0308128",
+        "arxiv:hep-th/0004067",
+        "arxiv:2602.09183",
+        "arxiv:1209.3731",
+        "arxiv:hep-th/0305147",
+        "arxiv:2311.14513",
+        "arxiv:1711.01597",
+        "arxiv:2603.27386",
+        "arxiv:gr-qc/0209051",
+        "arxiv:gr-qc/0502028",
+        "arxiv:1909.04049",
+        "arxiv:2108.10872",
+        "arxiv:2409.07625",
+        "arxiv:2606.07070"
+      ]
+    },
+    {
+      "query": "relativistic Einstein perturbations anisotropic compact shells scalar corrugation instabilities radiation gravitational stress energy thin shell",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2604.05980",
+        "arxiv:2207.13754",
+        "arxiv:gr-qc/0212124",
+        "arxiv:2612.23674",
+        "arxiv:gr-qc/9808054",
+        "arxiv:2609.02066",
+        "arxiv:2612.23158",
+        "arxiv:0909.0287",
+        "arxiv:1002.4928",
+        "arxiv:1512.02037",
+        "arxiv:2407.02718",
+        "arxiv:2103.11698",
+        "arxiv:2610.35407",
+        "arxiv:2507.15720",
+        "arxiv:1909.06253"
+      ]
+    },
+    {
+      "query": "nonradiating gravitational sources linearized Einstein equations compact source inverse problem gravitational field exterior silent stress energy",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2306.07715",
+        "arxiv:2208.09362",
+        "arxiv:1806.06461",
+        "arxiv:gr-qc/9801101",
+        "arxiv:1301.2674",
+        "arxiv:2610.26623",
+        "arxiv:2304.03118",
+        "arxiv:1103.0543",
+        "arxiv:1008.4061",
+        "arxiv:2010.03119",
+        "arxiv:1312.7060",
+        "arxiv:2611.15853",
+        "arxiv:1310.2675",
+        "pmid:10013126",
+        "arxiv:2502.12160"
+      ]
+    },
+    {
+      "query": "non-radiating sources invisibility electromagnetic wave equation inverse source problem compact support uniqueness",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "pmid:10641836",
+        "arxiv:1901.00581",
+        "arxiv:1808.01425",
+        "arxiv:2204.02835",
+        "arxiv:2307.02072",
+        "arxiv:1803.10917",
+        "arxiv:2309.01058",
+        "arxiv:2010.00748",
+        "arxiv:2403.13212",
+        "arxiv:2509.26304",
+        "pmid:15524680",
+        "pmcid:PMC6104082",
+        "arxiv:2002.08732",
+        "arxiv:1812.06215",
+        "arxiv:2007.01096"
+      ]
+    },
+    {
+      "query": "intertwining gauge-invariant master operators anti-de Sitter perturbations scalar Darboux supersymmetry Regge Wheeler Kodama Ishibashi",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:hep-th/0004067",
+        "arxiv:1909.04049",
+        "arxiv:1302.1580",
+        "arxiv:1306.4927",
+        "arxiv:hep-th/0305147",
+        "arxiv:1809.05144",
+        "arxiv:hep-th/0308128",
+        "arxiv:1504.07580",
+        "arxiv:2410.23545",
+        "arxiv:0709.2388",
+        "arxiv:hep-th/0609028",
+        "arxiv:hep-th/0004160",
+        "arxiv:2402.10004",
+        "arxiv:2108.08668",
+        "arxiv:hep-th/0104185"
+      ]
+    },
+    {
+      "query": "non-uniqueness reconstruction gravitational sources compact support general relativity shielding local gluing Einstein equations nonradiating source inverse linearized gravity",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2306.07715",
+        "arxiv:2312.17706",
+        "arxiv:1407.4766",
+        "arxiv:2402.17598",
+        "arxiv:2610.39262",
+        "arxiv:2210.09663",
+        "arxiv:1701.00486",
+        "arxiv:2607.28599",
+        "arxiv:2210.13960",
+        "arxiv:1207.3481",
+        "arxiv:0908.1781",
+        "arxiv:2605.11080",
+        "arxiv:2002.01174",
+        "arxiv:1405.4503",
+        "arxiv:1806.06461"
+      ]
+    },
+    {
+      "query": "nonradiative modes source reconstruction linearized gravitational perturbations inverse source problem observer data Einstein equations stress energy",
+      "k": 15,
+      "to": "2026-12-19",
+      "primary_ids": [
+        "arxiv:2610.32692",
+        "arxiv:1806.06461",
+        "arxiv:2605.11080",
+        "arxiv:1405.4503",
+        "arxiv:2306.07715",
+        "arxiv:1908.09095",
+        "arxiv:2611.15853",
+        "arxiv:2610.41247",
+        "arxiv:2206.12597",
+        "arxiv:2610.38887",
+        "arxiv:2304.03118",
+        "arxiv:2405.18604",
+        "arxiv:2610.26623",
+        "arxiv:2403.20311",
+        "arxiv:1006.4907"
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0004067v2",
+      "version_date": "19 Jun 2000",
+      "title": "Gauge-invariant gravitational perturbations of maximally symmetric spacetimes",
+      "sha256": "e9946ff1c3113cc93839ca18ae510b0d9bccdc8e6dd2b7e40300601c7c626b47",
+      "cited": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0004160v3",
+      "version_date": "7 Aug 2000",
+      "title": "Brane World Cosmology - Gauge-Invariant Formalism for Perturbation",
+      "sha256": "6e1a73c892f605a60b58d4f4bf553a2c7896cd5dee6237da10c9e02a1907dc04",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0006146v2",
+      "version_date": "20 Oct 2000",
+      "title": "Perturbation of junction condition and doubly gauge-invariant variables",
+      "sha256": "b0c1b2da29435b8134f0fdcb1f3305d761beb4e9c20882f2e63d48ee3c7b6eb8",
+      "cited": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0104185v4",
+      "version_date": "6 Jun 2001",
+      "title": "Integro-differential equation for brane-world cosmological perturbations",
+      "sha256": "836396689312ae1fc5525fab59a04b6be7b773f065b546b88588796c691aff1d",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/gr-qc/0211060v2",
+      "version_date": "3 Jun 2003",
+      "title": "Improvement on the metric reconstruction scheme in the Regge-Wheeler-Zerilli formalism",
+      "sha256": "c43e2082dddf70953cd20f1c573434e33bc9ec51ed575f0d011269c749fcedef",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/gr-qc/0212124v1",
+      "version_date": "30 Dec 2002",
+      "title": "Relativistic shells: Dynamics, horizons, and shell crossing",
+      "sha256": "58d2e528085476fabe6176febe0288b60299957c3139edb29723c0a6d9e66f4b",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0305147v3",
+      "version_date": "30 Sep 2003",
+      "title": "A master equation for gravitational perturbations of maximally symmetric black holes in higher dimensions",
+      "sha256": "e1f58faac2dcad3759d9aa092eccc1ba9d0fc857b44bc4025fb5b62af5706c6e",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0308128v4",
+      "version_date": "2 Mar 2004",
+      "title": "Master equations for perturbations of generalised static black holes with charge in higher dimensions",
+      "sha256": "317219dcee4b2195b0a4c06c9d984daeb5f594f403235b653c6771a5beedcaf6",
+      "cited": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0402184v4",
+      "version_date": "6 May 2004",
+      "title": "Dynamics in Non-Globally-Hyperbolic Static Spacetimes III: Anti-de Sitter Spacetime",
+      "sha256": "e3c5c16f387fdf0b8b059aae9a8cd85ab5ffd8bbdbf81ee6e1e848c7706939d8",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0409302v2",
+      "version_date": "22 Dec 2004",
+      "title": "A note on the wellposedness of scalar brane world cosmological perturbations",
+      "sha256": "a44758a0b45625e16064b6756a9f2d345ae12aa5949b658f03c0921dca119675",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/gr-qc/0502028v1",
+      "version_date": "8 Feb 2005",
+      "title": "Gravitational perturbations of the Schwarzschild spacetime: A practical covariant and gauge-invariant formalism",
+      "sha256": "6b9ef2af0fb9ebddcd4e46e8a71466e2ea821cd4f43e25f03c7757c1a05056be",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0607068v2",
+      "version_date": "7 Dec 2006",
+      "title": "Numerical study of curvature perturbations in a brane-world inflation at high-energies",
+      "sha256": "c64e2310354cf276c361c4e6a3f44822171c334cc348d1ffe5ba6cfacaff4d1b",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/1010.3874v1",
+      "version_date": "19 Oct 2010",
+      "title": "Up to eleven: radiation from particles with arbitrary energy falling into higher-dimensional black holes",
+      "sha256": "4d7a184de194a3513d330067ff22cfb14c94e07360dee487fb31e86206e9c8df",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/1209.3731v2",
+      "version_date": "11 Jan 2013",
+      "title": "Linear perturbations of self-gravitating spherically symmetric configurations",
+      "sha256": "1153128027032131f1d574ba63135673d593bb083bd86a1e3fefc64c3ce52470",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/1302.1580v1",
+      "version_date": "6 Feb 2013",
+      "title": "Boundary Conditions for Kerr-AdS Perturbations",
+      "sha256": "852155337e1825671814bec07947852739b20c3be875f220e27a107aee1386e9",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/1306.4927v1",
+      "version_date": "20 Jun 2013",
+      "title": "Generalized Formalism in Gauge-Invariant Gravitational Perturbations",
+      "sha256": "ce4cd7fd2305cea7f5b6d149f1fa9e7e00b49c0bfe53ef23a7041ed75219b1f7",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/1405.3827v2",
+      "version_date": "16 May 2014",
+      "title": "Infrared-finite graviton two-point function in static de Sitter space",
+      "sha256": "403475e6782c1ade87762e19da098c706700070fc49a5304fbe74b86b2692548",
+      "cited": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/1405.4503v1",
+      "version_date": "18 May 2014",
+      "title": "Inverse problems in spacetime I: Inverse problems for Einstein equations - Extended preprint version",
+      "sha256": "c401175f8dfa6c125399a9052dca3aae4cfbaf4275017a7eb1370160f48ef9a2",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/1407.4766v2",
+      "version_date": "14 Dec 2015",
+      "title": "Localizing solutions of the Einstein constraint equations",
+      "sha256": "b8218f5ddc82161a2d4e6e2a51d589396f496106c01c1954b99c9473e6db14a3",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/1505.05278v1",
+      "version_date": "20 May 2015",
+      "title": "A generalization of the Zerilli master variable for a dynamical spherical spacetime",
+      "sha256": "0c6519ad7d65656a7e12a800e55895c4d15e6b5dbc2fbdc907de9fc29d5cf7bb",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/1806.06461v1",
+      "version_date": "17 Jun 2018",
+      "title": "Determination of space-time structures from gravitational perturbations",
+      "sha256": "71f5a6d1a43ecd3cc5d45bfcfd8bac7fd564849627ebbba27030c21c113f129d",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/1808.01425v3",
+      "version_date": "21 Mar 2021",
+      "title": "Scattering by curvatures, radiationless sources, transmission eigenfunctions and inverse scattering problems",
+      "sha256": "88d3e99e374028f225802846e9061af57bec8d787fe6639d661369853b1b04c2",
+      "cited": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/1909.04049v2",
+      "version_date": "22 Apr 2021",
+      "title": "Master equations and stability of Einstein-Maxwell-scalar black holes",
+      "sha256": "a644062fe11f884ce777aed5e2f4d223e39d25af85350a185752ef63b944a7ce",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2204.02835v1",
+      "version_date": "6 Apr 2022",
+      "title": "Visibility, invisibility and unique recovery of inverse electromagnetic problems with conical singularities",
+      "sha256": "44179238f05f0264ded8ca12e5a1ef2d0fee3e677e82b828b725cfccec2e5a49",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2207.13754v2",
+      "version_date": "22 Dec 2022",
+      "title": "Dynamical Instability of Self-Gravitating Membranes",
+      "sha256": "433a921ac38a459653afb1818f6007f1e2087b1b83b691d490a9bcf7b83f74c9",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2208.09362v5",
+      "version_date": "14 Nov 2023",
+      "title": "The gravitational field outside a spatially compact stationary source in a generic fourth-order theory of gravity",
+      "sha256": "9f28a7b94ecc8e6c6e1f75d1735b16be79ab56a4ac3138a037518649a2986491",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2306.07715v1",
+      "version_date": "13 Jun 2023",
+      "title": "The linearized Einstein equations with sources",
+      "sha256": "99309294ee9184a0c071df403fce674baa06ad6c4d3bfea46c8857c76decdf3a",
+      "cited": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.17706v2",
+      "version_date": "7 Aug 2026",
+      "title": "Optimal localization for the Einstein constraints",
+      "sha256": "df57bb2716b4b835534fb1f17ca0fcd9ad7e86e4d36ffb2f7e95b7224ab1c2bf",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.17598v2",
+      "version_date": "10 May 2024",
+      "title": "Optimal shielding for Einstein gravity",
+      "sha256": "aac5bdc22cb9bf160fc9fe60724e885b546eeaee14e04c7cab2e600bdc777059",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.23545v1",
+      "version_date": "31 Oct 2024",
+      "title": "Tidal Love numbers of static black holes in anti-de Sitter",
+      "sha256": "72e393fb1148b3c2aecb11406b25f67321ebdf94e340c1693bb11750d8d8bfd0",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.12377v1",
+      "version_date": "21 Jan 2025",
+      "title": "Mukkamala-Pere\\~niguez master function for even-parity perturbations of the Schwarzschild spacetime",
+      "sha256": "38a65ae4e06c04a17be6d14e2cc370d9968826829a4ce4ea38828596ddf3a5b5",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2503.09372v2",
+      "version_date": "19 Mar 2025",
+      "title": "Freelance Holography, Part II: Moving Boundary in Gauge/Gravity Correspondence",
+      "sha256": "6b89e638e3de33e6a5cb0f96974be1e525d7ffd75fda88f7f97e0dac1da8ef62",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.00367v3",
+      "version_date": "20 Sep 2025",
+      "title": "The ringdown of a black hole surrounded by a thin shell of matter",
+      "sha256": "c26c32ab8e5be1fa5b08d047fa39db8a426061ae9f5eb565e4613e7bf6992aaa",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.20661v1",
+      "version_date": "28 Jul 2025",
+      "title": "Geometric reflective boundary conditions for asymptotically Anti-de Sitter spaces",
+      "sha256": "4c59f76ce3a31cb65f42e03392e4a0838bcf01a7b0157422373ee5335c32f25b",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2510.19939v2",
+      "version_date": "14 Apr 2026",
+      "title": "Covariant phase space and the semi-classical Einstein equation",
+      "sha256": "02af74cae4d27a0abf33ded307146f86b40ea01fafb4290f9dd1b085416a69f1",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.19825v1",
+      "version_date": "22 Dec 2025",
+      "title": "On the Stability of Anisotropic Neutron Stars",
+      "sha256": "ca61fdf5bdfaff1c1e7072b3f70631ef93b0b3dc93a2ae50fff3916293aeb558",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.07747v1",
+      "version_date": "8 Mar 2026",
+      "title": "Green functions of the Regge-Wheeler and Teukolsky equations in Schwarzschild spacetime",
+      "sha256": "0def8602277d66968b44db19409563f0e1a3e2d8fd39a6c7329dea5b1db21853",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.05980v1",
+      "version_date": "7 Apr 2026",
+      "title": "Self-gravitating thin shells are dynamically unstable on all angular scales",
+      "sha256": "6c6a2bc828c3e968f19b4995d1102bfe856871f07c1a402c66c4e84018f367dc",
+      "cited": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/2605.04147v1",
+      "version_date": "5 May 2026",
+      "title": "Unifying the Regge-Wheeler-Zerilli and Bardeen-Press-Teukolsky formalisms on spherical backgrounds",
+      "sha256": "793e5450cd05f36c611c6e8944ec46d22521fab55d4b335eef3ce3178561c81a",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2605.06418v2",
+      "version_date": "27 Jun 2026",
+      "title": "Nonradial oscillations of realistic anisotropic neutron stars: Axial modes",
+      "sha256": "c0a10da99f784ed0e6bfccbd536a0aaf25df1aba42cbc784d3af740de9807314",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2605.11080v2",
+      "version_date": "12 Nov 2026",
+      "title": "Metric Reconstruction for Generic Black-Hole Perturbations",
+      "sha256": "bd2ed97fbe91f8cb7fe01a92a4c4a076b04b3dd4264f143fe7b7ee64fd19a81b",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2605.25417v3",
+      "version_date": "17 Sep 2026",
+      "title": "Relativistic elastic shells: material support and cavity geometry",
+      "sha256": "2d894b74f2e0e02db26fba9586fcdc998030569849407f77c33297e49ff87b72",
+      "cited": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.11380v4",
+      "version_date": "4 Dec 2026",
+      "title": "Quasinormal modes and tidal responses of black holes in generic anisotropic matter environments",
+      "sha256": "336f1b89f1708a8bacf3b84ac41a0f27bae00423e4d0700030e2ff5b48c31715",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.02066v2",
+      "version_date": "3 Sep 2026",
+      "title": "Collective Onset of Matter-Induced Scalarization around a Black Hole with Two Thin Shells",
+      "sha256": "f062d64180add957cce8c0b8d3a743587809acfbe94bbc826f7d1b57e784c195",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.07878v1",
+      "version_date": "7 Sep 2026",
+      "title": "Nonradial oscillations of realistic anisotropic neutron stars: Polar modes",
+      "sha256": "c2dda72c8986377efd73e5dcd7d4823f41dc9d520ee48d480eae5c12eba3aa8b",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.10805v3",
+      "version_date": "11 Nov 2026",
+      "title": "Alternative Boundary Conditions in Asymptotically Anti-de Sitter Spacetimes",
+      "sha256": "f4d1e79ab2d77acf2aa047b519f43c18278e629f7214c93f7b39b71ca2b48b0f",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.31928v1",
+      "version_date": "25 Sep 2026",
+      "title": "General Relativity with Finite Boundaries",
+      "sha256": "4e9048e7dc3bd6bc054977667a60e247f5bab99421dd088ea6caa6a8ca796554",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.03798v1",
+      "version_date": "1 Oct 2026",
+      "title": "Dynamical thin shells in black hole ringdown",
+      "sha256": "d2e930950d325ecc8db1f56d8f07f0cf8b1b710f8eeff8924957fc197226298a",
+      "cited": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.17629v1",
+      "version_date": "13 Oct 2026",
+      "title": "Exact radial stability threshold for a Minkowski-Schwarzschild thin shell",
+      "sha256": "c501c698752271b3a632b63d4a1d827af80d15cacbcb7db268ce2675e068563b",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.18952v1",
+      "version_date": "13 Oct 2026",
+      "title": "Nonlinear Perturbations of Relativistic Stars",
+      "sha256": "6d17dadb26892c0d3d861cb09bb9a2ba9ad23cc86a429e09c27725281435455a",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.32692v1",
+      "version_date": "23 Oct 2026",
+      "title": "First-Order Structure of the Linearised Einstein Equations: Constant-Curvature Backgrounds",
+      "sha256": "0c20e23f39d2582c27a82d157254ed1d03533db197af03cc3fc2945d330aea3a",
+      "cited": true
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.15321v2",
+      "version_date": "24 Nov 2026",
+      "title": "Conserved Gravitational-wave Stress-Energy Tensor in General Metric Theories",
+      "sha256": "dbfe65d7a1633f997c820bed17c428caf6299dddf1d3c27b8cd831d38afc8f2f",
+      "cited": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.06782v1",
+      "version_date": "4 Dec 2026",
+      "title": "Polar perturbations of relativistic elastic stars with background shear",
+      "sha256": "9fca9e19df4fc45f1e102b8b1fcc28f4c293cf3b3b4fef8cf8b6cfda2532b413",
+      "cited": true
+    }
+  ]
+}

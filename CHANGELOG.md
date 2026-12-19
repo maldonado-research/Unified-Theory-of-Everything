@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2026.12.19-candidate.46 — Scalar response of matter
+
+- Calculated the [expansion difference](checkpoint_2026_12_19/compression/SIGNAL.md) between compression laws at first order in both wave amplitude and cloud mass. Tested two initial states, three overlapping profiles and two methods for the incident signal.
+- Derived a [conditional inverse](checkpoint_2026_12_19/compression/INVERSE.md) and found [three optimal sampling times](checkpoint_2026_12_19/compression/DESIGN.md) for each archived table. Checked recovery on a separate grid.
+- Examined [material stability](checkpoint_2026_12_19/compression/EDGE.md), [silent sources](checkpoint_2026_12_19/compression/SILENT.md) and the [short wavelength limit of a static HDblast shell](checkpoint_2026_12_19/compression/RELATED.md).
+
 ## TOE-GitHub-2026.12.18-candidate.45 — Tensor waves and matter
 
 - Propagated a [tensor pulse](checkpoint_2026_12_18/medium/PROPAGATION.md) through four mass profiles to the moving receiver and compared two numerical methods.
