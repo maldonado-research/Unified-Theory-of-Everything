@@ -1,0 +1,176 @@
+{
+  "utc": "2026-12-27",
+  "method": "Firecrawl research category with limit 15. Each result is an arXiv identifier or URL without query string. Repeated entries reflect the returned ranking.",
+  "searches": [
+    {
+      "query": "2026 gravitational waves propagation dispersive media matter anisotropic stress hydrodynamics",
+      "results": [
+        "1406.7139v2",
+        "2609.05639v1",
+        "2612.41190v1",
+        "1406.7139",
+        "2512.21328v2",
+        "2510.21439v3",
+        "2612.41190",
+        "https://www.researchgate.net/publication/318488058_Damping_of_gravitational_waves_by_matter",
+        "1601.07064v2",
+        "2608.19755v1",
+        "https://link.springer.com/article/10.1140/epjc/s10052-020-08769-z",
+        "2510.21439"
+      ]
+    },
+    {
+      "query": "time domain transmission inverse scattering one-dimensional wave transmission coefficient reconstruction nonuniqueness",
+      "results": [
+        "2612.38270",
+        "https://www.sciencedirect.com/topics/earth-and-planetary-sciences/inverse-scattering",
+        "2511.15058v1",
+        "2612.38270",
+        "2612.38266",
+        "https://www.researchgate.net/publication/231120482_A_sampling_method_for_inverse_scattering_in_the_time_domain",
+        "https://www.researchgate.net/profile/Margaret-Cheney/publication/3201939_Inverse_electromagnetic_scattering_models_for_sea_ice/links/544535980cf2f14fb80ef666/Inverse-electromagnetic-scattering-models-for-sea-ice.pdf",
+        "1701.01070",
+        "https://link.springer.com/chapter/10.1007/978-3-030-38431-9_1",
+        "https://www.researchgate.net/profile/Tuncay-Aktosun/2",
+        "2612.00124v2",
+        "https://www.researchgate.net/publication/346805063_Inverse_Scattering_Source_Problems",
+        "https://www.sciencedirect.com/science/article/pii/S2590055219300022",
+        "https://www.researchgate.net/profile/Matti-Lassas/3",
+        "2612.00124v3"
+      ]
+    },
+    {
+      "query": "linearized Einstein perturbation gravitational waves matter stars elasticity scattering 2026",
+      "results": [
+        "2505.01878v1",
+        "2602.03212",
+        "2612.27391v1",
+        "1606.04980",
+        "2110.01837v2",
+        "2604.15195v1",
+        "astro-ph/9603128",
+        "2611.22417v1",
+        "2612.25462",
+        "2610.06299v1",
+        "2603.02034v1",
+        "2401.01670v1",
+        "2603.26886v1",
+        "2603.28857v2",
+        "2610.25316v1"
+      ]
+    },
+    {
+      "query": "inverse hyperbolic boundary problem transmission reflection time dependent wave equation 1D impedance Goursat",
+      "results": [
+        "https://www.researchgate.net/publication/231141866_Inverse_scattering_problem_for_hyperbolic_systems_on_a_semi-axis_in_the_case_of_equal_number_of_incident_and_scattered_waves",
+        "https://www.researchgate.net/publication/374067556_No_reflection_paradox_at_the_boundary_of_hyperbolic_medium",
+        "https://www.researchgate.net/profile/Rakesh-Rakesh-5",
+        "https://www.researchgate.net/publication/343271809_Direct_and_Inverse_Sturm-Liouville_Problems_A_Method_of_Solution",
+        "https://www.researchgate.net/publication/49458991_A_numerical_solution_of_a_one-dimensional_blood_flow_model_-_moving_grid_approach",
+        "https://link.springer.com/content/pdf/10.1007/978-1-4613-9121-0.pdf",
+        "http://arxiv.org/list/math/2024-11",
+        "https://www.sciencedirect.com/topics/mathematics/distributional-sense",
+        "https://www.researchgate.net/publication/37445442_Mathematical_Modelling_and_Numerical_Simulation_of_the_Cardiovascular_System",
+        "http://arxiv.org/list/math/2018-09",
+        "https://link.springer.com/content/pdf/10.1007/978-94-009-0703-4.pdf",
+        "https://link.springer.com/content/pdf/10.1007/978-1-4615-2852-4.pdf"
+      ]
+    },
+    {
+      "query": "2026 arxiv inverse gravitational wave propagation matter tomography frequency dispersion waveform",
+      "results": [
+        "2603.15838",
+        "2505.21628v2",
+        "2607.01697v1",
+        "2607.17431",
+        "2611.04713",
+        "2512.21328v2",
+        "2609.05639",
+        "1508.07250v2",
+        "2606.26736v1",
+        "2612.01537v1",
+        "2609.15462",
+        "1308.5240v1"
+      ]
+    },
+    {
+      "query": "Hausdorff moment problem ill posed recovery inverse Gerth 2025 2026",
+      "results": [
+        "2104.06029v2",
+        "2206.04127",
+        "2206.04127",
+        "https://www.researchgate.net/profile/Bernd-Hofmann-2",
+        "2612.26462",
+        "https://arxiv.org/list/math/new",
+        "https://www.researchgate.net/publication/419541178_Inverse_Problem_Approach_for_Parton_Distribution_Functions_from_Lattice_Mellin_Moments",
+        "https://www.researchgate.net/figure/Relations-between-strict-singularity-compactness-and-type-of-ill-posedness-for-equations_fig1_271532881",
+        "https://www.researchgate.net/profile/Stefan-Kindermann",
+        "2505.19782",
+        "2307.00273",
+        "http://arxiv.org/list/math/2023-08"
+      ]
+    },
+    {
+      "query": "Schrödinger diagonal Green function asymptotic expansion local Gel'fand Dikii resolvent one-dimensional",
+      "results": [
+        "cond-mat/9809182",
+        "0707.2146v1",
+        "math/9905143",
+        "2208.01578",
+        "https://www.sciencedirect.com/science/article/am/pii/S0021999122003345",
+        "2612.09056v1",
+        "math/0004120",
+        "1401.4588",
+        "cond-mat/9803317",
+        "2308.10291v1",
+        "math/0201019",
+        "hep-th/0305240"
+      ]
+    },
+    {
+      "query": "2026 gravitational waves matter dispersion axial perturbations scattering stellar propagation",
+      "results": [
+        "2611.17840",
+        "2612.27391v1",
+        "1105.1678v1",
+        "2611.17840",
+        "2411.16861v1",
+        "2512.21328",
+        "2610.05886v1",
+        "2611.04525v2",
+        "2512.22679v1",
+        "https://journals.aps.org/prd/accepted/10.1103/ddc7-2pch",
+        "1606.04980",
+        "2001.06373v3"
+      ]
+    },
+    {
+      "query": "2026 inverse scattering gravitational waves transmission coefficients black hole quasinormal inverse problems",
+      "results": [
+        "2610.24356v2",
+        "1902.07611v1",
+        "2603.12466v2",
+        "2608.13643v1",
+        "2607.22967v2",
+        "2609.25228v1",
+        "2612.02618v1",
+        "2610.24356",
+        "2512.17786v2",
+        "2504.01909v4",
+        "2508.13294v1",
+        "2608.01061v1",
+        "2601.13411v2",
+        "https://link.springer.com/article/10.1140/epjc/s10052-025-14996-z",
+        "2607.07715v1"
+      ]
+    }
+  ],
+  "pdf_sha256": {
+    "math/0004120v2": "a94eae34591ec3471d529fefc215fb8033608ab91a0f524db4e12f3a81d010dd",
+    "2104.06029v2": "02f2432ffcbfbdb3bd6ce21146d0cc2a74a7d3b303021c9cdaafa4412fc15f50",
+    "2609.05639v2": "f5d10228781d5dda907bfb06cb35d16dac6dd34af231f001123bf6c9aebc97a9",
+    "2611.17840v1": "9149782243001ec6a975eeea6866fac0f61d0694313f85e5d56a8f719db10c1d",
+    "2612.27391v1": "9da1cf89a9350dc2e7d48f6498ce003638503ccf6b1fb82e201a6680ec00f130",
+    "math/9905143v1": "77c90b3c77c1c54ab98161e035ae8e9a6d5940c5437bec10ceb8911a3c1924bb"
+  }
+}

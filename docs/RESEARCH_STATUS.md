@@ -308,3 +308,7 @@ A [local material calculation](../checkpoint_2026_12_18/synchronization/00_READ_
 ## Can a receiver sense the compression law?
 
 [At fixed angular degree](../checkpoint_2026_12_19/compression/00_READ_FIRST.md) the mixed signal at a moving receiver distinguishes materials hidden from a tensor wave. The initial state strongly affects sensitivity. The new [noise limit](../checkpoint_2026_12_19/compression/DESIGN.md) assumes calibrated inputs. The stability of a complete finite-mass configuration remains unresolved.
+
+## Waves through quiet matter
+
+[Two ideal histories](../checkpoint_2026_12_27/quiet/THEORY.md) suffice for a binary mixture at mixed order. The inverse is unstable. In the [three-population test](../checkpoint_2026_12_27/quiet/FORWARD.md), a weighted average is much better determined than the separate fractions.
