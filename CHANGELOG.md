@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2026.12.27-candidate.47 — Waves through quiet matter
+
+- Derived [conditional uniqueness and instability](checkpoint_2026_12_27/quiet/THEORY.md) for the binary pressure law from two angular histories.
+- Tested the [incident wave, moving receiver and weighted average](checkpoint_2026_12_27/quiet/FORWARD.md) on two grids. A fit for all three fractions failed.
+- Checked [early returns](checkpoint_2026_12_27/quiet/ECHO.md) and an [obstruction for emitters restricted to outward master energy flux](checkpoint_2026_12_27/quiet/RELATED.md). Included the earlier preparation supplement.
+
 ## GitHub supplement to candidate.46 — 19 December 2026
 
 [What if the starting state is unknown?](checkpoint_2026_12_19/compression/PREPARATION.md) The six-reading inverse attains the full worst-case bound on the archived and finer tables separately. A test across grids fails. The Zenodo edition stays unchanged.

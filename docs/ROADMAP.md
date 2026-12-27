@@ -148,3 +148,7 @@ Use [both radial profiles](../checkpoint_2026_12_18/budget/COST.md) with a speci
 ## Separate preparation from compression
 
 [Prepared and initially compressed layers](../checkpoint_2026_12_19/compression/SIGNAL.md) give very different responses to the same probe. Derive the initial strain and velocity from a causal launch through an initially quiet cloud. Test whether a second pulse or angular mode can separate preparation errors from changes of compression law. Carry the constraints and boundary mass changes to second order before extrapolating to finite mass. Test a material with radial restoring forces against the [instability and boundary obstruction](../checkpoint_2026_12_19/compression/EDGE.md).
+
+## Tie the return to a physical source
+
+[The quiet launch](../checkpoint_2026_12_27/quiet/RELATED.md) requires some inward master energy flux near switch-off. Construct a causal emitter with storage, check its backreaction and derive a local measured quantity from the [return field](../checkpoint_2026_12_27/quiet/ECHO.md). Test robustness of the leading weighted moment to relaxation of the constitutive law, source errors and finite cloud mass.
