@@ -152,3 +152,7 @@ Use [both radial profiles](../checkpoint_2026_12_18/budget/COST.md) with a speci
 ## Tie the return to a physical source
 
 [The quiet launch](../checkpoint_2026_12_27/quiet/RELATED.md) requires some inward master energy flux near switch-off. Construct a causal emitter with storage, check its backreaction and derive a local measured quantity from the [return field](../checkpoint_2026_12_27/quiet/ECHO.md). Test robustness of the leading weighted moment to relaxation of the constitutive law, source errors and finite cloud mass.
+
+## Stabilize the layers and repeat the inverse test
+
+The [local tidal reading](../checkpoint_2026_12_28/response/DETECTOR.md) resolves the earlier null sampling problem for a five-dimensional vacuum station. The [layer calculation](../checkpoint_2026_12_28/response/RELAXATION.md) finds growth even with dissipation. Derive the stress and equilibrium from a material model with a radial restoring mechanism. Test its large angular degrees, conservation, characteristic speeds and front coefficients before reusing the inverse result. Check sensitivity to common proper rates, finite mass, source errors and a physical reference measurement.
