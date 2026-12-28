@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2026.12.28-candidate.48 — Tidal return and relaxation
+
+- Related the return to [local tidal curvature](checkpoint_2026_12_28/response/DETECTOR.md) and derived a [three-degree uniqueness result](checkpoint_2026_12_28/response/RETURN.md) for a common relaxation law.
+- Derived [transmission and material stability tests](checkpoint_2026_12_28/response/RELAXATION.md) for the same law. Local pressure dissipation leaves a growing mode.
+- Published [tidal data and discrimination tests](checkpoint_2026_12_28/response/DESIGN.md), including profile misspecification and unknown drift.
+
 ## TOE-GitHub-2026.12.27-candidate.47 — Waves through quiet matter
 
 - Derived [conditional uniqueness and instability](checkpoint_2026_12_27/quiet/THEORY.md) for the binary pressure law from two angular histories.

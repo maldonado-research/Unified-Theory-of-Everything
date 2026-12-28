@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "Cite the 27 December 2026 research edition archived on Zenodo. The inverse result assumes exact paired signals."
+message: "Cite the 28 December 2026 research edition archived on Zenodo. The inverse result assumes exact paired signals."
 type: software
-title: "Unified Theory of Everything Research Program — What Can a Wave Tell Us About a Quiet Cloud?"
+title: "Unified Theory of Everything Research Program — Can a Gravitational Echo Reveal How Pressure Relaxes?"
 authors:
   - family-names: Maldonado
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0009-3937-6527"
-version: "TOE-GitHub-2026.12.27-candidate.47"
-doi: "10.5281/zenodo.25695030"
-date-released: "2026-12-27"
+version: "TOE-GitHub-2026.12.28-candidate.48"
+doi: "10.5281/zenodo.25701682"
+date-released: "2026-12-28"
 url: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 repository-code: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 license: CC-BY-4.0
@@ -20,6 +20,7 @@ keywords:
   - optical delay
   - tensor perturbations
   - compression
+  - relaxation
   - synchronization
   - energy conditions
   - inverse problems

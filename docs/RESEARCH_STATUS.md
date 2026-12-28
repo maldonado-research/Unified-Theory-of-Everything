@@ -312,3 +312,7 @@ A [local material calculation](../checkpoint_2026_12_18/synchronization/00_READ_
 ## Waves through quiet matter
 
 [Two ideal histories](../checkpoint_2026_12_27/quiet/THEORY.md) suffice for a binary mixture at mixed order. The inverse is unstable. In the [three-population test](../checkpoint_2026_12_27/quiet/FORWARD.md), a weighted average is much better determined than the separate fractions.
+
+## Tidal return and relaxation
+
+[Three ideal tidal histories](../checkpoint_2026_12_28/response/RETURN.md) suffice to identify a common pressure relaxation law and its active mass density. [Finite discrimination](../checkpoint_2026_12_28/response/DESIGN.md) is sensitive to profile assumptions. The model retains a growing layer mode.
