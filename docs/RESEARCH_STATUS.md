@@ -316,3 +316,7 @@ A [local material calculation](../checkpoint_2026_12_18/synchronization/00_READ_
 ## Tidal return and relaxation
 
 [Three ideal tidal histories](../checkpoint_2026_12_28/response/RETURN.md) suffice to identify a common pressure relaxation law and its active mass density. [Finite discrimination](../checkpoint_2026_12_28/response/DESIGN.md) is sensitive to profile assumptions. The model retains a growing layer mode.
+
+## Hidden orbits
+
+Two independent incident shear patterns [recover a fourth angular moment](../checkpoint_2026_12_30/solid/INVERSE.md) under ideal five-component readout. [Energy control](../checkpoint_2026_12_30/solid/ENERGY.md) depends on the mass and sector. The [scalar comparison](../checkpoint_2026_12_30/solid/SCALAR.md) is dilute and still uses a growing reference.

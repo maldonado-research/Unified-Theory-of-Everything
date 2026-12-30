@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2026.12.30-candidate.49 — Hidden orbits
+
+- Constructed [distinct circular populations](checkpoint_2026_12_30/solid/CONTEXT.md) with identical equilibrium stress, and derived [coupled shear energy and growth tests](checkpoint_2026_12_30/solid/ENERGY.md).
+- Proved [a two-input reconstruction](checkpoint_2026_12_30/solid/INVERSE.md) for fourth moments. Computed the [finite-mass signals](checkpoint_2026_12_30/solid/EXPERIMENT.md) and bounded a zero of the leading transmission contrast.
+- Derived [scalar response and front coefficients](checkpoint_2026_12_30/solid/SCALAR.md) in a separate dilute comparison, with an independent stress projection.
+
 ## TOE-GitHub-2026.12.28-candidate.48 — Tidal return and relaxation
 
 - Related the return to [local tidal curvature](checkpoint_2026_12_28/response/DETECTOR.md) and derived a [three-degree uniqueness result](checkpoint_2026_12_28/response/RETURN.md) for a common relaxation law.
