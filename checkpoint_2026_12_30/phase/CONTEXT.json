@@ -1,0 +1,1020 @@
+{
+  "literature": {
+    "utc": "2026-12-30",
+    "method": "Full-text literature searches. Each list retains arXiv identifiers in returned order including repeated hits. Selected PDFs were downloaded directly from arXiv. Cited sections record the passages used. No complete review or priority inference.",
+    "searches": [
+      {
+        "query": "augmented density velocity moments degeneracy spherical systems Dejonghe same velocity dispersions distribution functions",
+        "limit": 10,
+        "arxiv_hits": [
+          "1104.0014",
+          "1207.1709",
+          "astro-ph/0501092",
+          "1104.0014",
+          "astro-ph/9902089",
+          "1104.0014",
+          "astro-ph/0611746",
+          "1409.0581",
+          "astro-ph/0207233",
+          "0809.0901"
+        ]
+      },
+      {
+        "query": "Einstein Vlasov static spherical relativistic anisotropic distribution function angular momentum pressure ansatz inversion",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/9304028",
+          "1806.10539",
+          "gr-qc/0609074",
+          "gr-qc/0502091",
+          "gr-qc/9304028",
+          "gr-qc/0605151",
+          "1106.1367",
+          "1806.10539",
+          "1106.1367",
+          "2511.12570"
+        ]
+      },
+      {
+        "query": "same energy momentum tensor different distribution function relativistic Einstein Vlasov degeneracy static spherically symmetric",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/0112009",
+          "0711.4620",
+          "gr-qc/0112009",
+          "gr-qc/0112009",
+          "gr-qc/0208082",
+          "1708.07191",
+          "2005.05988",
+          "gr-qc/0112009",
+          "1806.10539",
+          "1006.1225"
+        ]
+      },
+      {
+        "query": "general relativistic stellar dynamics inversion augmented mass density anisotropy moments Dejonghe distribution function energy angular momentum",
+        "limit": 10,
+        "arxiv_hits": [
+          "astro-ph/0207233",
+          "astro-ph/0402527",
+          "astro-ph/0402527",
+          "astro-ph/0402527",
+          "astro-ph/0207233",
+          "astro-ph/0207233",
+          "1212.1455",
+          "astro-ph/0207233",
+          "astro-ph/0402527",
+          "1410.4110"
+        ]
+      },
+      {
+        "query": "Einstein cluster circular orbits phase space distribution function angular momentum Funk transform inverse measure",
+        "limit": 10,
+        "arxiv_hits": [
+          "2106.15155",
+          "2411.05365",
+          "2511.12570",
+          "2106.15155",
+          "2301.08085",
+          "2512.22267",
+          "2608.12540",
+          "2007.08471",
+          "1208.6274",
+          "2511.15540"
+        ]
+      },
+      {
+        "query": "Funk transform spherical harmonics great circle eigenvalues injective even distribution S2 equators",
+        "limit": 10,
+        "arxiv_hits": [
+          "1806.06672",
+          "1806.06672",
+          "1510.01595",
+          "2303.05179",
+          "1003.5565",
+          "2307.08138",
+          "1510.01595",
+          "1510.01595",
+          "2411.05365",
+          "1501.02532"
+        ]
+      },
+      {
+        "query": "Einstein Vlasov anti de Sitter static spherical massive distributions steady states in four dimensions",
+        "limit": 10,
+        "arxiv_hits": [
+          "2004.10505",
+          "2004.10505",
+          "1106.1367",
+          "1402.2077",
+          "2404.07659",
+          "2306.17774",
+          "2108.10895",
+          "2210.17112",
+          "2005.13307",
+          "1609.01735"
+        ]
+      },
+      {
+        "query": "non-unique anisotropic Plummer Dejonghe stellar dynamical systems distribution same density velocity dispersion all moments",
+        "limit": 10,
+        "arxiv_hits": [
+          "1305.5965",
+          "astro-ph/9910286",
+          "astro-ph/9808218",
+          "0809.0901",
+          "0812.4898",
+          "1001.3632",
+          "astro-ph/0312150",
+          "astro-ph/0006110",
+          "0812.4898",
+          "astro-ph/0006110"
+        ]
+      },
+      {
+        "query": "relativistic Einstein Vlasov collisionless response gravitational waves anisotropic stresses fourth moments gravitational tidal perturbations",
+        "limit": 10,
+        "arxiv_hits": [
+          "0911.2190",
+          "2408.01531",
+          "1301.5900",
+          "2111.11342",
+          "1606.03035",
+          "2609.14755",
+          "1301.5900",
+          "gr-qc/9403032",
+          "1306.3578",
+          "0805.3234"
+        ]
+      },
+      {
+        "query": "2026 Einstein Vlasov collisionless simulations relativistic stellar clusters spherical equilibria radial perturbations stability",
+        "limit": 10,
+        "arxiv_hits": [
+          "2611.12831",
+          "2310.08253",
+          "2105.05556",
+          "gr-qc/0601112",
+          "1106.1367",
+          "astro-ph/0304202",
+          "2310.08253",
+          "2106.15155",
+          "1908.10303",
+          "2105.05556"
+        ]
+      },
+      {
+        "query": "mass anisotropy degeneracy spherical anisotropic equilibrium higher velocity moments Jeans equations distribution inversion 2026",
+        "limit": 10,
+        "arxiv_hits": [
+          "1305.5965",
+          "2606.26218",
+          "1309.3276",
+          "0810.1291",
+          "2609.05597",
+          "1207.1709",
+          "2603.29502",
+          "1805.05883",
+          "0811.3535",
+          "0905.0638"
+        ]
+      },
+      {
+        "query": "nonnegative distribution function phase-space consistent augmented density inversion Riemann Liouville fractional calculus spherical An",
+        "limit": 10,
+        "arxiv_hits": [
+          "1201.6113",
+          "1202.0004",
+          "1201.6113",
+          "1201.6113",
+          "1202.0004",
+          "1202.0004",
+          "1201.6113",
+          "1201.6113",
+          "1201.6113",
+          "1202.0004"
+        ]
+      },
+      {
+        "query": "relativistic rotating stationary galaxies Vlasov equation energy momentum tensor kinetic matter same metric macroscopic nonuniqueness counterexamples",
+        "limit": 10,
+        "arxiv_hits": [
+          "1106.1367",
+          "1910.12152",
+          "gr-qc/0206069",
+          "2306.11741",
+          "2209.05325",
+          "2306.11741",
+          "1106.1367",
+          "2406.04471",
+          "gr-qc/0502091",
+          "2208.04218"
+        ]
+      },
+      {
+        "query": "\"same static spacetime\" \"stress-energy tensor\" Vlasov infinite number distribution functions massive",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/0210101",
+          "gr-qc/0112009",
+          "2606.25425",
+          "gr-qc/0112009",
+          "gr-qc/0112009",
+          "2103.13714",
+          "2210.07673",
+          "gr-qc/9402015",
+          "gr-qc/0206069",
+          "gr-qc/0112009"
+        ]
+      },
+      {
+        "query": "\"same stress-energy\" \"Vlasov\" massive distribution function inverse static angular momentum spherical symmetry",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/0210101",
+          "0711.4620",
+          "gr-qc/0112009",
+          "gr-qc/0112009",
+          "gr-qc/0112009",
+          "1610.08908",
+          "gr-qc/0112009",
+          "gr-qc/0012059",
+          "1708.07191",
+          "gr-qc/0112009"
+        ]
+      },
+      {
+        "query": "spherical relativistic stellar dynamics exact inversion distribution function relativistic moments Dejonghe Fackerell Eddington general relativity Plummer",
+        "limit": 10,
+        "arxiv_hits": [
+          "1410.4110",
+          "1410.4110",
+          "1410.4110",
+          "1410.4110",
+          "1307.8433",
+          "1410.4110",
+          "1410.4110",
+          "1410.4110",
+          "astro-ph/0611746",
+          "2506.13636"
+        ]
+      },
+      {
+        "query": "massive Einstein Vlasov matter distribution invertibility non uniqueness macroscopic steady state energy density angular pressure same equilibrium family",
+        "limit": 10,
+        "arxiv_hits": [
+          "2305.02098",
+          "1806.10539",
+          "1810.00809",
+          "2001.08645",
+          "1806.10539",
+          "1810.00809",
+          "0903.4092",
+          "2009.08163",
+          "gr-qc/0611053",
+          "2209.05325"
+        ]
+      },
+      {
+        "query": "spherical anti de Sitter Einstein Vlasov massive particles equilibria negative cosmological constant static solutions asymptotically cosmological",
+        "limit": 10,
+        "arxiv_hits": [
+          "2103.13714",
+          "1106.1367",
+          "2306.17774",
+          "2210.17112",
+          "2103.13714",
+          "gr-qc/0502091",
+          "2103.13714",
+          "2411.17445",
+          "gr-qc/0205092",
+          "hep-th/0301027"
+        ]
+      },
+      {
+        "query": "spherical Einstein Vlasov exact models Einstein cluster same energy density higher angular structure near gravitational perturbations circular particles 2026",
+        "limit": 10,
+        "arxiv_hits": [
+          "2611.12831",
+          "gr-qc/0204008",
+          "2511.12570",
+          "1009.2596",
+          "0705.1756",
+          "gr-qc/0210101",
+          "2202.00202",
+          "2106.15155",
+          "0807.4728",
+          "1409.5176"
+        ]
+      },
+      {
+        "query": "spherically symmetric collisionless matter non unique distributions exact general relativistic anisotropy inversion 2025 2026",
+        "limit": 10,
+        "arxiv_hits": [
+          "2608.12540",
+          "1201.1816",
+          "2608.12540",
+          "2611.22970",
+          "2306.10434",
+          "1707.08666",
+          "2306.10434",
+          "2602.22168",
+          "gr-qc/0012059",
+          "0705.1756"
+        ]
+      }
+    ],
+    "pdfs": [
+      {
+        "version": "gr-qc/0112009v1",
+        "downloaded": "https://arxiv.org/pdf/gr-qc/0112009",
+        "bytes": 404905,
+        "sha256": "18bb3e1346cd7330f500c74f75d7de101907e92844affc99d3cbe516118d97e5",
+        "cited_sections": "Section III, discussion after Eq. (42)"
+      },
+      {
+        "version": "gr-qc/0609074v4",
+        "downloaded": "https://arxiv.org/pdf/gr-qc/0609074",
+        "bytes": 301721,
+        "sha256": "6c9878a900e81b02a9abae8d0bb31401a1aa069d0ea2a97daeb381ecc92add81",
+        "cited_sections": null
+      },
+      {
+        "version": "0705.1756v2",
+        "downloaded": "https://arxiv.org/pdf/0705.1756",
+        "bytes": 200100,
+        "sha256": "65127e52fb3b2b0a69b872d3d5833cfb4eb1f575c8cbcb19f8d2eecdba7bd819",
+        "cited_sections": null
+      },
+      {
+        "version": "1104.0014v2",
+        "downloaded": "https://arxiv.org/pdf/1104.0014",
+        "bytes": 200083,
+        "sha256": "13c7f3235948464f719126fe8a63e598b8bc98b79dc951440b06d94c4952ba12",
+        "cited_sections": "Section 4.3"
+      },
+      {
+        "version": "1201.6113v1",
+        "downloaded": "https://arxiv.org/pdf/1201.6113",
+        "bytes": 426847,
+        "sha256": "214f950c8f108ef8c0d3a2df5f3aca09999822c30c47ed824e107ad9bdd3c870",
+        "cited_sections": "Eqs. (40)–(48)"
+      },
+      {
+        "version": "1202.0004v1",
+        "downloaded": "https://arxiv.org/pdf/1202.0004",
+        "bytes": 318683,
+        "sha256": "4d10037a3193b78773319cbe4cff4aba49a0e5136d9e84ecd5913ae1da60f200",
+        "cited_sections": null
+      },
+      {
+        "version": "1207.1709v3",
+        "downloaded": "https://arxiv.org/pdf/1207.1709",
+        "bytes": 750898,
+        "sha256": "ef66b268a2716785a7399d302ed1d75e3fb01b4a15daf63645aa2f3027f05a6f",
+        "cited_sections": null
+      },
+      {
+        "version": "1410.4110v1",
+        "downloaded": "https://arxiv.org/pdf/1410.4110",
+        "bytes": 1095897,
+        "sha256": "4ff2227944c83214763812bea75da998782bee2f02adc298596b78878b875457",
+        "cited_sections": "Abstract, introduction near Eq. (5) and conclusions"
+      },
+      {
+        "version": "1610.08908v2",
+        "downloaded": "https://arxiv.org/pdf/1610.08908",
+        "bytes": 2192332,
+        "sha256": "3f69b11c16e32932ff55c236a194e42f16998fbf16b3914153532b7acd79eb2b",
+        "cited_sections": "Discussion near Eq. (23)"
+      },
+      {
+        "version": "1707.08666v1",
+        "downloaded": "https://arxiv.org/pdf/1707.08666",
+        "bytes": 323952,
+        "sha256": "c5abc9c5105bbb43a42f6af4d92b46c37744c0e809e1358f38946e8c9624c339",
+        "cited_sections": "Eqs. (2), (16), (18), (22)–(25), (37) and Proposition 1"
+      },
+      {
+        "version": "1806.10539v3",
+        "downloaded": "https://arxiv.org/pdf/1806.10539",
+        "bytes": 547280,
+        "sha256": "8e0402d826badf3e126e1afab5fd9ab9e3f665fa524580463ac62704da8cf6e8",
+        "cited_sections": "Definition 3.1"
+      },
+      {
+        "version": "2103.13714v4",
+        "downloaded": "https://arxiv.org/pdf/2103.13714",
+        "bytes": 537053,
+        "sha256": "3d5a0eb2fb0cdd8a73b299dfec00c319426f601509a6d65ef762c60c595ee973",
+        "cited_sections": "Eqs. (9)–(11)"
+      },
+      {
+        "version": "2105.05556v1",
+        "downloaded": "https://arxiv.org/pdf/2105.05556",
+        "bytes": 2286765,
+        "sha256": "25fb594a3d6cd3b06b8b01d5e2d0658df3b62dbd67873169ba4eed61654cfe68",
+        "cited_sections": null
+      },
+      {
+        "version": "2106.15155v1",
+        "downloaded": "https://arxiv.org/pdf/2106.15155",
+        "bytes": 118291,
+        "sha256": "2473c710b7a2135c924b8ce2d8dc9cbb4e001d844882ad84390aca614245494b",
+        "cited_sections": null
+      },
+      {
+        "version": "2303.05179v1",
+        "downloaded": "https://arxiv.org/pdf/2303.05179",
+        "bytes": 2262015,
+        "sha256": "8a203c2b939df0e4efcbbac0c07e71941128f2e25e293c33038ac5886cd55622",
+        "cited_sections": "Eq. (10) and Theorem 2"
+      },
+      {
+        "version": "2411.05365v1",
+        "downloaded": "https://arxiv.org/pdf/2411.05365",
+        "bytes": 193062,
+        "sha256": "ac33e674c34f594e15b9b63e467de9e4fc32aa6684c7bb4e178883696525a082",
+        "cited_sections": "Theorem 1"
+      },
+      {
+        "version": "2511.12570v2",
+        "downloaded": "https://arxiv.org/pdf/2511.12570",
+        "bytes": 552562,
+        "sha256": "67ed019c2d92c3c93e2c7af5d11504d618ab278bfa3c90a6f7acc8386ebdba70",
+        "cited_sections": null
+      },
+      {
+        "version": "2606.26218v1",
+        "downloaded": "https://arxiv.org/pdf/2606.26218",
+        "bytes": 2912890,
+        "sha256": "bc501f1a4b8789e3f665341f97da141fdd41f6ee3b7605a7ec2b7dfbbecf8382",
+        "cited_sections": null
+      },
+      {
+        "version": "2608.12540v2",
+        "downloaded": "https://arxiv.org/pdf/2608.12540",
+        "bytes": 705560,
+        "sha256": "456af0a616457806a452ae263b3348eb3e87869089d062d34f30f8526202d78f",
+        "cited_sections": "Abstract"
+      },
+      {
+        "version": "2611.12831v1",
+        "downloaded": "https://arxiv.org/pdf/2611.12831",
+        "bytes": 14240143,
+        "sha256": "068e14b0915d268596d327a61e8729592ac3f26bf1b14f4b0703ceb1962a499c",
+        "cited_sections": "Eq. (16) and Section III D"
+      },
+      {
+        "version": "2611.22970v1",
+        "downloaded": "https://arxiv.org/pdf/2611.22970",
+        "bytes": 1503997,
+        "sha256": "ac625eafedd60f23d6f13859fdd234825e234c209b6a6934011e02b6a7fd1399",
+        "cited_sections": null
+      },
+      {
+        "version": "gr-qc/9304028v1",
+        "downloaded": "https://arxiv.org/pdf/gr-qc/9304028",
+        "bytes": 168537,
+        "sha256": "ba916e0c3581a1cc53b26529bf36f995d9295abdd203939c2b943b2034315228",
+        "cited_sections": "Section 2, Eqs. (2.1)–(2.2)"
+      }
+    ],
+    "publisher_checks": [
+      {
+        "doi": "10.1093/mnras/224.1.13",
+        "scope": "Abstract and Section 4, Eqs. (49)–(54)",
+        "url": "https://academic.oup.com/mnras/article-pdf/224/1/13/4099097/mnras224-0013.pdf"
+      },
+      {
+        "doi": "10.1103/PhysRevD.97.064012",
+        "scope": "Publisher abstract only",
+        "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.97.064012"
+      }
+    ],
+    "inspire": {
+      "url": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1613302&size=100&fields=titles,arxiv_eprints,dois",
+      "total": 2,
+      "records": [
+        {
+          "id": "1780846",
+          "title": "PPN rotation curves in static distributions with spherical symmetry",
+          "arxiv": "2002.05862"
+        },
+        {
+          "id": "3226709",
+          "title": "Numerical-Relativity Particle-in-Cell Simulations: Self-Gravitating Collisionless Matter in Dynamical Spacetimes",
+          "arxiv": "2611.12831"
+        }
+      ]
+    }
+  },
+  "portfolio": {
+    "scope": "Public Zenodo metadata, selected GitHub texts and page hashes. Version IDs, concept IDs, titles and creator lists agreed across the two creator-name searches. Name-only matches remain unconfirmed. No full-archive or independent peer review.",
+    "zenodo": {
+      "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=20&sort=mostrecent",
+      "start_utc": "2026-12-30T02:57:24Z",
+      "page_lengths": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        11
+      ],
+      "versions": 251,
+      "end_utc": "2026-12-30T02:57:52Z",
+      "cross_check": {
+        "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=25&sort=mostrecent",
+        "start_utc": "2026-12-30T02:57:24Z",
+        "page_lengths": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          1
+        ],
+        "versions": 251,
+        "end_utc": "2026-12-30T02:57:55Z"
+      },
+      "orcid_search": {
+        "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0009-3937-6527%22&allversions=true&page=1&size=25&sort=mostrecent",
+        "start_utc": "2026-12-30T02:57:25Z",
+        "page_lengths": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          16
+        ],
+        "versions": 241,
+        "end_utc": "2026-12-30T02:57:53Z",
+        "extra": [],
+        "missing": []
+      },
+      "orcid": "0009-0009-3937-6527",
+      "concepts": 9,
+      "name_only_matches": [
+        17872788,
+        17925419,
+        17934374,
+        17968738,
+        18048513,
+        18050020,
+        18050129,
+        18089007,
+        18103077,
+        18157426
+      ],
+      "orcid_match_count": 241,
+      "concept_inventory": [
+        {
+          "concept": 17088132,
+          "latest_version": 25775931,
+          "title": "HDblast — Can the switch imitate the pulse?",
+          "versions": [
+            17968738,
+            18048513,
+            18089007,
+            18157426,
+            18158842,
+            18236838,
+            18341882,
+            18406745,
+            18807647,
+            19499967,
+            19747409,
+            20313949,
+            21367209,
+            21998599,
+            22285737,
+            22287013,
+            22347452,
+            23114217,
+            23225288,
+            23228395,
+            23244754,
+            23294979,
+            23335485,
+            24351089,
+            24351909,
+            24352252,
+            24352632,
+            24353248,
+            24353557,
+            24354293,
+            24354840,
+            24355584,
+            24355836,
+            24356257,
+            24356734,
+            24356875,
+            24357251,
+            24357388,
+            24358059,
+            24360096,
+            24361277,
+            24374531,
+            24375564,
+            24376497,
+            24377289,
+            24378057,
+            24378925,
+            24379598,
+            24380589,
+            24381850,
+            24382645,
+            24383815,
+            24385102,
+            24386416,
+            24387565,
+            24405438,
+            24406309,
+            24407401,
+            24407984,
+            24408924,
+            24409605,
+            24415138,
+            24423944,
+            24424913,
+            24426913,
+            24427724,
+            24429546,
+            24639135,
+            24738907,
+            24740500,
+            24754450,
+            24758091,
+            24761091,
+            24761858,
+            24762630,
+            24770231,
+            24787742,
+            24797763,
+            24816790,
+            24830916,
+            24840988,
+            24842019,
+            24844189,
+            24845501,
+            25040388,
+            25061640,
+            25109597,
+            25110042,
+            25110959,
+            25112620,
+            25113503,
+            25114652,
+            25128437,
+            25130128,
+            25132061,
+            25134675,
+            25135595,
+            25136221,
+            25137494,
+            25138060,
+            25140746,
+            25141685,
+            25142899,
+            25144818,
+            25149814,
+            25150904,
+            25160852,
+            25163479,
+            25165890,
+            25175926,
+            25177468,
+            25180533,
+            25199545,
+            25215372,
+            25216780,
+            25218502,
+            25219223,
+            25221041,
+            25222231,
+            25224331,
+            25226079,
+            25228049,
+            25229469,
+            25231629,
+            25236515,
+            25238973,
+            25241420,
+            25243579,
+            25245465,
+            25247511,
+            25249393,
+            25251113,
+            25253009,
+            25254481,
+            25256720,
+            25394712,
+            25395571,
+            25398462,
+            25400717,
+            25400986,
+            25401369,
+            25402287,
+            25402478,
+            25402702,
+            25403113,
+            25404906,
+            25432694,
+            25650181,
+            25655335,
+            25665583,
+            25669040,
+            25672097,
+            25672924,
+            25673522,
+            25677330,
+            25678349,
+            25695401,
+            25701792,
+            25702407,
+            25703720,
+            25704667,
+            25708137,
+            25730225,
+            25734140,
+            25734857,
+            25735529,
+            25736894,
+            25739064,
+            25742163,
+            25743776,
+            25775931
+          ]
+        },
+        {
+          "concept": 17335714,
+          "latest_version": 22398093,
+          "title": "Theory of Mutation by Natural Dominance (TMD) — v2.6.5: portable campaign execution and stricter result acceptance",
+          "versions": [
+            17934374,
+            18133653,
+            18166188,
+            18501085,
+            20186340,
+            22398093
+          ]
+        },
+        {
+          "concept": 17726159,
+          "latest_version": 20218030,
+          "title": "Einstein Audit for Faster-Than-Light Hidden Sectors (FTL-only): A2 Strict Protocol Freeze and Provider-Return Gate",
+          "versions": [
+            18499411,
+            20218030
+          ]
+        },
+        {
+          "concept": 17872787,
+          "latest_version": 25775545,
+          "title": "Unified Theory of Everything Research Program — What Can a Gravitational Echo Reveal About Hidden Orbits?",
+          "versions": [
+            17872788,
+            17925419,
+            18050020,
+            18165756,
+            18509529,
+            20241403,
+            22319172,
+            25113144,
+            25113578,
+            25114856,
+            25115404,
+            25128071,
+            25135184,
+            25135889,
+            25163715,
+            25165992,
+            25215354,
+            25216000,
+            25216929,
+            25217345,
+            25221373,
+            25226729,
+            25244238,
+            25248996,
+            25395417,
+            25396995,
+            25399685,
+            25400740,
+            25401842,
+            25695030,
+            25701682,
+            25775545
+          ]
+        },
+        {
+          "concept": 18050128,
+          "latest_version": 22400638,
+          "title": "Quantized Horizon Response (HRF): Composite-Alternative Separation and Fixed-Conditioning GW250114 Replay - v5.3",
+          "versions": [
+            18050129,
+            18103077,
+            18166094,
+            18806067,
+            20192925,
+            22400638
+          ]
+        },
+        {
+          "concept": 18135951,
+          "latest_version": 22399940,
+          "title": "DMDE Triplepoint + CosmoGate: Five-Channel Weak-Rate Closure and Frozen-Pair Differential-Response Design (v0.9.20)",
+          "versions": [
+            18135952,
+            18165708,
+            18613652,
+            20187862,
+            22399940
+          ]
+        },
+        {
+          "concept": 18193771,
+          "latest_version": 22400470,
+          "title": "AntiMatter: Wilson-Line and Cosmology Audit - Efficiency-Dependent Energy Bounds and Reproducibility (v1.23.1)",
+          "versions": [
+            18193772,
+            18489895,
+            20186901,
+            22400470
+          ]
+        },
+        {
+          "concept": 22922927,
+          "latest_version": 23111008,
+          "title": "HDBLAST: Scalar Junction Consistency and a Corrected Static de Sitter Branch",
+          "versions": [
+            22922928,
+            23111008
+          ]
+        },
+        {
+          "concept": 23068055,
+          "latest_version": 25221538,
+          "title": "Mutation by Natural Dominance — Does picking the winner more often mean smaller losses?",
+          "versions": [
+            23068056,
+            23075312,
+            23113326,
+            23219776,
+            23970140,
+            24356344,
+            24356808,
+            24377555,
+            24377898,
+            24378187,
+            24379400,
+            24382132,
+            24409045,
+            24427132,
+            24427842,
+            24429958,
+            25115096,
+            25135424,
+            25135974,
+            25163958,
+            25215980,
+            25217994,
+            25221538
+          ]
+        }
+      ],
+      "added": [
+        {
+          "url": "https://doi.org/10.5281/zenodo.25775931",
+          "version": 25775931,
+          "title": "HDblast — Can the switch imitate the pulse?"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25775545",
+          "version": 25775545,
+          "title": "Unified Theory of Everything Research Program — What Can a Gravitational Echo Reveal About Hidden Orbits?"
+        }
+      ],
+      "removed": [],
+      "latest_search": {
+        "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&page=1&size=20&sort=mostrecent",
+        "utc": "2026-12-30T02:57:25Z",
+        "concepts": 9,
+        "versions": [
+          25775931,
+          25775545,
+          25221538,
+          23111008,
+          22398093,
+          22400470,
+          22399940,
+          22400638,
+          20218030
+        ]
+      }
+    },
+    "websites": {
+      "HDblast": {
+        "url": "https://maldonado-research.github.io/HDblast/",
+        "sha256": "35a98bfc53a2d62022dcbaff665f43412147480d0a1dd39b43151889026fab26",
+        "utc": "2026-12-30T02:57:52Z"
+      },
+      "arrival": {
+        "url": "https://maldonado-research.github.io/HDblast/arrival/",
+        "sha256": "c87d86487652ed50b79160fb39568377d14f1a897093f36e1f0b31845c175f8d",
+        "utc": "2026-12-30T02:57:53Z"
+      },
+      "pairs": {
+        "url": "https://maldonado-research.github.io/HDblast/pairs/",
+        "sha256": "69c3ec0a7e35f40baa96e181044edd2bf2a5563f40f415ff1a33243a70823ccf",
+        "utc": "2026-12-30T02:57:53Z"
+      },
+      "Unified Theory": {
+        "url": "https://maldonado-research.github.io/projects/unified-theory-of-everything/",
+        "sha256": "94674f567bca2add580f8890a7fbd0813a00dd18b017d986aaf2d31cd6468792",
+        "utc": "2026-12-30T02:57:53Z"
+      }
+    },
+    "comparison_reference": "../../checkpoint_2026_12_30/solid/CONTEXT.json",
+    "github": {
+      "AntiMatter": {
+        "base": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+        "head": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+        "new_commits": 0,
+        "utc": "2026-12-30 02:57:36 UTC"
+      },
+      "Millennium-Prize-Problems": {
+        "base": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+        "head": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+        "new_commits": 0,
+        "utc": "2026-12-30 02:57:37 UTC"
+      },
+      "black-holes-hrf": {
+        "base": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+        "head": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+        "new_commits": 0,
+        "utc": "2026-12-30 02:57:38 UTC"
+      },
+      "dmde-research": {
+        "base": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+        "head": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+        "new_commits": 0,
+        "utc": "2026-12-30 02:57:39 UTC"
+      },
+      "faster-than-light": {
+        "base": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+        "head": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+        "new_commits": 0,
+        "utc": "2026-12-30 02:57:40 UTC"
+      },
+      "HDblast": {
+        "base": "e46b423b195f3d8e43e083ed32fe7d733c64be11",
+        "head": "45cb1883ea10bde60f8109b33667f42b3c996d36",
+        "new_commits": 3,
+        "utc": "2026-12-30 02:57:41 UTC",
+        "selected_files": [
+          {
+            "path": "research/HDBLAST_ACTIVE_20261230/README.md",
+            "sha": "864fe891126fde0ec4b0e12ffbdec1d8240d60c7"
+          },
+          {
+            "path": "research/HDBLAST_ACTIVE_20261230/budget.md",
+            "sha": "46899a65e3c9cef52fe17a7a1d261ec354c08fab"
+          },
+          {
+            "path": "research/HDBLAST_ANGULAR_RESPONSE_20261228/angular.md",
+            "sha": "eee3f517f71da03e4c97ab3e1250883c3a3b76ef"
+          },
+          {
+            "path": "research/HDBLAST_AUTONOMOUS_SOURCE_20261228/kinetic.md",
+            "sha": "b0896926e3257f6b8c3fa2774160cb212f1c192b"
+          }
+        ]
+      },
+      "Unified-Theory-of-Everything": {
+        "base": "fed3558a013b86ccceaa5a89319d456861ee097c",
+        "head": "4ac71f122c7a18ebbfb1e24dacf271e9a7ccb5ef",
+        "new_commits": 2,
+        "utc": "2026-12-30 02:57:43 UTC"
+      }
+    }
+  }
+}

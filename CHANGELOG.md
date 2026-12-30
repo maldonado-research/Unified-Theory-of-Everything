@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2026.12.30-candidate.50 — Hidden velocities
+
+- Built two pairs of [positive massive equilibria](checkpoint_2026_12_30/phase/00_READ_FIRST.md) with identical static gravity, density and pressures. Compared the pressure condition to [prior work](checkpoint_2026_12_30/phase/CONTEXT.md).
+- Characterized the [allowed tangential moment profiles](checkpoint_2026_12_30/phase/RANGE.md) up to amplitude and proved [a sharp degree threshold](checkpoint_2026_12_30/phase/MOMENTS.md).
+- Derived [local tidal tests](checkpoint_2026_12_30/phase/HIGHER.md), integrated [directly over particle momenta](checkpoint_2026_12_30/phase/REPLAY.md) and checked [three-station discrimination](checkpoint_2026_12_30/phase/NUMERICS.md).
+
 ## TOE-GitHub-2026.12.30-candidate.49 — Hidden orbits
 
 - Constructed [distinct circular populations](checkpoint_2026_12_30/solid/CONTEXT.md) with identical equilibrium stress, and derived [coupled shear energy and growth tests](checkpoint_2026_12_30/solid/ENERGY.md).

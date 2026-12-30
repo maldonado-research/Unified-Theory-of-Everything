@@ -320,3 +320,7 @@ A [local material calculation](../checkpoint_2026_12_18/synchronization/00_READ_
 ## Hidden orbits
 
 Two independent incident shear patterns [recover a fourth angular moment](../checkpoint_2026_12_30/solid/INVERSE.md) under ideal five-component readout. [Energy control](../checkpoint_2026_12_30/solid/ENERGY.md) depends on the mass and sector. The [scalar comparison](../checkpoint_2026_12_30/solid/SCALAR.md) is dilute and still uses a growing reference.
+
+## Hidden velocities
+
+Two [explicit massive pairs](../checkpoint_2026_12_30/phase/00_READ_FIRST.md) have the same gravitational field in four dimensions. Their [local tidal response](../checkpoint_2026_12_30/phase/AXIAL.md) after a prescribed change to the initial data can differ. The [literature comparison](../checkpoint_2026_12_30/phase/CONTEXT.md) identifies the stronger fixed-energy condition in a proposed converse. External visibility, evolution and independent review remain open.
