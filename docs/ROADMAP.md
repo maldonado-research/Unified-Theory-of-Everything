@@ -156,3 +156,7 @@ Use [both radial profiles](../checkpoint_2026_12_18/budget/COST.md) with a speci
 ## Stabilize the layers and repeat the inverse test
 
 The [local tidal reading](../checkpoint_2026_12_28/response/DETECTOR.md) resolves the earlier null sampling problem for a five-dimensional vacuum station. The [layer calculation](../checkpoint_2026_12_28/response/RELAXATION.md) finds growth even with dissipation. Derive the stress and equilibrium from a material model with a radial restoring mechanism. Test its large angular degrees, conservation, characteristic speeds and front coefficients before reusing the inverse result. Check sensitivity to common proper rates, finite mass, source errors and a physical reference measurement.
+
+## Test the shear inversion under realistic errors
+
+Use [the two-input proof](../checkpoint_2026_12_30/solid/INVERSE.md) to construct a finite-bandwidth estimator with unknown launch errors. Bound which radial averages survive noise. Connect the prescribed ports to a local tidal readout. Test noncircular distributions and close the coupled scalar problem before drawing conclusions about stability beyond the five shear modes.

@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "Cite the 28 December 2026 research edition archived on Zenodo. The inverse result assumes exact paired signals."
+message: "Cite the 30 December 2026 research edition archived on Zenodo. The inverse result assumes known geometry and exact polarization records."
 type: software
-title: "Unified Theory of Everything Research Program — Can a Gravitational Echo Reveal How Pressure Relaxes?"
+title: "Unified Theory of Everything Research Program — What Can a Gravitational Echo Reveal About Hidden Orbits?"
 authors:
   - family-names: Maldonado
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0009-3937-6527"
-version: "TOE-GitHub-2026.12.28-candidate.48"
-doi: "10.5281/zenodo.25701682"
-date-released: "2026-12-28"
+version: "TOE-GitHub-2026.12.30-candidate.49"
+doi: "10.5281/zenodo.25775545"
+date-released: "2026-12-30"
 url: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 repository-code: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 license: CC-BY-4.0
@@ -21,6 +21,7 @@ keywords:
   - tensor perturbations
   - compression
   - relaxation
+  - collisionless matter
   - synchronization
   - energy conditions
   - inverse problems
