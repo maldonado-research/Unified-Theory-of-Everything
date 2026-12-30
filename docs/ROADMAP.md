@@ -160,3 +160,7 @@ The [local tidal reading](../checkpoint_2026_12_28/response/DETECTOR.md) resolve
 ## Test the shear inversion under realistic errors
 
 Use [the two-input proof](../checkpoint_2026_12_30/solid/INVERSE.md) to construct a finite-bandwidth estimator with unknown launch errors. Bound which radial averages survive noise. Connect the prescribed ports to a local tidal readout. Test noncircular distributions and close the coupled scalar problem before drawing conclusions about stability beyond the five shear modes.
+
+## Evolve the two distributions
+
+Test the [local tidal slope](../checkpoint_2026_12_30/phase/AXIAL.md) with a separate kinetic evolution. Compare the prepared and unprepared pairs under mesh, momentum and time refinement. Evaluate truncation errors against [the computed signal scale](../checkpoint_2026_12_30/phase/NUMERICS.md). A spherical experiment has no spherical gravitational radiation. To test vacuum observability, use a nonspherical preparation, solve for propagation into the exterior and separate that signal from the initial deformation itself.
