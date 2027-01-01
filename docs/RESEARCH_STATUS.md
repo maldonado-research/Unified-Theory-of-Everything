@@ -324,3 +324,7 @@ Two independent incident shear patterns [recover a fourth angular moment](../che
 ## Hidden velocities
 
 Two [explicit massive pairs](../checkpoint_2026_12_30/phase/00_READ_FIRST.md) have the same gravitational field in four dimensions. Their [local tidal response](../checkpoint_2026_12_30/phase/AXIAL.md) after a prescribed change to the initial data can differ. The [literature comparison](../checkpoint_2026_12_30/phase/CONTEXT.md) identifies the stronger fixed-energy condition in a proposed converse. External visibility, evolution and independent review remain open.
+
+## Exterior signal · 1 January 2027
+
+An internal quadrupole can distinguish the two matched clouds at an exterior detector in linear theory. [The geometric contrast](../checkpoint_2027_01_01/front/GEOMETRIC.md) loses half its launch contribution along the path. The remaining signal [survives to infinity](../checkpoint_2027_01_01/front/VACUUM.md) and the calibrated profile must obey [two integral constraints](../checkpoint_2027_01_01/front/SUM_RULES.md). The effect in this example is very small. No observation or unified field theory follows.

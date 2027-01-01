@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "Cite the 30 December 2026 research edition archived on Zenodo. The inverse result assumes known geometry and calibrated interior measurements."
+message: "Cite the 1 January 2027 research edition archived on Zenodo. The inverse result assumes known geometry and calibrated interior preparations."
 type: software
-title: "Unified Theory of Everything Research Program — Can Different Particle Orbits Produce Identical Gravity?"
+title: "Unified Theory of Everything Research Program — Can a Gravitational Wave Reveal Hidden Particle Motion?"
 authors:
   - family-names: Maldonado
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0009-3937-6527"
-version: "TOE-GitHub-2026.12.30-candidate.50"
-doi: "10.5281/zenodo.25776343"
-date-released: "2026-12-30"
+version: "TOE-GitHub-2027.01.01-candidate.51"
+doi: "10.5281/zenodo.25856215"
+date-released: "2027-01-01"
 url: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 repository-code: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 license: CC-BY-4.0
@@ -24,6 +24,7 @@ keywords:
   - collisionless matter
   - Einstein-Vlasov system
   - velocity moments
+  - axial perturbations
   - synchronization
   - energy conditions
   - inverse problems

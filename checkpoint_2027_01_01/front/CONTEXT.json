@@ -1,0 +1,2189 @@
+{
+  "literature": {
+    "utc": "2027-01-01",
+    "method": "Bounded full-text literature searches. Ranked arXiv identifiers include repeated hits. Selected PDFs downloaded directly from arXiv. Cited sections mark the passages used. Supplementary web checks below exclude exploratory search pages. INSPIRE entries are a separate citation screen by metadata only. No priority inference.",
+    "searches": [
+      {
+        "query": "geometric optics gravitational waves collisionless gas Vlasov dispersion tensor null plane matter",
+        "limit": 10,
+        "arxiv_hits": [
+          "1708.05576",
+          "1708.05576",
+          "1110.0408",
+          "gr-qc/0405086",
+          "astro-ph/9607124",
+          "1105.0147",
+          "gr-qc/0204008",
+          "1708.05576",
+          "1110.0408",
+          "2507.23069"
+        ]
+      },
+      {
+        "query": "gravitational waves kinetic dispersion Vlasov gas Garg Dodin susceptibility matter polarizability arbitrary momentum distribution",
+        "limit": 10,
+        "arxiv_hits": [
+          "2204.09095",
+          "2005.01256",
+          "2204.09095",
+          "2204.09095",
+          "2204.09095",
+          "2204.09095",
+          "2106.05062",
+          "2005.01256",
+          "2307.05844",
+          "2204.09095"
+        ]
+      },
+      {
+        "query": "noninteracting particles gravitational wave dispersion anisotropic stress cancellation on light cone action kinetic gravitational polarizability",
+        "limit": 10,
+        "arxiv_hits": [
+          "1110.0408",
+          "2405.09614",
+          "1802.09447",
+          "2410.17010",
+          "2204.09095",
+          "1801.00386",
+          "1101.5592",
+          "1406.7139",
+          "1707.05192",
+          "1801.00386"
+        ]
+      },
+      {
+        "query": "gravitational waves collisionless anisotropic gas kinetic theory Einstein Vlasov Landau damping tensor polarization relativistic",
+        "limit": 10,
+        "arxiv_hits": [
+          "2507.23069",
+          "2408.01531",
+          "2408.01531",
+          "gr-qc/0102031",
+          "gr-qc/0102031",
+          "2005.08010",
+          "2005.08010",
+          "2507.23069",
+          "2507.23069",
+          "1307.7571"
+        ]
+      },
+      {
+        "query": "gravitational waves collisionless dark matter Boltzmann dispersion index of refraction cold dark matter",
+        "limit": 10,
+        "arxiv_hits": [
+          "1801.00386",
+          "2211.13988",
+          "1801.00386",
+          "2303.03331",
+          "1801.00386",
+          "2303.03331",
+          "1801.00386",
+          "1801.00386",
+          "2302.06402",
+          "1801.00386"
+        ]
+      },
+      {
+        "query": "linear response collisionless matter gravitational waves contact terms stress tensor gravitational polarization Ward identity",
+        "limit": 10,
+        "arxiv_hits": [
+          "2510.22346",
+          "2510.22346",
+          "2510.22346",
+          "2609.05639",
+          "2601.03631",
+          "gr-qc/9510038",
+          "1307.0392",
+          "2307.05844",
+          "2609.05639",
+          "2510.22346"
+        ]
+      },
+      {
+        "query": "Vlasov gravitational wave propagation Einstein kinetic graviton polarization tensor mass shell plasma",
+        "limit": 10,
+        "arxiv_hits": [
+          "2408.01531",
+          "gr-qc/9510038",
+          "gr-qc/9510038",
+          "2408.01531",
+          "gr-qc/9510046",
+          "1106.3888",
+          "gr-qc/9510038",
+          "1301.5900",
+          "1301.5900",
+          "2601.03631"
+        ]
+      },
+      {
+        "query": "perturbations spherical Einstein Vlasov axial gauge invariant parity tidal love numbers",
+        "limit": 10,
+        "arxiv_hits": [
+          "2502.20185",
+          "2211.14325",
+          "2306.15633",
+          "2410.23545",
+          "2503.04287",
+          "2006.11083",
+          "1509.02171",
+          "2601.20962",
+          "2311.11830",
+          "2605.02633"
+        ]
+      },
+      {
+        "query": "odd parity perturbations spherical spacetime axial source Gerlach Sengupta Gundlach gauge invariant matter",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/9809059",
+          "2411.16841",
+          "gr-qc/9809059",
+          "1012.2766",
+          "1505.05278",
+          "0810.4786",
+          "gr-qc/9809059",
+          "gr-qc/0012056",
+          "1809.03307",
+          "gr-qc/0305058"
+        ]
+      },
+      {
+        "query": "axial gravitational waves stars anisotropic stress source Regge Wheeler Gerlach Sengupta perturbations spherical spacetimes",
+        "limit": 10,
+        "arxiv_hits": [
+          "1505.05278",
+          "gr-qc/0111066",
+          "gr-qc/0111066",
+          "gr-qc/0111066",
+          "gr-qc/0111066",
+          "0810.4786",
+          "gr-qc/0502064",
+          "1409.0014",
+          "0810.4786",
+          "2411.16841"
+        ]
+      },
+      {
+        "query": "collisionless stellar distribution gravitational waves nonspherical perturbations cluster Einstein Vlasov Boltzmann odd parity tidal",
+        "limit": 10,
+        "arxiv_hits": [
+          "1606.03035",
+          "1203.6861",
+          "astro-ph/9912495",
+          "1307.0392",
+          "2106.13284",
+          "gr-qc/0204008",
+          "astro-ph/9709130",
+          "gr-qc/0305058",
+          "1307.0392",
+          "2112.05165"
+        ]
+      },
+      {
+        "query": "tidal response collisionless dark matter halo Vlasov distribution gravitational wave resonances Love numbers Einstein cluster",
+        "limit": 10,
+        "arxiv_hits": [
+          "2605.02633",
+          "2608.07678",
+          "2606.11380",
+          "2608.07678",
+          "2412.14831",
+          "1606.03035",
+          "1606.03035",
+          "1606.03035",
+          "2605.02633",
+          "2608.07678"
+        ]
+      },
+      {
+        "query": "axial tidal perturbation matter distributions effective anisotropic fluid dark matter halo axial perturbations environmental black hole",
+        "limit": 10,
+        "arxiv_hits": [
+          "2412.14831",
+          "2605.02633",
+          "2605.02633",
+          "2605.02633",
+          "2509.03556",
+          "2605.02633",
+          "2610.39548",
+          "2608.07678",
+          "2612.10179",
+          "2606.11380"
+        ]
+      },
+      {
+        "query": "relativistic tidal perturbation spherical Einstein cluster Vlasov matter odd parity tides tidal response kinetic theory 2026",
+        "limit": 10,
+        "arxiv_hits": [
+          "2604.08679",
+          "2411.08089",
+          "1504.06606",
+          "2603.29726",
+          "2311.11830",
+          "2604.08679",
+          "2605.25417",
+          "2210.14025",
+          "1304.2228",
+          "1811.11364"
+        ]
+      },
+      {
+        "query": "Einstein Vlasov linearized system perturbations steady state spherical nonspherical metric mode",
+        "limit": 10,
+        "arxiv_hits": [
+          "1006.1225",
+          "1205.6198",
+          "2305.02098",
+          "2210.09861",
+          "1205.6198",
+          "1212.5028",
+          "gr-qc/9710066",
+          "2506.02104",
+          "gr-qc/9710066",
+          "math-ph/0010031"
+        ]
+      },
+      {
+        "query": "gravitational waves inverse scattering spherical stars axial quasi normal modes reconstruction potential density",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/0009055",
+          "gr-qc/0009055",
+          "gr-qc/0009055",
+          "1105.1678",
+          "1105.1678",
+          "gr-qc/9603024",
+          "1105.1678",
+          "1105.1678",
+          "1105.1678",
+          "1105.1678"
+        ]
+      },
+      {
+        "query": "inverse problem Einstein Vlasov observation gravitational waves light ray transform distribution kinetic metric",
+        "limit": 10,
+        "arxiv_hits": [
+          "2305.00560",
+          "math-ph/0304021",
+          "1701.08225",
+          "math-ph/0301031",
+          "2510.24005",
+          "2408.01531",
+          "hep-ph/0310337",
+          "2408.01531",
+          "2507.23069",
+          "math-ph/0301031"
+        ]
+      },
+      {
+        "query": "angular gravitational wave dispersion collisionless medium null cone cancellation susceptibility resonant kinetic response gravitational waves Garg Dodin",
+        "limit": 10,
+        "arxiv_hits": [
+          "2307.05844",
+          "2204.09095",
+          "2005.01256",
+          "2204.09095",
+          "2411.12757",
+          "2204.09095",
+          "2408.02553",
+          "2204.09095",
+          "2106.05062",
+          "2204.09095"
+        ]
+      },
+      {
+        "query": "Boltzmann equation tensorial perturbations gravitational waves massive neutrino damping collisionless stress energy",
+        "limit": 10,
+        "arxiv_hits": [
+          "0805.3234",
+          "1801.00386",
+          "hep-ph/0611121",
+          "hep-ph/0611121",
+          "1307.7571",
+          "0805.3234",
+          "2302.06402",
+          "astro-ph/0607076",
+          "2208.12948",
+          "2208.12948"
+        ]
+      },
+      {
+        "query": "Einstein cluster axial perturbations collisionless anisotropic pressure stars gravitational resonances",
+        "limit": 10,
+        "arxiv_hits": [
+          "2608.07678",
+          "2606.11380",
+          "2612.10179",
+          "2612.10179",
+          "2605.02633",
+          "2608.07678",
+          "2605.26124",
+          "2208.07695",
+          "2511.07858",
+          "2608.07678"
+        ]
+      },
+      {
+        "query": "gravitational wave refraction kinetic Vlasov collisionless matter inhomogeneous waves geometric optics beyond geometric optics anisotropic susceptibility",
+        "limit": 10,
+        "arxiv_hits": [
+          "2307.05844",
+          "1708.05576",
+          "0907.4270",
+          "1907.02823",
+          "physics/0410007",
+          "1804.09647",
+          "2108.13250",
+          "1910.13326",
+          "2603.04430",
+          "2003.05558"
+        ]
+      },
+      {
+        "query": "\"axial\" \"Einstein cluster\" \"anisotropic\" Regge Wheeler waves halo static fluid dark matter perturbations axial kinetic 2026",
+        "limit": 10,
+        "arxiv_hits": [
+          "2606.11380",
+          "2608.07678",
+          "2605.02633",
+          "2605.02633",
+          "2608.07678",
+          "2503.16649",
+          "2608.07678",
+          "2612.10179",
+          "2608.07678",
+          "2503.16649"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" \"perturbation\" nonspherical gravitational waves analytic distribution functions tides black holes",
+        "limit": 10,
+        "arxiv_hits": [
+          "2411.08089",
+          "gr-qc/0204008",
+          "gr-qc/0204008",
+          "gr-qc/0001046",
+          "gr-qc/0210101",
+          "2409.01939",
+          "2611.33295",
+          "1304.2228",
+          "2106.14428",
+          "gr-qc/0305058"
+        ]
+      },
+      {
+        "query": "neutron star reconstruction Regge Wheeler axial inverse spectrum potential Suvorov uniqueness quasi normal modes",
+        "limit": 10,
+        "arxiv_hits": [
+          "1804.09413",
+          "1804.09413",
+          "1901.11262",
+          "1908.00252",
+          "1804.09413",
+          "1804.09413",
+          "1704.07517",
+          "gr-qc/0009055",
+          "1901.11262",
+          "1704.07517"
+        ]
+      },
+      {
+        "query": "axial perturbations spherical spacetime Gerlach Sengupta T_ab gauge invariant Π reconstruction matter odd multipoles",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/9809059",
+          "gr-qc/9906068",
+          "0803.3804",
+          "gr-qc/0703069",
+          "2110.13508",
+          "0903.1134",
+          "gr-qc/0608040",
+          "1012.2766",
+          "0810.4786",
+          "2410.18081"
+        ]
+      },
+      {
+        "query": "Boltzmann relativistic stellar cluster nonradial perturbations Vlasov Einstein static spherical tidal interaction Vlasov stars perturbation distribution orbits nonradial oscillations",
+        "limit": 10,
+        "arxiv_hits": [
+          "1305.7220",
+          "0706.2105",
+          "0706.2105",
+          "2307.06892",
+          "2610.16282",
+          "2206.09407",
+          "2405.04653",
+          "2610.16282",
+          "1908.10316",
+          "astro-ph/0004064"
+        ]
+      },
+      {
+        "query": "Gravitational wave modes matter Garg Dodin comparison medium kinetic theory 2026 dispersion gravitational matter effects full solutions",
+        "limit": 10,
+        "arxiv_hits": [
+          "2204.09095",
+          "2204.09095",
+          "2204.09095",
+          "2411.12757",
+          "2307.05844",
+          "2204.09095",
+          "2106.05062",
+          "2106.05062",
+          "2204.09095",
+          "2204.09095"
+        ]
+      },
+      {
+        "query": "relativistic galactic dynamics collisionless tidal response gyroscopic modes anisotropic velocity distribution tidal fields Vlasov angular momentum quadrupole",
+        "limit": 10,
+        "arxiv_hits": [
+          "1405.7698",
+          "1907.11775",
+          "1412.1097",
+          "1112.3960",
+          "1312.0565",
+          "astro-ph/9603013",
+          "0709.4405",
+          "astro-ph/9801261",
+          "astro-ph/9901213",
+          "2610.04284"
+        ]
+      },
+      {
+        "query": "black hole Vlasov orbit distribution response dynamical friction relativistic resonances perturbed metric gravitational wave linear response action-angle Kerr Vlasov Maxwell EMRI",
+        "limit": 10,
+        "arxiv_hits": [
+          "2601.19123",
+          "2501.09806",
+          "2611.11380",
+          "2611.11380",
+          "2507.15720",
+          "1710.00830",
+          "2207.07733",
+          "2207.07733",
+          "2411.08089",
+          "2505.10036"
+        ]
+      },
+      {
+        "query": "extremal measures prescribed moments quadratures Gauss Lobatto odd order convexity sharp bounds positive measure",
+        "limit": 10,
+        "arxiv_hits": [
+          "2308.13216",
+          "2308.13216",
+          "2308.13216",
+          "1407.3620",
+          "2308.13216",
+          "2308.13216",
+          "2308.13216",
+          "2308.13216",
+          "2308.13216",
+          "1407.3620"
+        ]
+      },
+      {
+        "query": "weighted Gauss Lobatto quadratures generalized measures moment problem extremal distributions higher convex stochastic orders",
+        "limit": 10,
+        "arxiv_hits": [
+          "2308.13216",
+          "2308.13216",
+          "2308.13216",
+          "2308.13216",
+          "2308.13216",
+          "2308.13216",
+          "2308.13216",
+          "1407.3620",
+          "2308.13216",
+          "1701.09036"
+        ]
+      }
+    ],
+    "pdfs": [
+      {
+        "version": "gr-qc/0012056v1",
+        "title_in_search": "Gauge-invariant and coordinate-independent perturbations of stellar collapse II: matching to the exterior",
+        "downloaded": "https://arxiv.org/pdf/gr-qc/0012056",
+        "bytes": 235001,
+        "sha256": "a68cefff0de99a448de8b8556d41708c3869dfec64224b823cd6e66c5c7a6369",
+        "cited_sections": "Eqs. (26)–(32)"
+      },
+      {
+        "version": "gr-qc/0111066v2",
+        "title_in_search": "Axial perturbations of general spherically symmetric spacetimes",
+        "downloaded": "https://arxiv.org/pdf/gr-qc/0111066",
+        "bytes": 195403,
+        "sha256": "2b07b92a1e71d5bd3c3cf8e3bbbd9faa41594f418d02a63a867558facd464d54",
+        "cited_sections": "Eqs. (38)–(46), (94)–(98)"
+      },
+      {
+        "version": "1110.0408v1",
+        "title_in_search": "Interaction of gravitational waves with matter",
+        "downloaded": "https://arxiv.org/pdf/1110.0408",
+        "bytes": 210618,
+        "sha256": "069f8256ccdfff1db8e32f66309e0e6c078343ec4e1f7af83474000e2d29267e",
+        "cited_sections": null
+      },
+      {
+        "version": "1407.3620v2",
+        "title_in_search": "Extremal measures with prescribed moments",
+        "downloaded": "https://arxiv.org/pdf/1407.3620",
+        "bytes": 118923,
+        "sha256": "7467b747f050e5700bce617ae0be9562767c7073c1cfbb7362e458d7bc6dbd41",
+        "cited_sections": null
+      },
+      {
+        "version": "1504.06606v1",
+        "title_in_search": "Gravitomagnetic response of an irrotational body to an applied tidal field",
+        "downloaded": "https://arxiv.org/pdf/1504.06606",
+        "bytes": 762573,
+        "sha256": "443992d1f298e5281e5bfb643fac9fcb0e82ae95ac6e9db07ec6890a2afd899a",
+        "cited_sections": "Abstract"
+      },
+      {
+        "version": "1704.07517v2",
+        "title_in_search": "Ultra Compact Stars: Reconstructing the Perturbation Potential",
+        "downloaded": "https://arxiv.org/pdf/1704.07517",
+        "bytes": 985764,
+        "sha256": "db4a316f700622bdeecb1d6886ce459e533a78b062b7c0be7467efa105f4bbdf",
+        "cited_sections": "Abstract"
+      },
+      {
+        "version": "1707.05192v2",
+        "title_in_search": "Damping of gravitational waves by matter",
+        "downloaded": "https://arxiv.org/pdf/1707.05192",
+        "bytes": 201024,
+        "sha256": "df2fd682913da9e36d262e056a2b838102177206f0dd7eec97d4915e1d30c0b4",
+        "cited_sections": "Section VI, Eq. (53)"
+      },
+      {
+        "version": "1801.00386v1",
+        "title_in_search": "Gravitational Waves in Cold Dark Matter",
+        "downloaded": "https://arxiv.org/pdf/1801.00386",
+        "bytes": 1418690,
+        "sha256": "a2dec4a12a6e9c4eff9f089f1dfc9be661fdc5034162ae7d93ca544827ca7599",
+        "cited_sections": "Eqs. (17)–(22)"
+      },
+      {
+        "version": "1804.09413v1",
+        "title_in_search": "Astroseismology of neutron stars from gravitational waves in the limit of perfect measurement",
+        "downloaded": "https://arxiv.org/pdf/1804.09413",
+        "bytes": 694135,
+        "sha256": "1bbf3a357e125142ea54e88199a11b47549d1a15a681b48d419cbdcd6f1ca749",
+        "cited_sections": "Sections 2.1 and 3"
+      },
+      {
+        "version": "1901.11262v1",
+        "title_in_search": "On the Inverse Spectrum Problem of Neutron Stars",
+        "downloaded": "https://arxiv.org/pdf/1901.11262",
+        "bytes": 1213635,
+        "sha256": "be6e80ae465ab42d4b53cdc9d4c55e499ecf42c6e6c222854cc2c881b542f075",
+        "cited_sections": null
+      },
+      {
+        "version": "1910.13326v2",
+        "title_in_search": "Gravitational wave propagation beyond geometric optics",
+        "downloaded": "https://arxiv.org/pdf/1910.13326",
+        "bytes": 453033,
+        "sha256": "4e2d0d99d2223b8c5c81b3c18f6d2f88cf37cb6bf61482874fcf33642542dae4",
+        "cited_sections": null
+      },
+      {
+        "version": "2005.01256v2",
+        "title_in_search": "Average nonlinear dynamics of particles in gravitational pulses: effective Hamiltonian, secular acceleration, and gravitational susceptibility",
+        "downloaded": "https://arxiv.org/pdf/2005.01256",
+        "bytes": 511600,
+        "sha256": "31de8de656d08221ff69c7584b68ce3b3dca64da9231a776e6badd4b41e4a2d6",
+        "cited_sections": "Eqs. (119)–(124)"
+      },
+      {
+        "version": "2106.05062v3",
+        "title_in_search": "Gauge-invariant gravitational waves in matter beyond linearized gravity",
+        "downloaded": "https://arxiv.org/pdf/2106.05062",
+        "bytes": 329748,
+        "sha256": "528f40828401ecab97991078b27d435e13599c00bebcd13248c1c59d4735a7a2",
+        "cited_sections": null
+      },
+      {
+        "version": "2204.09095v1",
+        "title_in_search": "Gravitational wave modes in matter",
+        "downloaded": "https://arxiv.org/pdf/2204.09095",
+        "bytes": 331057,
+        "sha256": "394cdaa646d8cd9b5160ee241726de2eade54fa3a840c56650db1c22899f409c",
+        "cited_sections": "Eqs. (67), (69)–(75), conclusion"
+      },
+      {
+        "version": "2305.00560v1",
+        "title_in_search": "Inverse source problem for the Boltzmann equation in cosmology",
+        "downloaded": "https://arxiv.org/pdf/2305.00560",
+        "bytes": 524141,
+        "sha256": "5139249a3e5a9c82d45dd19d0df50eb3b7de453bc80e5c8d348b441ef1ffe8e0",
+        "cited_sections": "Eqs. (1)–(3)"
+      },
+      {
+        "version": "2305.02098v1",
+        "title_in_search": "Stability and instability results for equilibria of a (relativistic) self-gravitating collisionless gas -- A review",
+        "downloaded": "https://arxiv.org/pdf/2305.02098",
+        "bytes": 645980,
+        "sha256": "150f5456453b3524f1c1d3491ce2dd5d87b3626d71acac4778c0d00793508aeb",
+        "cited_sections": null
+      },
+      {
+        "version": "2307.05844v2",
+        "title_in_search": "Self-consistent interaction of linear gravitational and electromagnetic waves in non-magnetized plasma",
+        "downloaded": "https://arxiv.org/pdf/2307.05844",
+        "bytes": 345785,
+        "sha256": "a6bfefcb6dc1653b71e61a681b08783d8e6c43fe2ac12908e17ec772409519b9",
+        "cited_sections": null
+      },
+      {
+        "version": "2308.13216v1",
+        "title_in_search": "A generalization of a theorem of Brass and Schmeisser",
+        "downloaded": "https://arxiv.org/pdf/2308.13216",
+        "bytes": 146467,
+        "sha256": "69de4b47c1c740d65397df7e76abcfe7954e737bee67c738da693cbed6030d59",
+        "cited_sections": "Theorem 3, Eqs. (5)–(6)"
+      },
+      {
+        "version": "2408.01531v1",
+        "title_in_search": "Methodological notes on the gauge invariance in the treatment of waves and oscillations in plasmas via the Einstein-Vlasov-Maxwell system: Fundamental equations",
+        "downloaded": "https://arxiv.org/pdf/2408.01531",
+        "bytes": 447054,
+        "sha256": "9a05e4a20a450ec42060d6c7b7ea21044518093de36c35603e6f47cd2037538b",
+        "cited_sections": null
+      },
+      {
+        "version": "2410.18081v1",
+        "title_in_search": "Gauge-invariant perturbations of relativistic non-perfect fluids in spherical spacetime",
+        "downloaded": "https://arxiv.org/pdf/2410.18081",
+        "bytes": 371345,
+        "sha256": "1902d8e2fe270ac95414450899ef72a89e88229d5036bf0151cef1e0881ee5dc",
+        "cited_sections": null
+      },
+      {
+        "version": "2411.16841v2",
+        "title_in_search": "Perturbations of relativistic dissipative stars",
+        "downloaded": "https://arxiv.org/pdf/2411.16841",
+        "bytes": 466662,
+        "sha256": "068ffe14baacd32c37cc9713e76acd715632053219fcb56bd2b67b5af67deccd",
+        "cited_sections": null
+      },
+      {
+        "version": "2501.09806v1",
+        "title_in_search": "Environmental effects in extreme mass ratio inspirals: perturbations to the environment in Kerr",
+        "downloaded": "https://arxiv.org/pdf/2501.09806",
+        "bytes": 4110090,
+        "sha256": "764fb98d044a6b3ae9fa0d8679d9c0c66e3a1d28d31daf80aae6488cbf1e5c26",
+        "cited_sections": null
+      },
+      {
+        "version": "2503.16649v2",
+        "title_in_search": "Extreme mass ratio inspirals in dark matter halos: dynamics and distinguishability of halo models",
+        "downloaded": "https://arxiv.org/pdf/2503.16649",
+        "bytes": 5934429,
+        "sha256": "96d51ab2a831aab81c039698ce7512bd7d339d1d911054015168203b3efef226",
+        "cited_sections": null
+      },
+      {
+        "version": "2505.10036v1",
+        "title_in_search": "Resonant DM scattering in the galactic center under the influence of EMRI",
+        "downloaded": "https://arxiv.org/pdf/2505.10036",
+        "bytes": 1498902,
+        "sha256": "74fc6cd36cdec591529183d5999186f5506a5468ba2f72034dc68cb8d4e0937b",
+        "cited_sections": null
+      },
+      {
+        "version": "2507.15720v3",
+        "title_in_search": "Towards relativistic inspirals into black holes surrounded by matter",
+        "downloaded": "https://arxiv.org/pdf/2507.15720",
+        "bytes": 1934769,
+        "sha256": "f238a012fd3ad8f740f0e875788c74a90e67bd6a7a4aab31505dc7e7c193acd8",
+        "cited_sections": null
+      },
+      {
+        "version": "2601.03631v1",
+        "title_in_search": "Real-time Gravitational Wave Response in Thermal Spinning fields",
+        "downloaded": "https://arxiv.org/pdf/2601.03631",
+        "bytes": 536861,
+        "sha256": "f70698ffb56ace86466ecfd6a12ce4e5f9206d94a0f380661d3db6703b090b25",
+        "cited_sections": null
+      },
+      {
+        "version": "2605.02633v2",
+        "title_in_search": "Axial tidal Love numbers of black holes in matter environments",
+        "downloaded": "https://arxiv.org/pdf/2605.02633",
+        "bytes": 621545,
+        "sha256": "f318025cf917b05347bf03542f378b9b6c690995b4ad1c28fbea5a4b9a30d33a",
+        "cited_sections": "Eqs. (21)–(26)"
+      },
+      {
+        "version": "2606.11380v4",
+        "title_in_search": "Quasinormal modes and tidal responses of black holes in generic anisotropic matter environments",
+        "downloaded": "https://arxiv.org/pdf/2606.11380",
+        "bytes": 576180,
+        "sha256": "336f1b89f1708a8bacf3b84ac41a0f27bae00423e4d0700030e2ff5b48c31715",
+        "cited_sections": "Eqs. (A26)–(A42)"
+      },
+      {
+        "version": "2609.05639v2",
+        "title_in_search": "Effective Field Theory of Gravity in Relativistic Media",
+        "downloaded": "https://arxiv.org/pdf/2609.05639",
+        "bytes": 541188,
+        "sha256": "f5d10228781d5dda907bfb06cb35d16dac6dd34af231f001123bf6c9aebc97a9",
+        "cited_sections": null
+      },
+      {
+        "version": "2611.11380v1",
+        "title_in_search": "Negative Dynamical Friction in Dark Matter Spikes around Rotating Black Holes",
+        "downloaded": "https://arxiv.org/pdf/2611.11380",
+        "bytes": 1093462,
+        "sha256": "9715c17844e60f511257f7ec32c5bf0d5a80ca43409540d003947753fe8ab6fb",
+        "cited_sections": null
+      },
+      {
+        "version": "2611.33295v1",
+        "title_in_search": "Quasinormal modes of black holes in astrophysical environments: Rainbow in the dark matter",
+        "downloaded": "https://arxiv.org/pdf/2611.33295",
+        "bytes": 535296,
+        "sha256": "a35ee459ecb863addbdbe701582a0af7ef67830f438020f61f5a89886c7aadff",
+        "cited_sections": "Abstract"
+      },
+      {
+        "version": "astro-ph/9709130v1",
+        "title_in_search": "Linear response of galactic halos to adiabatic gravitational perturbations",
+        "downloaded": "https://arxiv.org/pdf/astro-ph/9709130",
+        "bytes": 288270,
+        "sha256": "d137a795026d737dfcd3621c2104cdd0c59895fcdea0bae3f26ed60da8047697",
+        "cited_sections": "Abstract"
+      },
+      {
+        "version": "gr-qc/9906068v1",
+        "title_in_search": "Gauge-invariant and coordinate-independent perturbations of stellar collapse I: the interior",
+        "downloaded": "https://arxiv.org/pdf/gr-qc/9906068",
+        "bytes": 262835,
+        "sha256": "cf995824e1854622285fac1fd8453ab0c301131c869d395d5d85fa6349d4e666",
+        "cited_sections": "Eqs. (18)–(20), (62), (68)–(69), (73)"
+      }
+    ],
+    "web_checks": [
+      {
+        "doi": "10.1103/PhysRevD.7.2863",
+        "scope": "Publisher abstract",
+        "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.7.2863"
+      },
+      {
+        "doi": "10.1103/PhysRevD.19.2268",
+        "scope": "Publisher abstract",
+        "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.19.2268"
+      },
+      {
+        "doi": "10.1016/j.aop.2026.170801",
+        "scope": "Publisher abstract excerpt",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0003491626004604"
+      },
+      {
+        "scope": "Walter Gautschi, Eqs. (2.2)–(2.4) and (2.19)–(2.21)",
+        "url": "https://web.stanford.edu/class/cme335/Golub.pdf"
+      }
+    ],
+    "inspire": {
+      "2005.01256": {
+        "url": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1794100&size=200&fields=titles%2Carxiv_eprints%2Cdois",
+        "query_record": "https://inspirehep.net/api/arxiv/2005.01256",
+        "doi": [
+          {
+            "value": "10.1103/PhysRevD.102.064012"
+          },
+          {
+            "value": "10.1103/PhysRevD.102.064012",
+            "source": "arXiv",
+            "material": "publication"
+          }
+        ],
+        "total": 5,
+        "records": [
+          {
+            "id": "1867864",
+            "title": "Gauge-invariant gravitational waves in matter beyond linearized gravity",
+            "arxiv": "2106.05062",
+            "doi": "10.1088/1361-6382/acfc0e"
+          },
+          {
+            "id": "1862832",
+            "title": "Gauge invariants of linearized gravity with a general background metric",
+            "arxiv": "2105.04680",
+            "doi": "10.1088/1361-6382/aca067"
+          },
+          {
+            "id": "2069849",
+            "title": "Gravitational wave modes in matter",
+            "arxiv": "2204.09095",
+            "doi": "10.1088/1475-7516/2022/08/017"
+          },
+          {
+            "id": "2676327",
+            "title": "Self-consistent interaction of linear gravitational and electromagnetic waves in non-magnetized plasma",
+            "arxiv": "2307.05844",
+            "doi": "10.1088/1475-7516/2024/02/045"
+          },
+          {
+            "id": "2711025",
+            "title": "Dispersive gravitational waves in gases and plasmas",
+            "arxiv": null,
+            "doi": null
+          }
+        ]
+      },
+      "2204.09095": {
+        "url": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A2069849&size=200&fields=titles%2Carxiv_eprints%2Cdois",
+        "query_record": "https://inspirehep.net/api/arxiv/2204.09095",
+        "doi": [
+          {
+            "value": "10.1088/1475-7516/2022/08/017",
+            "source": "IOP"
+          },
+          {
+            "value": "10.1088/1475-7516/2022/08/017",
+            "source": "arXiv",
+            "material": "publication"
+          }
+        ],
+        "total": 11,
+        "records": [
+          {
+            "id": "2850215",
+            "title": "On the Cosmological Constant-Graviton Mass correspondence",
+            "arxiv": "2411.12757",
+            "doi": null
+          },
+          {
+            "id": "1867864",
+            "title": "Gauge-invariant gravitational waves in matter beyond linearized gravity",
+            "arxiv": "2106.05062",
+            "doi": "10.1088/1361-6382/acfc0e"
+          },
+          {
+            "id": "2912673",
+            "title": "Conserved effective stress tensor of gravitational waves",
+            "arxiv": "2504.11956",
+            "doi": "10.1103/vwc3-zg57"
+          },
+          {
+            "id": "1862832",
+            "title": "Gauge invariants of linearized gravity with a general background metric",
+            "arxiv": "2105.04680",
+            "doi": "10.1088/1361-6382/aca067"
+          },
+          {
+            "id": "2676327",
+            "title": "Self-consistent interaction of linear gravitational and electromagnetic waves in non-magnetized plasma",
+            "arxiv": "2307.05844",
+            "doi": "10.1088/1475-7516/2024/02/045"
+          },
+          {
+            "id": "2926224",
+            "title": "High-frequency gravitational wave detection by the BREAD experiment",
+            "arxiv": "2505.21628",
+            "doi": "10.1103/81hh-pb55"
+          },
+          {
+            "id": "2943446",
+            "title": "Gravitational Photon Polarization Twist to Probe the Early Universe and the Galactic Center",
+            "arxiv": "2507.05347",
+            "doi": null
+          },
+          {
+            "id": "2711285",
+            "title": "Probing massive gravitons in f(R) with lensed gravitational waves",
+            "arxiv": "2310.10346",
+            "doi": "10.1016/j.physletb.2024.139093"
+          },
+          {
+            "id": "2158358",
+            "title": "Torsional birefringence in metric-affine Chern-Simons gravity: gravitational waves in late-time cosmology",
+            "arxiv": "2209.14394",
+            "doi": "10.1088/1475-7516/2023/01/026"
+          },
+          {
+            "id": "2165703",
+            "title": "Landau damping for gravitational waves in parity-violating theories",
+            "arxiv": "2210.07673",
+            "doi": "10.1088/1475-7516/2023/02/009"
+          },
+          {
+            "id": "2711025",
+            "title": "Dispersive gravitational waves in gases and plasmas",
+            "arxiv": null,
+            "doi": null
+          }
+        ]
+      },
+      "gr-qc/0111066": {
+        "url": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A566889&size=200&fields=titles%2Carxiv_eprints%2Cdois",
+        "query_record": "https://inspirehep.net/api/arxiv/gr-qc/0111066",
+        "doi": [
+          {
+            "value": "10.1088/0264-9381/19/8/305"
+          }
+        ],
+        "total": 20,
+        "records": [
+          {
+            "id": "627835",
+            "title": "Elastic stars in general relativity. 2. Radial perturbations",
+            "arxiv": "gr-qc/0309056",
+            "doi": "10.1088/0264-9381/21/6/018"
+          },
+          {
+            "id": "745556",
+            "title": "Elastic stars in general relativity. IV. Axial perturbations",
+            "arxiv": "gr-qc/0703001",
+            "doi": "10.1088/0264-9381/24/13/003"
+          },
+          {
+            "id": "746244",
+            "title": "High-order gauge-invariant perturbations of a spherical spacetime",
+            "arxiv": "gr-qc/0703069",
+            "doi": "10.1103/PhysRevD.76.024004"
+          },
+          {
+            "id": "725716",
+            "title": "Neutron Star Asteroseismology. Axial Crust Oscillations in the Cowling Approximation",
+            "arxiv": "astro-ph/0609265",
+            "doi": "10.1111/j.1365-2966.2006.11147.x"
+          },
+          {
+            "id": "630976",
+            "title": "Dirty black holes: Quasinormal modes for 'squeezed' horizons",
+            "arxiv": "gr-qc/0310097",
+            "doi": "10.1088/0264-9381/21/9/013"
+          },
+          {
+            "id": "3200390",
+            "title": "Low-lying quasinormal modes of Kazakov–Solodukhin black holes from Chebyshev and continued-fraction methods",
+            "arxiv": null,
+            "doi": "10.1088/1361-6382/ae9e20"
+          },
+          {
+            "id": "701036",
+            "title": "The asymptotic quasinormal modes of dilatonic black holes",
+            "arxiv": null,
+            "doi": "10.1088/1742-6596/24/1/014"
+          },
+          {
+            "id": "3228721",
+            "title": "Axial gravitational-wave propagation and mass--gravity identifiability in conformal scalar--tensor lensing",
+            "arxiv": "2611.17840",
+            "doi": null
+          },
+          {
+            "id": "3248775",
+            "title": "Quasinormal mode stability for a class of non-vacuum spacetimes",
+            "arxiv": "2612.44056",
+            "doi": null
+          },
+          {
+            "id": "815434",
+            "title": "Axial quasi-normal modes of neutron stars: Accounting for the superfluid in the crust",
+            "arxiv": "0903.2437",
+            "doi": "10.1088/0264-9381/26/15/155016"
+          },
+          {
+            "id": "2712197",
+            "title": "From regular black holes to horizonless objects: quasi-normal modes, instabilities and spectroscopy",
+            "arxiv": "2310.11990",
+            "doi": "10.1088/1475-7516/2024/01/020"
+          },
+          {
+            "id": "3104190",
+            "title": "From quasinormal modes to logarithmic corrections: Role of geometric deformation in dilaton black hole thermodynamics",
+            "arxiv": null,
+            "doi": "10.1142/S0217751X26500089"
+          },
+          {
+            "id": "650909",
+            "title": "The Universal area spectrum in single-horizon black holes",
+            "arxiv": "hep-th/0405191",
+            "doi": "10.1103/PhysRevD.70.044041"
+          },
+          {
+            "id": "2897421",
+            "title": "Tidal response of regular black holes",
+            "arxiv": "2503.04287",
+            "doi": "10.1103/PhysRevD.111.104073"
+          },
+          {
+            "id": "753869",
+            "title": "Perturbation theory of spherically symmetric self-similar black holes",
+            "arxiv": "0706.3238",
+            "doi": null
+          },
+          {
+            "id": "2807284",
+            "title": "Whispers from the quantum core: the ringdown of semiclassical stars",
+            "arxiv": "2407.08807",
+            "doi": "10.1088/1475-7516/2024/12/004"
+          },
+          {
+            "id": "1495474",
+            "title": "Black Holes in Quantum Gravity",
+            "arxiv": null,
+            "doi": null
+          },
+          {
+            "id": "749639",
+            "title": "Nonlinear Perturbations and Conservation Laws on Curved Backgrounds in GR and Other Metric Theories",
+            "arxiv": "0705.0019",
+            "doi": null
+          },
+          {
+            "id": "1468157",
+            "title": "Extraction of Gravitational Waves in Numerical Relativity",
+            "arxiv": "1606.02532",
+            "doi": "10.1007/s41114-016-0001-9"
+          },
+          {
+            "id": "2835118",
+            "title": "Probing the regularization of spacetime singularities",
+            "arxiv": null,
+            "doi": null
+          }
+        ]
+      },
+      "gr-qc/9906068": {
+        "url": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A501872&size=200&fields=titles%2Carxiv_eprints%2Cdois",
+        "query_record": "https://inspirehep.net/api/arxiv/gr-qc/9906068",
+        "doi": [
+          {
+            "value": "10.1103/PhysRevD.61.084024"
+          }
+        ],
+        "total": 87,
+        "records": [
+          {
+            "id": "502771",
+            "title": "Critical gravitational collapse of a perfect fluid: Nonspherical perturbations",
+            "arxiv": "gr-qc/9906124",
+            "doi": "10.1103/PhysRevD.65.084021"
+          },
+          {
+            "id": "656862",
+            "title": "Fluid accretion onto relativistic stars and gravitational radiation",
+            "arxiv": "gr-qc/0408041",
+            "doi": null
+          },
+          {
+            "id": "538774",
+            "title": "Gauge invariant and coordinate independent perturbations of stellar collapse. 2. Matching to the exterior",
+            "arxiv": "gr-qc/0012056",
+            "doi": "10.1103/PhysRevD.64.024012"
+          },
+          {
+            "id": "663601",
+            "title": "Coupling of radial and non-radial oscillations of neutron stars",
+            "arxiv": "gr-qc/0411021",
+            "doi": null
+          },
+          {
+            "id": "595138",
+            "title": "Covariant perturbations of Schwarzschild black holes",
+            "arxiv": "gr-qc/0209051",
+            "doi": "10.1088/0264-9381/20/18/301"
+          },
+          {
+            "id": "563966",
+            "title": "Critical gravitational collapse with angular momentum: From critical exponents to scaling functions",
+            "arxiv": "gr-qc/0110049",
+            "doi": "10.1103/PhysRevD.65.064019"
+          },
+          {
+            "id": "840373",
+            "title": "Gravitational waves from gauge-invariant perturbations of spherically symmetric spacetimes",
+            "arxiv": null,
+            "doi": "10.1088/1742-6596/189/1/012023"
+          },
+          {
+            "id": "682174",
+            "title": "Even perturbations of self-similar Vaidya space-time",
+            "arxiv": "gr-qc/0505036",
+            "doi": "10.1103/PhysRevD.71.104030"
+          },
+          {
+            "id": "1371837",
+            "title": "A generalization of the Zerilli master variable for a dynamical spherical spacetime",
+            "arxiv": "1505.05278",
+            "doi": "10.1088/0264-9381/32/13/135005"
+          },
+          {
+            "id": "1265462",
+            "title": "Evolution of linear perturbations in spherically symmetric dust spacetimes",
+            "arxiv": "1311.5241",
+            "doi": "10.1088/0264-9381/31/17/175008"
+          },
+          {
+            "id": "684809",
+            "title": "Gravitational waves from oscillating accretion tori: Comparison between different approaches",
+            "arxiv": "gr-qc/0506070",
+            "doi": "10.1103/PhysRevD.72.024007"
+          },
+          {
+            "id": "746244",
+            "title": "High-order gauge-invariant perturbations of a spherical spacetime",
+            "arxiv": "gr-qc/0703069",
+            "doi": "10.1103/PhysRevD.76.024004"
+          },
+          {
+            "id": "1665702",
+            "title": "EZ gauge is singular at the event horizon",
+            "arxiv": "1804.00708",
+            "doi": "10.1088/1361-6382/aac730"
+          },
+          {
+            "id": "676328",
+            "title": "Gravitational perturbations of the Schwarzschild spacetime: A Practical covariant and gauge-invariant formalism",
+            "arxiv": "gr-qc/0502028",
+            "doi": "10.1103/PhysRevD.71.104003"
+          },
+          {
+            "id": "815770",
+            "title": "Gauge invariant perturbations of self-similar Lemaitre-Tolman-Bondi spacetime: Even parity modes with l>=2",
+            "arxiv": "0903.3243",
+            "doi": "10.1103/PhysRevD.79.084002"
+          },
+          {
+            "id": "663515",
+            "title": "Evolution equations for slowly rotating stars",
+            "arxiv": "gr-qc/0411019",
+            "doi": "10.1142/S021827180500592X"
+          },
+          {
+            "id": "1478953",
+            "title": "Primordial black holes in linear and non-linear regimes",
+            "arxiv": "1608.00591",
+            "doi": "10.1088/1475-7516/2017/06/041"
+          },
+          {
+            "id": "652228",
+            "title": "Physical interpretation of gauge invariant perturbations of spherically symmetric space-times",
+            "arxiv": "gr-qc/0406048",
+            "doi": "10.1103/PhysRevD.70.044004"
+          },
+          {
+            "id": "3223700",
+            "title": "Retarded shadow ringing of black holes in Einstein consistent matter halos",
+            "arxiv": null,
+            "doi": "10.1016/j.aop.2026.170801"
+          },
+          {
+            "id": "591395",
+            "title": "Two parameter nonlinear space-time perturbations: Gauge transformations and gauge invariance",
+            "arxiv": "gr-qc/0207105",
+            "doi": "10.1088/0264-9381/20/3/310"
+          },
+          {
+            "id": "1952263",
+            "title": "Gauge-Invariant Perturbation Theory on the Schwarzschild Background Spacetime: Part III—Realization of Exact Solutions",
+            "arxiv": "2110.13519",
+            "doi": "10.3390/universe11020052"
+          },
+          {
+            "id": "1333374",
+            "title": "Evolution of linear perturbations in Lemaítre-Tolman-Bondi void models",
+            "arxiv": "1412.3012",
+            "doi": "10.1088/1475-7516/2015/03/053"
+          },
+          {
+            "id": "620564",
+            "title": "Nonlinear N parameter space-time perturbations: Gauge transformations",
+            "arxiv": "gr-qc/0306027",
+            "doi": "10.1103/PhysRevD.70.064002"
+          },
+          {
+            "id": "2842165",
+            "title": "Gauge-invariant perturbations of relativistic nonperfect fluids in spherical spacetime",
+            "arxiv": "2410.18081",
+            "doi": "10.1103/PhysRevD.110.124012"
+          },
+          {
+            "id": "1608012",
+            "title": "Axial gravitational waves in FLRW cosmology and memory effects",
+            "arxiv": "1706.09620",
+            "doi": "10.1103/PhysRevD.96.063523"
+          },
+          {
+            "id": "661240",
+            "title": "Second order gauge invariant perturbation theory",
+            "arxiv": "gr-qc/0410024",
+            "doi": "10.1143/PTP.113.481"
+          },
+          {
+            "id": "1952607",
+            "title": "Gauge-Invariant Perturbation Theory on the Schwarzschild Background Spacetime Part II: Even-Mode Perturbations",
+            "arxiv": "2110.13512",
+            "doi": "10.3390/universe11020042"
+          },
+          {
+            "id": "720954",
+            "title": "Second and higher-order perturbations of a spherical spacetime",
+            "arxiv": "gr-qc/0607025",
+            "doi": "10.1103/PhysRevD.74.044039"
+          },
+          {
+            "id": "2844273",
+            "title": "Connecting gravitational perturbations: From Bertotti-Robinson to extreme Reissner-Nordström black holes",
+            "arxiv": "2410.23446",
+            "doi": "10.1103/PhysRevD.111.044028"
+          },
+          {
+            "id": "719870",
+            "title": "A light-cone gauge for black-hole perturbation theory",
+            "arxiv": "gr-qc/0606094",
+            "doi": "10.1103/PhysRevD.74.064010"
+          },
+          {
+            "id": "3200390",
+            "title": "Low-lying quasinormal modes of Kazakov–Solodukhin black holes from Chebyshev and continued-fraction methods",
+            "arxiv": null,
+            "doi": "10.1088/1361-6382/ae9e20"
+          },
+          {
+            "id": "655388",
+            "title": "Coupling of radial and non-radial oscillations of relativistic stars: Gauge-invariant formalism",
+            "arxiv": "gr-qc/0407108",
+            "doi": "10.1103/PhysRevD.71.024022"
+          },
+          {
+            "id": "2813563",
+            "title": "Comparing a Gauge-Invariant Formulation and a “Conventional Complete Gauge-Fixing Approach” for l=0,1-Mode Perturbations on the Schwarzschild Background Spacetime",
+            "arxiv": "2407.21375",
+            "doi": "10.3390/universe10110420"
+          },
+          {
+            "id": "816652",
+            "title": "Perturbation Theory in Lemaitre-Tolman-Bondi Cosmology",
+            "arxiv": "0903.5040",
+            "doi": "10.1088/1475-7516/2009/06/025"
+          },
+          {
+            "id": "1750059",
+            "title": "Propagation of Gravitational Waves in Anisotropic Universe",
+            "arxiv": "1908.06743",
+            "doi": null
+          },
+          {
+            "id": "1185774",
+            "title": "Linear perturbations of self-gravitating spherically symmetric configurations",
+            "arxiv": "1209.3731",
+            "doi": "10.1103/PhysRevD.87.044015"
+          },
+          {
+            "id": "1860277",
+            "title": "Cosmological axial gravitational waves in the $f(R)$ Starobinsky model",
+            "arxiv": null,
+            "doi": "10.1140/epjp/s13360-021-01413-z"
+          },
+          {
+            "id": "701583",
+            "title": "Coupling of radial and axial non-radial oscillations of compact stars: Gravitational waves from first-order differential rotation",
+            "arxiv": "gr-qc/0601001",
+            "doi": "10.1103/PhysRevD.73.084010"
+          },
+          {
+            "id": "1847808",
+            "title": "Formal Solutions of Any-Order Mass, Angular-Momentum, and Dipole Perturbations on the Schwarzschild Background Spacetime",
+            "arxiv": "2102.10650",
+            "doi": "10.31526/lhep.2021.215"
+          },
+          {
+            "id": "646531",
+            "title": "Accretion driven gravitational radiation from nonrotating compact objects. Infalling quadrupolar shells",
+            "arxiv": "gr-qc/0403077",
+            "doi": "10.1103/PhysRevD.69.124028"
+          },
+          {
+            "id": "1844278",
+            "title": "Proposal of a gauge-invariant treatment of l = 0, 1-mode perturbations on Schwarzschild background spacetime",
+            "arxiv": "2102.00830",
+            "doi": "10.1088/1361-6382/ac03f9"
+          },
+          {
+            "id": "821786",
+            "title": "Relativistic tidal properties of neutron stars",
+            "arxiv": "0906.0096",
+            "doi": "10.1103/PhysRevD.80.084035"
+          },
+          {
+            "id": "2761362",
+            "title": "Perturbations of bimetric gravity on most general spherically symmetric spacetimes",
+            "arxiv": "2402.15327",
+            "doi": "10.1103/PhysRevD.109.124060"
+          },
+          {
+            "id": "2895068",
+            "title": "Odd parity gravitational waves in modified Bianchi I cosmology",
+            "arxiv": null,
+            "doi": "10.1088/1361-6382/adb532"
+          },
+          {
+            "id": "3177507",
+            "title": "Odd-parity ringdown gravitational waves of a spherically symmetric black hole with perfect fluid accretion",
+            "arxiv": "2607.03231",
+            "doi": "10.1103/bt5p-xfz2"
+          },
+          {
+            "id": "744779",
+            "title": "Gravitational Waves from Nonlinear Couplings of Radial and Polar Nonradial Modes in Relativistic Stars",
+            "arxiv": "gr-qc/0702099",
+            "doi": "10.1103/PhysRevD.75.084038"
+          },
+          {
+            "id": "1693339",
+            "title": "Curvature-matter coupling effects on axial gravitational waves",
+            "arxiv": "1809.03307",
+            "doi": "10.1140/epjc/s10052-018-6201-6"
+          },
+          {
+            "id": "1952264",
+            "title": "Gauge-Invariant Perturbation Theory on the Schwarzschild Background Spacetime Part I: Formulation and Odd-Mode Perturbations",
+            "arxiv": "2110.13508",
+            "doi": "10.3390/universe11020039"
+          },
+          {
+            "id": "730104",
+            "title": "On the accretion-induced QNM excitation of a Schwarzschild black hole",
+            "arxiv": "gr-qc/0610131",
+            "doi": "10.1103/PhysRevD.75.044016"
+          },
+          {
+            "id": "1867380",
+            "title": "Propagation of axial and polar gravitational waves in Kantowski–Sachs universe",
+            "arxiv": "2106.03203",
+            "doi": "10.1016/j.dark.2021.100890"
+          },
+          {
+            "id": "817607",
+            "title": "Gravitational Radiation from Collapsing Magnetized Dust. II -- Polar Parity Perturbation --",
+            "arxiv": "0904.1465",
+            "doi": "10.1103/PhysRevD.79.084037"
+          },
+          {
+            "id": "630390",
+            "title": "The electromagnetic signature of black hole ringdown",
+            "arxiv": "astro-ph/0310323",
+            "doi": "10.1086/422497"
+          },
+          {
+            "id": "618855",
+            "title": "Computing gravitational waves from slightly nonspherical stellar collapse to black hole: Odd parity perturbation",
+            "arxiv": "gr-qc/0305058",
+            "doi": "10.1103/PhysRevD.68.024002"
+          },
+          {
+            "id": "2969986",
+            "title": "Radial oscillations of viscous neutron stars: Zero diffusion case",
+            "arxiv": "2509.12330",
+            "doi": "10.1103/fs15-pj7m"
+          },
+          {
+            "id": "1351757",
+            "title": "Covariant Perturbations of f(R) Black Holes: The Weyl Terms",
+            "arxiv": "1503.03435",
+            "doi": "10.1088/0264-9381/32/16/165018"
+          },
+          {
+            "id": "600813",
+            "title": "The Rotational modes of relativistic stars: Numerical results",
+            "arxiv": "gr-qc/0210102",
+            "doi": "10.1103/PhysRevD.68.124010"
+          },
+          {
+            "id": "3233827",
+            "title": "Divergence-type hydrodynamics of radial oscillations in viscous neutron stars",
+            "arxiv": "2611.33537",
+            "doi": null
+          },
+          {
+            "id": "1623539",
+            "title": "Linear perturbations in spherically symmetric dust cosmologies including a cosmological constant",
+            "arxiv": "1709.04834",
+            "doi": "10.1088/1475-7516/2017/12/025"
+          },
+          {
+            "id": "1740040",
+            "title": "Propagation of polar gravitational waves in $f (R,T)$ scenario",
+            "arxiv": "1907.05714",
+            "doi": "10.1007/s10714-019-2558-6"
+          },
+          {
+            "id": "735494",
+            "title": "How far away is far enough for extracting numerical waveforms, and how much do they depend on the extraction method?",
+            "arxiv": "gr-qc/0612149",
+            "doi": "10.1088/0264-9381/24/12/S22"
+          },
+          {
+            "id": "900859",
+            "title": "Construction of gauge-invariant variables of linear metric perturbations on an arbitrary background spacetime",
+            "arxiv": "1105.4007",
+            "doi": "10.1093/ptep/ptt006"
+          },
+          {
+            "id": "871053",
+            "title": "High-order perturbations of a spherical collapsing star",
+            "arxiv": "1009.5605",
+            "doi": "10.1103/PhysRevD.82.104039"
+          },
+          {
+            "id": "782075",
+            "title": "Gravitational waves from pulsations of neutron stars described by realistic Equations of State",
+            "arxiv": "0803.3804",
+            "doi": "10.1103/PhysRevD.78.024024"
+          },
+          {
+            "id": "676685",
+            "title": "Gauge-invariant non-spherical metric perturbations of Schwarzschild black-hole spacetimes",
+            "arxiv": "gr-qc/0502064",
+            "doi": "10.1088/0264-9381/22/16/R01"
+          },
+          {
+            "id": "2907259",
+            "title": "Quasinormal Modes and Stability Analysis of the JMN-1 Naked Singularity",
+            "arxiv": "2504.01653",
+            "doi": null
+          },
+          {
+            "id": "744621",
+            "title": "Gravitational radiation from collapsing magnetized dust",
+            "arxiv": "gr-qc/0702091",
+            "doi": "10.1103/PhysRevD.75.084015"
+          },
+          {
+            "id": "523685",
+            "title": "Matters of gravity, the newsletter of the APS topical group on gravitation: Spring 2000",
+            "arxiv": "gr-qc/0002027",
+            "doi": null
+          },
+          {
+            "id": "2965464",
+            "title": "Even wave fluctuations in extended Bianchi I cosmology",
+            "arxiv": null,
+            "doi": "10.1142/S0219887825400225"
+          },
+          {
+            "id": "883523",
+            "title": "Decomposition of linear metric perturbations on generic background spacetime: Toward higher-order general-relativistic gauge-invariant perturbation theory",
+            "arxiv": "1101.1147",
+            "doi": null
+          },
+          {
+            "id": "2852185",
+            "title": "Perturbations of relativistic dissipative stars",
+            "arxiv": "2411.16841",
+            "doi": "10.1088/1361-6382/adbfef"
+          },
+          {
+            "id": "705632",
+            "title": "Non-linear Oscillations of Compact Stars and Gravitational Waves",
+            "arxiv": "gr-qc/0607143",
+            "doi": null
+          },
+          {
+            "id": "855817",
+            "title": "Inhomogeneity and the foundations of concordance cosmology",
+            "arxiv": "1005.2165",
+            "doi": "10.1088/0264-9381/27/12/124008"
+          },
+          {
+            "id": "2080777",
+            "title": "On the Propagation of Gravitational Waves in Matter-Filled Bianchi I Universe",
+            "arxiv": "2205.05733",
+            "doi": "10.1007/s10773-023-05463-0"
+          },
+          {
+            "id": "794018",
+            "title": "Gravitational-Wave Extraction from Neutron Stars Oscillations: Comparing linear and nonlinear techniques",
+            "arxiv": "0808.4002",
+            "doi": "10.1103/PhysRevD.79.024002"
+          },
+          {
+            "id": "1907909",
+            "title": "Master functions and equations for perturbations of vacuum spherically symmetric spacetimes",
+            "arxiv": "2108.08668",
+            "doi": "10.1103/PhysRevD.104.084053"
+          },
+          {
+            "id": "2957963",
+            "title": "Covariant and gauge-invariant metric-based gravitational-waves extraction in numerical relativity",
+            "arxiv": "2508.03799",
+            "doi": "10.1103/ndls-mfrn"
+          },
+          {
+            "id": "3152443",
+            "title": "Unifying the Regge-Wheeler-Zerilli and Bardeen-Press-Teukolsky formalisms on spherical backgrounds",
+            "arxiv": "2605.04147",
+            "doi": "10.1088/1361-6382/aea1d1"
+          },
+          {
+            "id": "753869",
+            "title": "Perturbation theory of spherically symmetric self-similar black holes",
+            "arxiv": "0706.3238",
+            "doi": null
+          },
+          {
+            "id": "2821919",
+            "title": "Decoupled gravitational wave equations in spherical symmetry from curvature wave equations",
+            "arxiv": "2408.13557",
+            "doi": "10.1088/1475-7516/2025/01/122"
+          },
+          {
+            "id": "841122",
+            "title": "Gauge-invariant treatment of the integrated Sachs-Wolfe effect on general spherically symmetric spacetimes",
+            "arxiv": "0912.4773",
+            "doi": "10.1103/PhysRevD.81.063509"
+          },
+          {
+            "id": "1635979",
+            "title": "Numerical simulations of relativistic star oscillations: Gravitational waveforms from perturbative and 3-dimensional codes",
+            "arxiv": null,
+            "doi": null
+          },
+          {
+            "id": "1346308",
+            "title": "Ondes gravitationnelles et calcul de la force propre pour un astre compact en mouvement autour d’un trou noir super-massif",
+            "arxiv": null,
+            "doi": null
+          },
+          {
+            "id": "1828875",
+            "title": "Scattering on compact body spacetimes",
+            "arxiv": null,
+            "doi": null
+          },
+          {
+            "id": "1402721",
+            "title": "On the Evolution of Large-Scale Structure in a Cosmic Void",
+            "arxiv": null,
+            "doi": null
+          },
+          {
+            "id": "1112228",
+            "title": "Establishing homogeneity of the universe in the shadow of dark energy",
+            "arxiv": "1204.5505",
+            "doi": "10.1016/j.crhy.2012.04.005"
+          },
+          {
+            "id": "1468157",
+            "title": "Extraction of Gravitational Waves in Numerical Relativity",
+            "arxiv": "1606.02532",
+            "doi": "10.1007/s41114-016-0001-9"
+          },
+          {
+            "id": "3175698",
+            "title": "Theoretical and phenomenological aspects of gravitational waves in Hassan-Rosen bimetric theory",
+            "arxiv": null,
+            "doi": null
+          }
+        ]
+      }
+    }
+  },
+  "portfolio": {
+    "scope": "Public Zenodo metadata and selected GitHub texts, plus public page hashes. Version IDs, concept IDs, titles and creator lists agreed across the two creator-name searches. Name-only matches remain unconfirmed. This did not review every file in every archive or reproduce the other projects.",
+    "zenodo": {
+      "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=20&sort=mostrecent",
+      "start_utc": "2027-01-01T02:01:03Z",
+      "page_lengths": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        18
+      ],
+      "versions": 258,
+      "end_utc": "2027-01-01T02:01:38Z",
+      "cross_check": {
+        "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=25&sort=mostrecent",
+        "start_utc": "2027-01-01T02:01:03Z",
+        "page_lengths": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          8
+        ],
+        "versions": 258,
+        "end_utc": "2027-01-01T02:01:36Z"
+      },
+      "orcid_search": {
+        "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0009-3937-6527%22&allversions=true&page=1&size=25&sort=mostrecent",
+        "start_utc": "2027-01-01T02:01:03Z",
+        "page_lengths": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          23
+        ],
+        "versions": 248,
+        "end_utc": "2027-01-01T02:01:32Z",
+        "extra": [],
+        "missing": []
+      },
+      "orcid": "0009-0009-3937-6527",
+      "concepts": 9,
+      "name_only_matches": [
+        17872788,
+        17925419,
+        17934374,
+        17968738,
+        18048513,
+        18050020,
+        18050129,
+        18089007,
+        18103077,
+        18157426
+      ],
+      "orcid_match_count": 248,
+      "concept_inventory": [
+        {
+          "concept": 17088132,
+          "latest_version": 25785318,
+          "title": "HDblast — What does the first return tell us about the blast?",
+          "versions": [
+            17968738,
+            18048513,
+            18089007,
+            18157426,
+            18158842,
+            18236838,
+            18341882,
+            18406745,
+            18807647,
+            19499967,
+            19747409,
+            20313949,
+            21367209,
+            21998599,
+            22285737,
+            22287013,
+            22347452,
+            23114217,
+            23225288,
+            23228395,
+            23244754,
+            23294979,
+            23335485,
+            24351089,
+            24351909,
+            24352252,
+            24352632,
+            24353248,
+            24353557,
+            24354293,
+            24354840,
+            24355584,
+            24355836,
+            24356257,
+            24356734,
+            24356875,
+            24357251,
+            24357388,
+            24358059,
+            24360096,
+            24361277,
+            24374531,
+            24375564,
+            24376497,
+            24377289,
+            24378057,
+            24378925,
+            24379598,
+            24380589,
+            24381850,
+            24382645,
+            24383815,
+            24385102,
+            24386416,
+            24387565,
+            24405438,
+            24406309,
+            24407401,
+            24407984,
+            24408924,
+            24409605,
+            24415138,
+            24423944,
+            24424913,
+            24426913,
+            24427724,
+            24429546,
+            24639135,
+            24738907,
+            24740500,
+            24754450,
+            24758091,
+            24761091,
+            24761858,
+            24762630,
+            24770231,
+            24787742,
+            24797763,
+            24816790,
+            24830916,
+            24840988,
+            24842019,
+            24844189,
+            24845501,
+            25040388,
+            25061640,
+            25109597,
+            25110042,
+            25110959,
+            25112620,
+            25113503,
+            25114652,
+            25128437,
+            25130128,
+            25132061,
+            25134675,
+            25135595,
+            25136221,
+            25137494,
+            25138060,
+            25140746,
+            25141685,
+            25142899,
+            25144818,
+            25149814,
+            25150904,
+            25160852,
+            25163479,
+            25165890,
+            25175926,
+            25177468,
+            25180533,
+            25199545,
+            25215372,
+            25216780,
+            25218502,
+            25219223,
+            25221041,
+            25222231,
+            25224331,
+            25226079,
+            25228049,
+            25229469,
+            25231629,
+            25236515,
+            25238973,
+            25241420,
+            25243579,
+            25245465,
+            25247511,
+            25249393,
+            25251113,
+            25253009,
+            25254481,
+            25256720,
+            25394712,
+            25395571,
+            25398462,
+            25400717,
+            25400986,
+            25401369,
+            25402287,
+            25402478,
+            25402702,
+            25403113,
+            25404906,
+            25432694,
+            25650181,
+            25655335,
+            25665583,
+            25669040,
+            25672097,
+            25672924,
+            25673522,
+            25677330,
+            25678349,
+            25695401,
+            25701792,
+            25702407,
+            25703720,
+            25704667,
+            25708137,
+            25730225,
+            25734140,
+            25734857,
+            25735529,
+            25736894,
+            25739064,
+            25742163,
+            25743776,
+            25775931,
+            25776799,
+            25777858,
+            25778796,
+            25780700,
+            25783906,
+            25785318
+          ]
+        },
+        {
+          "concept": 17335714,
+          "latest_version": 22398093,
+          "title": "Theory of Mutation by Natural Dominance (TMD) — v2.6.5: portable campaign execution and stricter result acceptance",
+          "versions": [
+            17934374,
+            18133653,
+            18166188,
+            18501085,
+            20186340,
+            22398093
+          ]
+        },
+        {
+          "concept": 17726159,
+          "latest_version": 20218030,
+          "title": "Einstein Audit for Faster-Than-Light Hidden Sectors (FTL-only): A2 Strict Protocol Freeze and Provider-Return Gate",
+          "versions": [
+            18499411,
+            20218030
+          ]
+        },
+        {
+          "concept": 17872787,
+          "latest_version": 25776343,
+          "title": "Unified Theory of Everything Research Program — Can Different Particle Orbits Produce Identical Gravity?",
+          "versions": [
+            17872788,
+            17925419,
+            18050020,
+            18165756,
+            18509529,
+            20241403,
+            22319172,
+            25113144,
+            25113578,
+            25114856,
+            25115404,
+            25128071,
+            25135184,
+            25135889,
+            25163715,
+            25165992,
+            25215354,
+            25216000,
+            25216929,
+            25217345,
+            25221373,
+            25226729,
+            25244238,
+            25248996,
+            25395417,
+            25396995,
+            25399685,
+            25400740,
+            25401842,
+            25695030,
+            25701682,
+            25775545,
+            25776343
+          ]
+        },
+        {
+          "concept": 18050128,
+          "latest_version": 22400638,
+          "title": "Quantized Horizon Response (HRF): Composite-Alternative Separation and Fixed-Conditioning GW250114 Replay - v5.3",
+          "versions": [
+            18050129,
+            18103077,
+            18166094,
+            18806067,
+            20192925,
+            22400638
+          ]
+        },
+        {
+          "concept": 18135951,
+          "latest_version": 22399940,
+          "title": "DMDE Triplepoint + CosmoGate: Five-Channel Weak-Rate Closure and Frozen-Pair Differential-Response Design (v0.9.20)",
+          "versions": [
+            18135952,
+            18165708,
+            18613652,
+            20187862,
+            22399940
+          ]
+        },
+        {
+          "concept": 18193771,
+          "latest_version": 22400470,
+          "title": "AntiMatter: Wilson-Line and Cosmology Audit - Efficiency-Dependent Energy Bounds and Reproducibility (v1.23.1)",
+          "versions": [
+            18193772,
+            18489895,
+            20186901,
+            22400470
+          ]
+        },
+        {
+          "concept": 22922927,
+          "latest_version": 23111008,
+          "title": "HDBLAST: Scalar Junction Consistency and a Corrected Static de Sitter Branch",
+          "versions": [
+            22922928,
+            23111008
+          ]
+        },
+        {
+          "concept": 23068055,
+          "latest_version": 25221538,
+          "title": "Mutation by Natural Dominance — Does picking the winner more often mean smaller losses?",
+          "versions": [
+            23068056,
+            23075312,
+            23113326,
+            23219776,
+            23970140,
+            24356344,
+            24356808,
+            24377555,
+            24377898,
+            24378187,
+            24379400,
+            24382132,
+            24409045,
+            24427132,
+            24427842,
+            24429958,
+            25115096,
+            25135424,
+            25135974,
+            25163958,
+            25215980,
+            25217994,
+            25221538
+          ]
+        }
+      ],
+      "added": [
+        {
+          "url": "https://doi.org/10.5281/zenodo.25785318",
+          "version": 25785318,
+          "title": "HDblast — What does the first return tell us about the blast?"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25783906",
+          "version": 25783906,
+          "title": "HDblast — Can four matching measurements identify the pulse?"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25780700",
+          "version": 25780700,
+          "title": "HDblast — Can particles deliver the same pulse?"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25778796",
+          "version": 25778796,
+          "title": "HDblast — Can a fluid and particles imitate the wave?"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25777858",
+          "version": 25777858,
+          "title": "HDblast — Can echoes distinguish a wave from particles?"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25776799",
+          "version": 25776799,
+          "title": "HDblast — Can the incoming wave pay for release?"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25776343",
+          "version": 25776343,
+          "title": "Unified Theory of Everything Research Program — Can Different Particle Orbits Produce Identical Gravity?"
+        }
+      ],
+      "removed": [],
+      "latest_search": {
+        "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&page=1&size=20&sort=mostrecent",
+        "utc": "2027-01-01T02:01:33Z",
+        "concepts": 9,
+        "versions": [
+          25785318,
+          25776343,
+          25221538,
+          23111008,
+          22398093,
+          22400470,
+          22399940,
+          22400638,
+          20218030
+        ]
+      }
+    },
+    "websites": {
+      "HDblast": {
+        "url": "https://maldonado-research.github.io/HDblast/",
+        "sha256": "35a98bfc53a2d62022dcbaff665f43412147480d0a1dd39b43151889026fab26",
+        "utc": "2027-01-01T02:01:33Z"
+      },
+      "arrival": {
+        "url": "https://maldonado-research.github.io/HDblast/arrival/",
+        "sha256": "524cc9a39fde87832a0a729aff88c7a861143b6deb3161aae5c43b9bcdc9bf72",
+        "utc": "2027-01-01T02:01:34Z"
+      },
+      "pairs": {
+        "url": "https://maldonado-research.github.io/HDblast/pairs/",
+        "sha256": "69c3ec0a7e35f40baa96e181044edd2bf2a5563f40f415ff1a33243a70823ccf",
+        "utc": "2027-01-01T02:01:34Z"
+      },
+      "Unified Theory": {
+        "url": "https://maldonado-research.github.io/projects/unified-theory-of-everything/",
+        "sha256": "f270f1249fce163e0b6175d84eb5d2d872e80e5e9d1ef69938061b2f0c8c8094",
+        "utc": "2027-01-01T02:01:35Z"
+      }
+    },
+    "comparison_reference": "../../checkpoint_2026_12_30/phase/CONTEXT.json",
+    "github": {
+      "AntiMatter": {
+        "base": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+        "head": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+        "new_commits": 0,
+        "utc": "2027-01-01 02:01:26 UTC",
+        "selected_files": [
+          {
+            "path": "README.md",
+            "sha": "3354272d6ed0fbcdaa0a6cf2c68d0d312b2aaaa5"
+          }
+        ]
+      },
+      "Millennium-Prize-Problems": {
+        "base": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+        "head": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+        "new_commits": 0,
+        "utc": "2027-01-01 02:01:26 UTC",
+        "selected_files": [
+          {
+            "path": "README.md",
+            "sha": "e1a4cfbc7f6d697e215feba76782725812c6fd34"
+          }
+        ]
+      },
+      "black-holes-hrf": {
+        "base": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+        "head": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+        "new_commits": 0,
+        "utc": "2027-01-01 02:01:27 UTC",
+        "selected_files": [
+          {
+            "path": "README.md",
+            "sha": "486ad1dee022b8f3739a387e7557937cf2ffe3b8"
+          }
+        ]
+      },
+      "dmde-research": {
+        "base": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+        "head": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+        "new_commits": 0,
+        "utc": "2027-01-01 02:01:27 UTC",
+        "selected_files": [
+          {
+            "path": "README.md",
+            "sha": "cee2209bd0de762ffcf5d0598455c9c9ff8b0aef"
+          }
+        ]
+      },
+      "faster-than-light": {
+        "base": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+        "head": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+        "new_commits": 0,
+        "utc": "2027-01-01 02:01:28 UTC",
+        "selected_files": [
+          {
+            "path": "README.md",
+            "sha": "120646fae5ef915fa135e2aa8926795bd4ecae90"
+          }
+        ]
+      },
+      "HDblast": {
+        "base": "45cb1883ea10bde60f8109b33667f42b3c996d36",
+        "head": "f2413d8db0edf69293e858c665d1fddb9c0556a3",
+        "new_commits": 14,
+        "utc": "2027-01-01 02:01:30 UTC",
+        "selected_files": [
+          {
+            "path": "research/HDBLAST_ECHO_TEST_20261230/README.md",
+            "sha": "aaedf495a9de970eb08871885ac1e88c2ec46e7d"
+          },
+          {
+            "path": "research/HDBLAST_ECHO_TEST_20261230/witness.md",
+            "sha": "8920392ad4c6bdf8c85a27c71127f7de02d9760f"
+          },
+          {
+            "path": "research/HDBLAST_MIXTURE_20261230/README.md",
+            "sha": "84c5dda5835da8f0c54e1eb7dd5acb91a2e65796"
+          },
+          {
+            "path": "research/HDBLAST_MIXTURE_20261230/transport.md",
+            "sha": "889dce01374b12d69e77ed682e3f02999d36447d"
+          },
+          {
+            "path": "research/HDBLAST_STREAMS_20261230/README.md",
+            "sha": "57cdd37fc4a9fc44db1a7bb46345c51e8aab3c36"
+          },
+          {
+            "path": "research/HDBLAST_SUPPLY_20261230/README.md",
+            "sha": "dc38f2cbf9137a3222a7995136a6ee25a8c97a65"
+          },
+          {
+            "path": "research/HDBLAST_CROSSING_20261230/README.md",
+            "sha": "423a28b6312ca5b2e2befec4be311a06e6e0d9e0"
+          },
+          {
+            "path": "research/HDBLAST_CROSSING_20261230/inverse.md",
+            "sha": "c9234c6fac38e56905487c3ce48fdd72e8350a3b"
+          },
+          {
+            "path": "research/HDBLAST_BACKSCATTER_20261230/README.md",
+            "sha": "6b27f442544cd413573cdcc150e59eadc2ea35d5"
+          },
+          {
+            "path": "research/HDBLAST_BACKSCATTER_20261230/counterexample.md",
+            "sha": "bc5a0a81220b49e1d1373d7a5803efe91031bdff"
+          },
+          {
+            "path": "research/HDBLAST_BACKSCATTER_20261230/front.md",
+            "sha": "ba797095a1fe4dba8845f3b8a0770ff7b9334b10"
+          }
+        ]
+      },
+      "Unified-Theory-of-Everything": {
+        "base": "4ac71f122c7a18ebbfb1e24dacf271e9a7ccb5ef",
+        "head": "8f8930c57be659fd0b051ccdad4973556725b407",
+        "new_commits": 2,
+        "utc": "2027-01-01 02:01:31 UTC"
+      }
+    },
+    "github_branch": "main"
+  }
+}
