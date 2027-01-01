@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2027.01.01-candidate.51 — Exterior signal
+
+- Derived a first-arrival tidal contrast from [geometric](checkpoint_2027_01_01/front/GEOMETRIC.md) and [particle](checkpoint_2027_01_01/front/FRONT.md) initial data, including propagation to infinity in linear theory.
+- Obtained [two sum rules](checkpoint_2027_01_01/front/SUM_RULES.md) and [a sharp count of scalar profiles](checkpoint_2027_01_01/front/INVERSE.md) for selected preparations.
+- Compared [direct momentum integration, interval bounds and calibration](checkpoint_2027_01_01/front/NUMERICS.md). Adapted an HDblast comparison to [local velocity data](checkpoint_2027_01_01/front/BOUNDS.md) and distinguished internal preparation from [a null wave](checkpoint_2027_01_01/front/CONTEXT.md).
+
 ## TOE-GitHub-2026.12.30-candidate.50 — Hidden velocities
 
 - Built two pairs of [positive massive equilibria](checkpoint_2026_12_30/phase/00_READ_FIRST.md) with identical static gravity, density and pressures. Compared the pressure condition to [prior work](checkpoint_2026_12_30/phase/CONTEXT.md).

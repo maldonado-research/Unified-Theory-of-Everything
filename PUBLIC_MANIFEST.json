@@ -1,6 +1,6 @@
 {
   "schema": "toe-github-public-sha256-v1",
-  "release": "TOE-GitHub-2026.12.30-candidate.50",
+  "release": "TOE-GitHub-2027.01.01-candidate.51",
   "excluded_self_and_receipts": [
     "PUBLIC_MANIFEST.json",
     "SHA256SUMS.txt",
@@ -55,7 +55,8 @@
     "verification/QUIET_REPLAY_LINUX.json",
     "verification/TIDAL_REPLAY_LINUX.json",
     "verification/ORBIT_REPLAY_LINUX.json",
-    "verification/PHASE_REPLAY_LINUX.json"
+    "verification/PHASE_REPLAY_LINUX.json",
+    "verification/FRONT_REPLAY_LINUX.json"
   ],
   "files": [
     {
@@ -65,13 +66,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 54091,
-      "sha256": "695dc526212b4f992913a22cac90d9810ea58038ecd9bb0bc8562e086ec7b17d"
+      "bytes": 54854,
+      "sha256": "fb0ae08977f3efe170a2270200801ff8047a9bfbe778f68615dda7aeab5d8de7"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1541,
-      "sha256": "a38eb855d81cb4bd75edd67f57f50ff65a04b4497d4258f5aad5b8716c49112c"
+      "bytes": 1562,
+      "sha256": "e61baea81a0544e485ae622c65c354449ea6af496777f8fdfff71e6ffd4dfa11"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -85,8 +86,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 45911,
-      "sha256": "730fcff49e34cb807940f4a904846b7ef372cfe1755ae3383787fca7adb0309d"
+      "bytes": 47002,
+      "sha256": "1010b944e5a6794f60a43d2e51819d27475e8fc1f89caa9047e9081452f9dbca"
     },
     {
       "path": "baseline/TOE_N00AK_r1_PUBLIC/00_READ_FIRST.md",
@@ -6164,6 +6165,166 @@
       "sha256": "e119c136d30a347ae122d70910880f0e4120e454c3afae1a5b7c198ecda83ab5"
     },
     {
+      "path": "checkpoint_2027_01_01/front/00_READ_FIRST.md",
+      "bytes": 4831,
+      "sha256": "5627b7a7783d82b97bf39271b34a71f22702a9e12a3269739007ac9379dc3393"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/AXIAL.md",
+      "bytes": 10169,
+      "sha256": "fd28e578cad1a17c8e734e2b959bd8309190d0aa7a6fed19b3c6a22e47334ffa"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/BOUNDS.md",
+      "bytes": 8210,
+      "sha256": "22d85e89af7884640de16a50a49496895a0292b88e2026b3fcdc905f927e1c8b"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/CONTEXT.json",
+      "bytes": 75660,
+      "sha256": "5a9bd7a479eba2280013dd0dfbcc511640d5b2f265ef52cdd6fea8e2b7768225"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/CONTEXT.md",
+      "bytes": 9820,
+      "sha256": "68c5f4137196d90bae8c84db78491dfdf804a2c5a3bfbbec3fae1f4e0a55ad30"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/FRONT.md",
+      "bytes": 10517,
+      "sha256": "dbeb39977d26672af76a81c5495462fc33c56db72c1b2332b81407f4bd498a82"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/GEOMETRIC.md",
+      "bytes": 13060,
+      "sha256": "e5caf7a592b98afc94be1aa1af973627372dbec4e650f6f447e58e8e3bedf42d"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/INVERSE.md",
+      "bytes": 8040,
+      "sha256": "27d653a1a8a8bf13bee1ce2a6a2d44c7313674b68e9a49738e9269899a44f7ad"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/NULL.md",
+      "bytes": 16732,
+      "sha256": "c59974e170ceb6aae399f728b84dcf205096b96255674a2dded579900ceb5115"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/NUMERICS.md",
+      "bytes": 8927,
+      "sha256": "b8d3d085477b0794db6f02a387a669a558808b408e5af36a890bb225b802669d"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/SUM_RULES.md",
+      "bytes": 5300,
+      "sha256": "cc40f792ba8a6c3bbbd6a555b81339bd86d92db8a6ced2fd18abb97e6de6de42"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/TRANSPORT.md",
+      "bytes": 5272,
+      "sha256": "244765a2485f772b5be1c9f638c0bc6563e8a049cd8456eb77196cb3ccae5997"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/VACUUM.md",
+      "bytes": 5022,
+      "sha256": "e75324244e238ff8b990a509fd69de0ea5c5640d35dee8d67a7463623969cd1d"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_axial.py",
+      "bytes": 4184,
+      "sha256": "3ad451df5a71e703c515dc6424a25527c5b8dd76f0b0437b2cb138f889e2a4e2"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_bounds.py",
+      "bytes": 3415,
+      "sha256": "7cf740cb2c10fb821dc14778025dcbd63963801fef51e250beb0ead745fb06a4"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_context.py",
+      "bytes": 4993,
+      "sha256": "7029a603a5223e4bcef84f44c1b34ec7e5058ec4047ba3f95c555e579a75f491"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_front.py",
+      "bytes": 2258,
+      "sha256": "077d7047441f348f8f5fc3c479c077727269d1c7d10f77f5d84069b932321e8a"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_geometric.py",
+      "bytes": 3202,
+      "sha256": "06f8b3cb475de2c535007d75425423f181478091ba221ac36221c5e92761ceb5"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_inverse.py",
+      "bytes": 1787,
+      "sha256": "a2a526e49f1ef38e05db985087667ede8e6001e25334f36a24289efb46d8733a"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_null.py",
+      "bytes": 5441,
+      "sha256": "4958e8932f7835d5f43a3dbd85ade49d6968dd5b251ad18ad5bc25f4612827fd"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_particle.py",
+      "bytes": 4203,
+      "sha256": "3b3885454ad1f5f4c0ba5a05e7f9e0c5b8f2a81de60d53cbb9c3650df3987503"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_range.py",
+      "bytes": 1587,
+      "sha256": "3cc47de329dc8cd6c3f19bfcf78b626a05a52f16d268dff36f017f01fea9dd8a"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_rings.py",
+      "bytes": 3875,
+      "sha256": "c3354ef7170b15db96b7675004c825d1fe8bd06e7521eadf8b4068daab4f5219"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_sharp.py",
+      "bytes": 2378,
+      "sha256": "0422e53a52c01cee1b9fc5be5bfa158ee274617cdbfe2970fe3058153c6fcd5d"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_signals.py",
+      "bytes": 3818,
+      "sha256": "075b8788972e7ed64075316e6ac96250f6f18e92fc3b8f5dcc49e03e6665842e"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_transport.py",
+      "bytes": 4774,
+      "sha256": "c87594c75f47f505fee4e912b581e20f84b20ce0b666001448dfc50d9066eaa3"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/check_vacuum.py",
+      "bytes": 1490,
+      "sha256": "52005b8ecfc1afe4ba45b6171a1153706e274e6c0c119d3c9c92e6ed7b53c9bf"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/front.csv",
+      "bytes": 7899,
+      "sha256": "359330a8396c1d9f3d1f34e100f932aa8cfbf959f3f1e13c2e4d219b60ed3f40"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/front.png",
+      "bytes": 134481,
+      "sha256": "6266670488d4ab6a8bb51b1b0b1a8c57dd75a86bd454056f3421459b2beba1a7"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/geometry.csv",
+      "bytes": 5195,
+      "sha256": "b7103b36a483d7ab4e237ffb1e1c169e51140331ef9abf2c01f54868a7960fe0"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/geometry.py",
+      "bytes": 1051,
+      "sha256": "6d1b060c2534f5fb36e8a48cff6d5fd9a2b02760ec76acaff193a4686f3e9b5d"
+    },
+    {
+      "path": "checkpoint_2027_01_01/front/signals.py",
+      "bytes": 1788,
+      "sha256": "89904056da7f90b4ef34c6bcaf3e6f01ab97e0ab3be67532490337357ffd199e"
+    },
+    {
       "path": "docs/GITHUB_RELEASE_NOTES.md",
       "bytes": 2266,
       "sha256": "6e5acce518053af1d2644b853d6be40a772a0a0fc4d5ac6ad4f8346eccfb09ea"
@@ -6175,18 +6336,18 @@
     },
     {
       "path": "docs/RESEARCH_STATUS.md",
-      "bytes": 60395,
-      "sha256": "8898f67990740ad5e1718198567be01ca5f06d242adb63f05a858e1ff5ed5c07"
+      "bytes": 60945,
+      "sha256": "5e3365c86985f59783520509b26105be402377b74784ebd67a2a0e4b86bda2f3"
     },
     {
       "path": "docs/ROADMAP.md",
-      "bytes": 28676,
-      "sha256": "ed440e6dec91dd5e275788f7b0bd4aed5d89f96a205e88f5cd131c5d4e4a3ce1"
+      "bytes": 29135,
+      "sha256": "5d0fb6fbbe50ac0686eb44a7b7db00105429d17e55054ca53c39ad1d413a5084"
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 76757,
-      "sha256": "664ec932d4af18b8705bf611119df827b04198803fcd5ccb9006e3c329967e25"
+      "bytes": 78752,
+      "sha256": "32fce5557a85a7469dc9a7b7e3f6275bb91b2841b3efb975c753d92b2613e63e"
     },
     {
       "path": "docs/ZENODO_OPERATOR_UPDATE.md",
@@ -6210,8 +6371,8 @@
     },
     {
       "path": "verify.py",
-      "bytes": 67332,
-      "sha256": "24f682925132fe4b712cbd8f5a0cc54dcda8b0e5036b8b920b03f1ac5f43fd3e"
+      "bytes": 69023,
+      "sha256": "0fb89fbca8d95250e38846d6dff4fa8785a0b2404271d844bbd0eae4195645c8"
     }
   ]
 }

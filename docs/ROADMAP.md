@@ -164,3 +164,7 @@ Use [the two-input proof](../checkpoint_2026_12_30/solid/INVERSE.md) to construc
 ## Evolve the two distributions
 
 Test the [local tidal slope](../checkpoint_2026_12_30/phase/AXIAL.md) with a separate kinetic evolution. Compare the prepared and unprepared pairs under mesh, momentum and time refinement. Evaluate truncation errors against [the computed signal scale](../checkpoint_2026_12_30/phase/NUMERICS.md). A spherical experiment has no spherical gravitational radiation. To test vacuum observability, use a nonspherical preparation, solve for propagation into the exterior and separate that signal from the initial deformation itself.
+
+## Exterior signal · 1 January 2027
+
+The [first-arrival calculation](../checkpoint_2027_01_01/front/00_READ_FIRST.md) reaches vacuum. The next test is a coupled axial evolution through the finite sphere. Evolve a difference variable alongside the common pulse, extract at two radii and verify the leading coefficient as the delay, grid spacing and momentum quadrature errors shrink. Then test how much survives if only incoming radiation can be controlled.
