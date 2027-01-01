@@ -168,3 +168,7 @@ Test the [local tidal slope](../checkpoint_2026_12_30/phase/AXIAL.md) with a sep
 ## Exterior signal · 1 January 2027
 
 The [first-arrival calculation](../checkpoint_2027_01_01/front/00_READ_FIRST.md) reaches vacuum. The next test is a coupled axial evolution through the finite sphere. Evolve a difference variable alongside the common pulse, extract at two radii and verify the leading coefficient as the delay, grid spacing and momentum quadrature errors shrink. Then test how much survives if only incoming radiation can be controlled.
+
+## Coupled response · 1 January 2027
+
+The [two-station test](../checkpoint_2027_01_01/coupled/TWO_STATIONS.md) now includes the moving particles. The priority is to remove the internal launch. Send identical incoming axial radiation into the two backgrounds with the particle perturbation initially zero. Compare the reflected curvature after removing common exterior scattering. First check whether the first contrast cancels on a smooth turn from incoming to outgoing propagation. A null result for external forcing would restrict how this mechanism could be observed.

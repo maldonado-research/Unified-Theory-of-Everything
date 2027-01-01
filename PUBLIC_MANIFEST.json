@@ -1,6 +1,6 @@
 {
   "schema": "toe-github-public-sha256-v1",
-  "release": "TOE-GitHub-2027.01.01-candidate.51",
+  "release": "TOE-GitHub-2027.01.01-candidate.52",
   "excluded_self_and_receipts": [
     "PUBLIC_MANIFEST.json",
     "SHA256SUMS.txt",
@@ -56,7 +56,8 @@
     "verification/TIDAL_REPLAY_LINUX.json",
     "verification/ORBIT_REPLAY_LINUX.json",
     "verification/PHASE_REPLAY_LINUX.json",
-    "verification/FRONT_REPLAY_LINUX.json"
+    "verification/FRONT_REPLAY_LINUX.json",
+    "verification/COUPLED_REPLAY_LINUX.json"
   ],
   "files": [
     {
@@ -66,13 +67,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 54854,
-      "sha256": "fb0ae08977f3efe170a2270200801ff8047a9bfbe778f68615dda7aeab5d8de7"
+      "bytes": 55613,
+      "sha256": "923d899d9af1fcf73a5b1a8ac53fbc73dcfd65858acd9deaba4f44172c759f35"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1562,
-      "sha256": "e61baea81a0544e485ae622c65c354449ea6af496777f8fdfff71e6ffd4dfa11"
+      "bytes": 1555,
+      "sha256": "137cc50bf295fd5f74ff28cf8a71cfa951de7816ae1fddcdc9b7aabcf4520ace"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -86,8 +87,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 47002,
-      "sha256": "1010b944e5a6794f60a43d2e51819d27475e8fc1f89caa9047e9081452f9dbca"
+      "bytes": 48046,
+      "sha256": "e2b3f1b5b6cddb3acfb3ccf89041069694aabcd52944fd3a3a166cae38c18243"
     },
     {
       "path": "baseline/TOE_N00AK_r1_PUBLIC/00_READ_FIRST.md",
@@ -6165,6 +6166,166 @@
       "sha256": "e119c136d30a347ae122d70910880f0e4120e454c3afae1a5b7c198ecda83ab5"
     },
     {
+      "path": "checkpoint_2027_01_01/coupled/00_READ_FIRST.md",
+      "bytes": 4310,
+      "sha256": "7cdaf7de02b433ff0f01745458fb34ed3bf9de5a5f135c0ab621201a1e59327a"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/ANGLES.md",
+      "bytes": 12766,
+      "sha256": "a8bf53c422ffa84103de478eef07c32b919d472e3c7a94fbea0d07c0eebd0fe9"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/CONTEXT.json",
+      "bytes": 42962,
+      "sha256": "b1dddb76c2f5b90d56a548dade9e3406760884e251f1bd6ce0cb8d3a785bcc5e"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/CONTEXT.md",
+      "bytes": 6607,
+      "sha256": "3c291a0bdf551af34d50ab5744e6de190656c9770b82dd2bebd0632b75bb0be6"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/EXTREMA.md",
+      "bytes": 7076,
+      "sha256": "38365269022aa2a22104a390e0cb06b4c36063961bdf136760f9ef038f99df29"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/FEEDBACK.md",
+      "bytes": 9070,
+      "sha256": "fda2444eb24b0780644d4fca4a7052b3d00a641755a0bdcf2debbafdf704ae91"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/NUMERICS.md",
+      "bytes": 8833,
+      "sha256": "3e357edb86127ea1aca621999be6b5708275a224a0fd2426c87c2f0ee2bbd2a6"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/SAMPLING.md",
+      "bytes": 3424,
+      "sha256": "8515590ade73f2d97edd1532e8aac31b8f5218d5f1300b027c307dc03dd5bd53"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/SOLVER.md",
+      "bytes": 7827,
+      "sha256": "d358eb5dcb8265f33e0cbe2b7d73ff015d3a0e4cfb0c245b370be5129e6a3827"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/TWO_STATIONS.md",
+      "bytes": 6113,
+      "sha256": "8492bc78710799f23572161d5b8f4c8275bc5553adc332c21ce1577f4b8a2bda"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/campaign.py",
+      "bytes": 1781,
+      "sha256": "7d82068404eb0bdf26ff1aebb62b31839a4999f7858f569da80b5408e3987608"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_angles.py",
+      "bytes": 6351,
+      "sha256": "f0af94bf0cab7472e7dd36caec9a7d83e9fcfa3ae25113f4bb91a6bf769f6961"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_background.py",
+      "bytes": 2369,
+      "sha256": "4bf6d61c935bb3fee03c2a497b344aa450c48d600df94466755a6b8d2adbe0bc"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_context.py",
+      "bytes": 6446,
+      "sha256": "f4293f6da42ab46c2571f029693d84b84c408a939e9beeb6318029296db72110"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_extrema.py",
+      "bytes": 3135,
+      "sha256": "72b5bf7feef3e67d49f0fbfb43703b6caa7db694f2dfd0db2996316c8eaf0fcc"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_feedback.py",
+      "bytes": 1402,
+      "sha256": "b5b36f91396e127c8ab47c61422371e46467313b58a990528c4a7984998d6b93"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_live.py",
+      "bytes": 2501,
+      "sha256": "dcfd1c2b8acc71676ce7003d8b4a299b3935d401c8ac77b6c51ef25b13aa766a"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_operator.py",
+      "bytes": 2138,
+      "sha256": "9b009f8a5f358983c35407336d43ca2cdf61c6d52ed13973d93613a43cd28844"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_orders.py",
+      "bytes": 1533,
+      "sha256": "66df20d89b2cd2964e899965997350cbfcd8c7f63b6767abd9829f782f740b59"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_refined.py",
+      "bytes": 4019,
+      "sha256": "da443c43112df4e3c8f941dddae74b8dadf35db7e8a3ab5700df2a60388cb6d7"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_results.py",
+      "bytes": 2476,
+      "sha256": "255a88fd4b90b52152a7b080330fd869a0ca23cd0bbce1865fc9a427e929aee8"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_stations.py",
+      "bytes": 2869,
+      "sha256": "5e2253a755d117ad50bd0350234dfdad794052a23ec308e5f98ffe86a8018f9f"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/check_stream.py",
+      "bytes": 4670,
+      "sha256": "f277d4c837ac2f4ca93ab8ec458790493fa252f78ade20b568d3adcd452abfd9"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/evolve.py",
+      "bytes": 10993,
+      "sha256": "61e75760f44a3e25a1c2ceb771982cb7311a4eeebe0df35699f47026727f4da0"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/feedback.png",
+      "bytes": 115217,
+      "sha256": "0ca33710c70975b61b7ce3c1d8b4169207b57f62135254df93b4b3a8e6d6c16e"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/limits.py",
+      "bytes": 1623,
+      "sha256": "f2fcf25f7998b596a15d7c49fe05b53146b2ab350162f2bf28e47b11faef77fb"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/orders.csv",
+      "bytes": 26037,
+      "sha256": "deaf1fdc3a713a2dd2e9b7226305c9469b8e49233f16ce71f10ba95a56bc500c"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/orders.py",
+      "bytes": 919,
+      "sha256": "a592785159c789a3bdb50ba532007adc38a84b86c78b714f2a5123efa11e51a7"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/refined.csv",
+      "bytes": 10692,
+      "sha256": "fc0abd1b5263d386fb33198bd37fc6e7802799d5361f019d284b1a4b29e584fa"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/results.csv",
+      "bytes": 44409,
+      "sha256": "0a3b534faff724515f1d2855dc231af0a9f820c8d7a4f2b579ad7acad2d96a5c"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/stream.cpp",
+      "bytes": 8845,
+      "sha256": "108c681915351969bb54682c2b9fa5999aa22492518bd52ea69a6e099708a484"
+    },
+    {
+      "path": "checkpoint_2027_01_01/coupled/summary.py",
+      "bytes": 1974,
+      "sha256": "b8fa664b4c35c507b89d5748514cbf77ac1a95e19a770284d2b0f0a9e765dcd8"
+    },
+    {
       "path": "checkpoint_2027_01_01/front/00_READ_FIRST.md",
       "bytes": 4831,
       "sha256": "5627b7a7783d82b97bf39271b34a71f22702a9e12a3269739007ac9379dc3393"
@@ -6336,18 +6497,18 @@
     },
     {
       "path": "docs/RESEARCH_STATUS.md",
-      "bytes": 60945,
-      "sha256": "5e3365c86985f59783520509b26105be402377b74784ebd67a2a0e4b86bda2f3"
+      "bytes": 61465,
+      "sha256": "a401e576187a8086e1857daab2db058d2c21532544fa3af9b70cbb1b670feaec"
     },
     {
       "path": "docs/ROADMAP.md",
-      "bytes": 29135,
-      "sha256": "5d0fb6fbbe50ac0686eb44a7b7db00105429d17e55054ca53c39ad1d413a5084"
+      "bytes": 29708,
+      "sha256": "6e175303d9cabbee12d11d5bf588bea7324b52df83a5727ba4b0979f77219f3a"
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 78752,
-      "sha256": "32fce5557a85a7469dc9a7b7e3f6275bb91b2841b3efb975c753d92b2613e63e"
+      "bytes": 80587,
+      "sha256": "8fab54abe1521b97a9b81eabc0f53eacc08ea9e2472d1767e339141ade61b7d6"
     },
     {
       "path": "docs/ZENODO_OPERATOR_UPDATE.md",
@@ -6371,8 +6532,8 @@
     },
     {
       "path": "verify.py",
-      "bytes": 69023,
-      "sha256": "0fb89fbca8d95250e38846d6dff4fa8785a0b2404271d844bbd0eae4195645c8"
+      "bytes": 70482,
+      "sha256": "2f22e51e703269c30825f2743a75c6007a7eb60a313834b39d5798e28a0484c2"
     }
   ]
 }
