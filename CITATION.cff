@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "Cite the 1 January 2027 research edition archived on Zenodo. The inverse result assumes known geometry and calibrated interior preparations."
+message: "Cite the 1 January 2027 research edition archived on Zenodo. The coupled calculation assumes a calibrated internal launch in linear theory."
 type: software
-title: "Unified Theory of Everything Research Program — Can a Gravitational Wave Reveal Hidden Particle Motion?"
+title: "Unified Theory of Everything Research Program — What Does Repeated Gravitational Feedback Reveal?"
 authors:
   - family-names: Maldonado
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0009-3937-6527"
-version: "TOE-GitHub-2027.01.01-candidate.51"
-doi: "10.5281/zenodo.25856215"
+version: "TOE-GitHub-2027.01.01-candidate.52"
+doi: "10.5281/zenodo.25863468"
 date-released: "2027-01-01"
 url: "https://github.com/maldonado-research/Unified-Theory-of-Everything"
 repository-code: "https://github.com/maldonado-research/Unified-Theory-of-Everything"

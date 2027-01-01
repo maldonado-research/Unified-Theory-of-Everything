@@ -1,0 +1,1336 @@
+{
+  "literature": {
+    "utc": "2027-01-01",
+    "method": "Targeted full-text literature queries. Repeated hits kept in rank order. Selected PDFs fetched from arXiv. Citations refer to the listed version, which may differ in title from the search index. Excludes exploratory web snippets. This screen cannot establish priority.",
+    "searches": [
+      {
+        "query": "Einstein Vlasov linearized nonradial axial perturbation relativistic stellar dynamics collisionless gravitational waves",
+        "limit": 10,
+        "arxiv_hits": [
+          "1904.07841",
+          "2408.01531",
+          "2408.01531",
+          "1301.5900",
+          "1402.0251",
+          "2408.01531",
+          "1106.3888",
+          "math-ph/9810014",
+          "gr-qc/0302025",
+          "1301.5900"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" axial perturbations gravitational wave static star",
+        "limit": 10,
+        "arxiv_hits": [
+          "0909.2411",
+          "2507.21321",
+          "gr-qc/0703001",
+          "1804.09413",
+          "1810.09432",
+          "2203.03081",
+          "1105.1678",
+          "1606.03035",
+          "2507.21321",
+          "gr-qc/9906068"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" nonspherical linear stability axial odd parity perturbations steady states relativistic kinetic",
+        "limit": 10,
+        "arxiv_hits": [
+          "1205.6198",
+          "1205.6198",
+          "1205.6198",
+          "1810.00809",
+          "2305.02098",
+          "2605.25417",
+          "2612.13401",
+          "2202.04555",
+          "2102.11672",
+          "1405.7893"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" linearized solutions stability static steady states 2026",
+        "limit": 10,
+        "arxiv_hits": [
+          "1205.6198",
+          "1205.6198",
+          "2612.29428",
+          "1810.00809",
+          "1205.6198",
+          "1205.6198",
+          "1902.03621",
+          "gr-qc/0601112",
+          "gr-qc/0601112",
+          "gr-qc/0502091"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" numerical simulations particle in cell axisymmetric waves collapse 2026",
+        "limit": 10,
+        "arxiv_hits": [
+          "2611.12831",
+          "2010.15771",
+          "2305.04360",
+          "2305.04360",
+          "2305.04360",
+          "2305.04360",
+          "2010.15771",
+          "2010.15771",
+          "2305.04360",
+          "2310.00776"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" numerical perturbation gravitation tensor waves relativistic star Vlasov",
+        "limit": 10,
+        "arxiv_hits": [
+          "2408.01531",
+          "math-ph/0301031",
+          "0707.3211",
+          "math-ph/0508057",
+          "2408.01531",
+          "math-ph/0304021",
+          "1301.5900",
+          "astro-ph/9607124",
+          "gr-qc/0102031",
+          "gr-qc/0311027"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" gravitational waves non-spherical perturbations energy density Vlasov particles Richardson",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/0204008",
+          "2408.01531",
+          "2409.01939",
+          "gr-qc/9603033",
+          "gr-qc/0204008",
+          "2408.01531",
+          "1408.7116",
+          "2405.01235",
+          "2304.10197",
+          "1301.5900"
+        ]
+      },
+      {
+        "query": "Einstein cluster nonradial perturbations circular orbit axial gravitational waves Regge Wheeler collisionless",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/0009055",
+          "2609.35771",
+          "2603.08795",
+          "gr-qc/0302025",
+          "2303.08183",
+          "2308.14823",
+          "2412.14831",
+          "2608.07678",
+          "2303.08183",
+          "2308.14823"
+        ]
+      },
+      {
+        "query": "collisionless matter axial gravitational wave modes background kinetic theory Einstein Boltzmann tensor perturbation stellar polytrope",
+        "limit": 10,
+        "arxiv_hits": [
+          "1903.01502",
+          "astro-ph/0102005",
+          "2302.06402",
+          "1803.01655",
+          "2106.13244",
+          "2302.06402",
+          "2507.23069",
+          "1807.02598",
+          "astro-ph/9401007",
+          "1302.1887"
+        ]
+      },
+      {
+        "query": "numerical axial spacetime perturbations stars evolution characteristic axial wave odd parity star numerical relativity neutron star metric dynamical matter coupling",
+        "limit": 10,
+        "arxiv_hits": [
+          "2605.06418",
+          "gr-qc/0010041",
+          "2110.14480",
+          "1105.1678",
+          "gr-qc/0506060",
+          "2605.10467",
+          "gr-qc/0506060",
+          "gr-qc/0302034",
+          "0706.2286",
+          "astro-ph/0609265"
+        ]
+      },
+      {
+        "query": "axial gravitational waves nonradial perturbations stellar relativistic star matter anisotropic pressure time domain wave quasinormal modes 2026",
+        "limit": 10,
+        "arxiv_hits": [
+          "2609.07878",
+          "2609.07878",
+          "2206.09407",
+          "2605.06418",
+          "2610.16282",
+          "2509.12438",
+          "gr-qc/9503012",
+          "2211.01766",
+          "2405.04653",
+          "2312.02061"
+        ]
+      },
+      {
+        "query": "numerical Einstein-Vlasov semi-Lagrangian phase space convergence factors spherically symmetric central redshift steady states Rein",
+        "limit": 10,
+        "arxiv_hits": [
+          "1810.00809",
+          "gr-qc/0601112",
+          "2202.01835",
+          "1407.4649",
+          "gr-qc/0601112",
+          "math/0209336",
+          "2204.10620",
+          "2305.02098",
+          "1407.4649",
+          "gr-qc/0601112"
+        ]
+      },
+      {
+        "query": "Einstein Vlasov Fermi coordinates full Boltzmann equations linearized FLRW tensor waves integral equations gravitational waves",
+        "limit": 10,
+        "arxiv_hits": [
+          "2403.05421",
+          "2306.17774",
+          "2509.24041",
+          "2509.24041",
+          "2608.19755",
+          "2509.13080",
+          "2503.01975",
+          "2608.19755",
+          "1909.13688",
+          "2108.09567"
+        ]
+      },
+      {
+        "query": "linearized Einstein Vlasov transport Vlasov Boltzmann massive particles free streaming tensor perturbations gravitational waves damping mass",
+        "limit": 10,
+        "arxiv_hits": [
+          "1307.7571",
+          "1307.7571",
+          "2111.11342",
+          "1307.7571",
+          "1307.7571",
+          "1307.7571",
+          "1307.7571",
+          "2408.01531",
+          "astro-ph/0604176",
+          "0711.0470"
+        ]
+      },
+      {
+        "query": "gravitational perturbations of dark matter halo axial perturbations anisotropic pressure collisionless 2026 matter currents",
+        "limit": 10,
+        "arxiv_hits": [
+          "2608.07678",
+          "2608.07678",
+          "2511.07858",
+          "2610.39548",
+          "2608.07678",
+          "2612.10179",
+          "2511.03066",
+          "2611.33295",
+          "2606.11380",
+          "2612.04500"
+        ]
+      },
+      {
+        "query": "Gerlach Sengupta evolution axial perturbations collapse odd parity numerical fluid equations master wave equation gravitational radiation characteristic",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/9710066",
+          "gr-qc/0305058",
+          "gr-qc/9906068",
+          "2411.16841",
+          "gr-qc/9809059",
+          "gr-qc/0012056",
+          "gr-qc/9710066",
+          "1009.5605",
+          "0904.1465",
+          "gr-qc/0702091"
+        ]
+      },
+      {
+        "query": "geodesic matter kinetic gravitational wave pulse anisotropic stress transport collisionless integral equation \"Vlasov\" dispersion relation",
+        "limit": 10,
+        "arxiv_hits": [
+          "2507.23069",
+          "astro-ph/9702139",
+          "2306.11744",
+          "math-ph/0309030",
+          "math-ph/0507030",
+          "2610.04284",
+          "gr-qc/0102031",
+          "1307.0392",
+          "2408.01531",
+          "2610.04284"
+        ]
+      },
+      {
+        "query": "Einstein-Vlasov axisymmetric gravitational radiation waveform numerical stationary galaxy perturbations binary gravitational wave Shapiro Teukolsky",
+        "limit": 10,
+        "arxiv_hits": [
+          "math-ph/0301031",
+          "2310.00776",
+          "1901.04498",
+          "1901.04498",
+          "1603.05404",
+          "1901.04498",
+          "gr-qc/0202055",
+          "gr-qc/9405060",
+          "1603.05404",
+          "gr-qc/9405060"
+        ]
+      },
+      {
+        "query": "axial modes of spherical stars collisionless particles cluster polytropic distribution perturbations Vlasov nonradial wave response",
+        "limit": 10,
+        "arxiv_hits": [
+          "1305.2198",
+          "1305.2198",
+          "gr-qc/0702099",
+          "1305.2198",
+          "0706.2105",
+          "astro-ph/0310851",
+          "gr-qc/0302034",
+          "1411.4928",
+          "gr-qc/0302025",
+          "2606.11380"
+        ]
+      },
+      {
+        "query": "radial nonradial perturbations spherical gravitational radiation Vlasov collisonless polytropic star Newtonian normal modes stellar systems linear response",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/9909058",
+          "1501.02970",
+          "gr-qc/0302025",
+          "2404.11866",
+          "gr-qc/0302025",
+          "gr-qc/0302025",
+          "1201.2275",
+          "2404.11866",
+          "gr-qc/9812019",
+          "1103.4981"
+        ]
+      },
+      {
+        "query": "Einstein-Vlasov metric wave evolution dynamic curvature viscous shear wave perturbation axial tensor two moment numerical solution axial non-radial stellar perturbations relativistic kinetic equations",
+        "limit": 10,
+        "arxiv_hits": [
+          "2411.16841",
+          "2411.16861",
+          "2411.16841",
+          "2411.16841",
+          "astro-ph/0504062",
+          "2605.06418",
+          "gr-qc/0109065",
+          "gr-qc/0212105",
+          "gr-qc/0703001",
+          "gr-qc/0111066"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" linear perturbations mode oscillations non radial gravitational wave equilibrium galaxies non-spherical stability Newtonian kinetic star",
+        "limit": 10,
+        "arxiv_hits": [
+          "2402.15543",
+          "1202.5809",
+          "1612.03050",
+          "0706.2286",
+          "gr-qc/0302034",
+          "cond-mat/0504718",
+          "2006.09749",
+          "1205.2001",
+          "1908.10316",
+          "1606.03035"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" collisionless perturbations axial ringdown Einstein-cluster stellar dynamical matter Boltzmann",
+        "limit": 10,
+        "arxiv_hits": [
+          "2608.07678",
+          "2608.07678",
+          "2412.14831",
+          "2606.11380",
+          "2511.14841",
+          "2612.10179",
+          "astro-ph/9804057",
+          "2611.12831",
+          "2608.07678",
+          "1409.5176"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" Einstein Boltzmann mass shell perturbations black hole spike massive collisionless geodesics halo quasinormal gravitational response",
+        "limit": 10,
+        "arxiv_hits": [
+          "2505.09715",
+          "2511.12570",
+          "2611.08145",
+          "2608.07678",
+          "2511.12570",
+          "2608.07678",
+          "2608.07678",
+          "2106.09235",
+          "1901.04498",
+          "2511.12570"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" numerical evolutions time gravitational waves relativistic star 2026",
+        "limit": 10,
+        "arxiv_hits": [
+          "2612.20737",
+          "gr-qc/0107076",
+          "gr-qc/0503016",
+          "gr-qc/9605027",
+          "2310.00776",
+          "0708.2720",
+          "2504.10228",
+          "gr-qc/0110047",
+          "2609.22080",
+          "astro-ph/0510653"
+        ]
+      },
+      {
+        "query": "\"Einstein-Vlasov\" \"gravitational waves\" integral wave operator Einstein-Vlasov time-domain tensor susceptibility linearized",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/0102031",
+          "1110.0408",
+          "gr-qc/0102031",
+          "2507.23069",
+          "2408.01531",
+          "0911.2190",
+          "1301.5900",
+          "2408.01531",
+          "2507.23069",
+          "2204.09095"
+        ]
+      },
+      {
+        "query": "stellar dynamical system star cluster perturbation general relativity distribution function gravitational wave kinetic Einstein Vlasov axial relativistic spherical",
+        "limit": 10,
+        "arxiv_hits": [
+          "0706.2286",
+          "1908.10316",
+          "2611.12831",
+          "1908.10316",
+          "1908.10806",
+          "2310.00776",
+          "astro-ph/0211057",
+          "astro-ph/0304202",
+          "gr-qc/0703001",
+          "2310.08253"
+        ]
+      },
+      {
+        "query": "\"wave\" \"Einstein-Vlasov\" kinetic theory coupled linear perturbations to static spherical self-gravitating solutions non-radial",
+        "limit": 10,
+        "arxiv_hits": [
+          "gr-qc/0505133",
+          "1612.09304",
+          "gr-qc/0001008",
+          "gr-qc/0505133",
+          "1708.07191",
+          "1708.07191",
+          "1106.1367",
+          "1205.6112",
+          "gr-qc/0210101",
+          "2412.01544"
+        ]
+      },
+      {
+        "query": "\"dark matter\" axial quasinormal modes matter perturbation coupled kinetic Einstein-Vlasov halo velocity distribution evolution collisionless polar",
+        "limit": 10,
+        "arxiv_hits": [
+          "2611.33295",
+          "2612.10179",
+          "2611.33295",
+          "2612.04500",
+          "2612.10179",
+          "2608.07678",
+          "2612.10179",
+          "2608.07678",
+          "2612.04500",
+          "2608.07678"
+        ]
+      },
+      {
+        "query": "fully kinetic nonradial gravitational perturbations stellar systems Einstein-Vlasov particle moment flow Boltzmann solver 2026",
+        "limit": 10,
+        "arxiv_hits": [
+          "2511.08814",
+          "astro-ph/0311049",
+          "2005.10871",
+          "2610.04284",
+          "2607.10085",
+          "1908.03488",
+          "astro-ph/0402488",
+          "gr-qc/0206069",
+          "1206.6152",
+          "1702.00367"
+        ]
+      },
+      {
+        "query": "linearised Einstein Vlasov system stationary states collisionless damping radial oscillating solutions numerical simulations polytropes Einstein Vlasov kinetic",
+        "limit": 10,
+        "arxiv_hits": [
+          "2405.01235",
+          "2405.01235",
+          "2405.01235",
+          "2405.01235",
+          "2405.01235",
+          "2405.01235",
+          "2405.01235",
+          "2405.01235",
+          "2405.01235",
+          "2405.01235"
+        ]
+      }
+    ],
+    "pdfs": [
+      {
+        "version": "gr-qc/0111066v2",
+        "title_in_search": "Axial perturbations of general spherically symmetric spacetimes",
+        "downloaded": "https://arxiv.org/pdf/gr-qc/0111066",
+        "bytes": 195403,
+        "sha256": "2b07b92a1e71d5bd3c3cf8e3bbbd9faa41594f418d02a63a867558facd464d54",
+        "cited_sections": null
+      },
+      {
+        "version": "math/0209336v1",
+        "title_in_search": "Convergence of a particle-in-cell scheme for the spherically symmetric Vlasov-Einstein system",
+        "downloaded": "https://arxiv.org/pdf/math/0209336",
+        "bytes": 323636,
+        "sha256": "a1a0325ca6091092c10e4df1ad29d664870438aa79ff2159e91e8c91973f16c5",
+        "cited_sections": "Theorem 2.2"
+      },
+      {
+        "version": "gr-qc/0305058v2",
+        "title_in_search": "Computing gravitational waves from slightly nonspherical stellar collapse to a black hole: Odd-parity perturbation",
+        "downloaded": "https://arxiv.org/pdf/gr-qc/0305058",
+        "bytes": 984154,
+        "sha256": "99cfa6d9aec711f42ef0234e4c1900cf5964ad01ccadba47c4c6c099fc6534be",
+        "cited_sections": "Sections III–IV, stellar matching and numerical scheme"
+      },
+      {
+        "version": "gr-qc/0703001v1",
+        "title_in_search": "Elastic stars in general relativity: IV. Axial perturbations",
+        "downloaded": "https://arxiv.org/pdf/gr-qc/0703001",
+        "bytes": 207041,
+        "sha256": "e9a3b607abba624b4fad1de8fe44be8c5f443cc803214490e0e238b1a97cbc35",
+        "cited_sections": "Abstract"
+      },
+      {
+        "version": "1205.6198v1",
+        "title_in_search": "Stability for the spherically symmetric Einstein-Vlasov system—a coercivity estimate",
+        "downloaded": "https://arxiv.org/pdf/1205.6198",
+        "bytes": 302021,
+        "sha256": "37ba75378eed78244af5c1f79a2c8e5bf4b695e07b98e86e6cde76e2e4769cc0",
+        "cited_sections": null
+      },
+      {
+        "version": "1206.6152v1",
+        "title_in_search": "Direct Integration of the Collisionless Boltzmann Equation in Six-dimensional Phase Space: Self-gravitating Systems",
+        "downloaded": "https://arxiv.org/pdf/1206.6152",
+        "bytes": 1072926,
+        "sha256": "78c08d15ef097fd0e9787d5f74f23398cddb3d6eacb6bd4734d1484eb868959e",
+        "cited_sections": null
+      },
+      {
+        "version": "1708.07191v1",
+        "title_in_search": "The Einstein-Vlasov system in spherical symmetry II: spherical perturbations of static solutions",
+        "downloaded": "https://arxiv.org/pdf/1708.07191",
+        "bytes": 746401,
+        "sha256": "dd67c183153ababaa7e5c40d4f92c35782f01e3f870b5eab6e26bda4300db42a",
+        "cited_sections": "Abstract"
+      },
+      {
+        "version": "1901.04498v2",
+        "title_in_search": "Cosmic Censorship Upheld in Spheroidal Collapse of Collisionless Matter",
+        "downloaded": "https://arxiv.org/pdf/1901.04498",
+        "bytes": 632654,
+        "sha256": "dc0978a46c7e531e6a69892dce919a7ab6f78fab7f3d944e866cf2ff8d171c8f",
+        "cited_sections": null
+      },
+      {
+        "version": "2010.15771v2",
+        "title_in_search": "Dynamics of gravitational collapse in the axisymmetric Einstein-Vlasov system",
+        "downloaded": "https://arxiv.org/pdf/2010.15771",
+        "bytes": 1094299,
+        "sha256": "7c413bdc6d1e077d8335467a6f6e12240f241cda67c501aaf4c29c624428b4c5",
+        "cited_sections": "Section 3.4, Eq. (77)"
+      },
+      {
+        "version": "2106.09235v2",
+        "title_in_search": "An introduction to the relativistic kinetic theory on curved spacetimes",
+        "downloaded": "https://arxiv.org/pdf/2106.09235",
+        "bytes": 1369729,
+        "sha256": "b188edc6bc36b43db34d3c0b8cd8af719171d8e11956ce44118584b7d461ff63",
+        "cited_sections": null
+      },
+      {
+        "version": "2204.09095v1",
+        "title_in_search": "Gravitational wave modes in matter",
+        "downloaded": "https://arxiv.org/pdf/2204.09095",
+        "bytes": 331057,
+        "sha256": "394cdaa646d8cd9b5160ee241726de2eade54fa3a840c56650db1c22899f409c",
+        "cited_sections": "Eq. (72)"
+      },
+      {
+        "version": "2204.10620v1",
+        "title_in_search": "A Birman-Schwinger Principle in General Relativity: Linearly Stable Shells of Collisionless Matter Surrounding a Black Hole",
+        "downloaded": "https://arxiv.org/pdf/2204.10620",
+        "bytes": 745990,
+        "sha256": "8e4e82c9e740ede38c0a0cc060c1418575bd0c0726ade0b37164365c6ed2a543",
+        "cited_sections": null
+      },
+      {
+        "version": "2305.02098v1",
+        "title_in_search": "Stability and instability results for equilibria of a (relativistic) self-gravitating collisionless gas -- A review",
+        "downloaded": "https://arxiv.org/pdf/2305.02098",
+        "bytes": 645980,
+        "sha256": "150f5456453b3524f1c1d3491ce2dd5d87b3626d71acac4778c0d00793508aeb",
+        "cited_sections": null
+      },
+      {
+        "version": "2305.04360v1",
+        "title_in_search": "On the Hoop conjecture and the weak cosmic censorship conjecture for the axisymmetric Einstein-Vlasov system",
+        "downloaded": "https://arxiv.org/pdf/2305.04360",
+        "bytes": 1003477,
+        "sha256": "ecc236d36d1b224cd5329d2e00fe58a5bd8d4d9030ad30232715fa8607c14385",
+        "cited_sections": null
+      },
+      {
+        "version": "2505.09715v2",
+        "title_in_search": "A fully relativistic treatment of EMRIs in collisionless environments",
+        "downloaded": "https://arxiv.org/pdf/2505.09715",
+        "bytes": 1009321,
+        "sha256": "d4b63af145f1d470c154021b4244597153d270c207fbc467b2a3b5404edf5e59",
+        "cited_sections": null
+      },
+      {
+        "version": "2511.12570v2",
+        "title_in_search": "Black hole spacetimes with dark matter spikes: Energy-momentum tensor and backreaction effects",
+        "downloaded": "https://arxiv.org/pdf/2511.12570",
+        "bytes": 552562,
+        "sha256": "67ed019c2d92c3c93e2c7af5d11504d618ab278bfa3c90a6f7acc8386ebdba70",
+        "cited_sections": null
+      },
+      {
+        "version": "2605.06418v2",
+        "title_in_search": "On the non-radial oscillations of realistic anisotropic neutron stars: Axial modes",
+        "downloaded": "https://arxiv.org/pdf/2605.06418",
+        "bytes": 1044287,
+        "sha256": "c0a10da99f784ed0e6bfccbd536a0aaf25df1aba42cbc784d3af740de9807314",
+        "cited_sections": "Section V and Appendix B"
+      },
+      {
+        "version": "2608.07678v2",
+        "title_in_search": "The Ringdown and the Tide: Fingerprints of Dark Matter Halo Profiles",
+        "downloaded": "https://arxiv.org/pdf/2608.07678",
+        "bytes": 10757575,
+        "sha256": "2d4f8c771b5efcf38dfdd4261df4f1839f34b944e56ad49c199b7a53c3eddada",
+        "cited_sections": "Introduction and section V"
+      },
+      {
+        "version": "2608.19755v1",
+        "title_in_search": "Finite-Momentum Kinetic Corrections to Viscous Tensor Perturbations in an Expanding Universe",
+        "downloaded": "https://arxiv.org/pdf/2608.19755",
+        "bytes": 382482,
+        "sha256": "35eb4e2b9f46223634df0b00a7f748ef78e5b2bf19e5a4be67646081733678c7",
+        "cited_sections": null
+      },
+      {
+        "version": "2610.39548v1",
+        "title_in_search": "Quasinormal Modes of Slowly Rotating Black Holes in Hernquist Halos: Redshift and Angular Momentum",
+        "downloaded": "https://arxiv.org/pdf/2610.39548",
+        "bytes": 498482,
+        "sha256": "c7ffd85d3891ed8b0987488970f74e382c90d68fb35025e977db166563887b5f",
+        "cited_sections": null
+      },
+      {
+        "version": "2611.08145v1",
+        "title_in_search": "A Smoothly Truncated Dark Matter Spike around a Black Hole in an Einstein-Cluster Model",
+        "downloaded": "https://arxiv.org/pdf/2611.08145",
+        "bytes": 650150,
+        "sha256": "a5e1fd54cec6c81e6e5d8fa2ce145c299a2fc66ad61c5988ba0199cc3f3db1c2",
+        "cited_sections": null
+      },
+      {
+        "version": "2611.12831v1",
+        "title_in_search": "Numerical-Relativity Particle-in-Cell Simulations: Self-Gravitating Collisionless Matter in Dynamical Spacetimes",
+        "downloaded": "https://arxiv.org/pdf/2611.12831",
+        "bytes": 14240143,
+        "sha256": "068e14b0915d268596d327a61e8729592ac3f26bf1b14f4b0703ceb1962a499c",
+        "cited_sections": "Abstract, Appendix A and Fig. 20"
+      },
+      {
+        "version": "2612.04500v1",
+        "title_in_search": "Gravitational ringdown of slowly rotating black holes in matter halos: Fluid response, redshift and parity splitting",
+        "downloaded": "https://arxiv.org/pdf/2612.04500",
+        "bytes": 559630,
+        "sha256": "c5346bf24ef29b5600c34ebec0c65009d066007677c5d63726bc049ff1e3c052",
+        "cited_sections": "Abstract and fluid model on page 1"
+      },
+      {
+        "version": "2612.20737v2",
+        "title_in_search": "Trapping from rest for relativistic fermionic King data - a comparison of Einstein-Vlasov and Einstein-Euler collapse",
+        "downloaded": "https://arxiv.org/pdf/2612.20737",
+        "bytes": 583438,
+        "sha256": "0116e401ac568b54f0c6ed538a2a3aeed47a7918f149912840d332c22dcbc636",
+        "cited_sections": "Theorems 1 and 4, Eqs. (2), (4)"
+      },
+      {
+        "version": "2612.29428v1",
+        "title_in_search": "Static solutions to the Einstein-Vlasov system as minimisers to the particle number-Casimir functional",
+        "downloaded": "https://arxiv.org/pdf/2612.29428",
+        "bytes": 374507,
+        "sha256": "71f32aa058e5c7fddcdb489fd70f3b0c86b5d8af4212ff3370d4ef4d9398cd76",
+        "cited_sections": "Abstract"
+      },
+      {
+        "version": "astro-ph/9607124v1",
+        "title_in_search": "Modeling Collisionless Matter in General Relativity: A New Numerical Technique",
+        "downloaded": "https://arxiv.org/pdf/astro-ph/9607124",
+        "bytes": 143634,
+        "sha256": "3806bc18a461989f91674506ea18bffacc0b93c1985fc0f4ab584a30840b0587",
+        "cited_sections": null
+      }
+    ]
+  },
+  "portfolio": {
+    "scope": "Public Zenodo metadata, selected GitHub texts and page hashes. Version IDs, concept IDs, titles and creator lists agreed across the two creator-name searches. Name-only matches remain unconfirmed. No full-archive or independent peer review.",
+    "zenodo": {
+      "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=20&sort=mostrecent",
+      "start_utc": "2027-01-01T09:44:18Z",
+      "page_lengths": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        4
+      ],
+      "versions": 264,
+      "end_utc": "2027-01-01T09:44:49Z",
+      "cross_check": {
+        "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&allversions=true&page=1&size=25&sort=mostrecent",
+        "start_utc": "2027-01-01T09:44:18Z",
+        "page_lengths": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          14
+        ],
+        "versions": 264,
+        "end_utc": "2027-01-01T09:44:52Z"
+      },
+      "orcid_search": {
+        "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0009-3937-6527%22&allversions=true&page=1&size=25&sort=mostrecent",
+        "start_utc": "2027-01-01T09:44:18Z",
+        "page_lengths": [
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          4
+        ],
+        "versions": 254,
+        "end_utc": "2027-01-01T09:44:47Z",
+        "extra": [],
+        "missing": []
+      },
+      "orcid": "0009-0009-3937-6527",
+      "concepts": 9,
+      "name_only_matches": [
+        17872788,
+        17925419,
+        17934374,
+        17968738,
+        18048513,
+        18050020,
+        18050129,
+        18089007,
+        18103077,
+        18157426
+      ],
+      "orcid_match_count": 254,
+      "concept_inventory": [
+        {
+          "concept": 17088132,
+          "latest_version": 25862805,
+          "title": "HDblast — Can the shell keep its heat? Returning radiation and thermal response in five-dimensional cosmology",
+          "versions": [
+            17968738,
+            18048513,
+            18089007,
+            18157426,
+            18158842,
+            18236838,
+            18341882,
+            18406745,
+            18807647,
+            19499967,
+            19747409,
+            20313949,
+            21367209,
+            21998599,
+            22285737,
+            22287013,
+            22347452,
+            23114217,
+            23225288,
+            23228395,
+            23244754,
+            23294979,
+            23335485,
+            24351089,
+            24351909,
+            24352252,
+            24352632,
+            24353248,
+            24353557,
+            24354293,
+            24354840,
+            24355584,
+            24355836,
+            24356257,
+            24356734,
+            24356875,
+            24357251,
+            24357388,
+            24358059,
+            24360096,
+            24361277,
+            24374531,
+            24375564,
+            24376497,
+            24377289,
+            24378057,
+            24378925,
+            24379598,
+            24380589,
+            24381850,
+            24382645,
+            24383815,
+            24385102,
+            24386416,
+            24387565,
+            24405438,
+            24406309,
+            24407401,
+            24407984,
+            24408924,
+            24409605,
+            24415138,
+            24423944,
+            24424913,
+            24426913,
+            24427724,
+            24429546,
+            24639135,
+            24738907,
+            24740500,
+            24754450,
+            24758091,
+            24761091,
+            24761858,
+            24762630,
+            24770231,
+            24787742,
+            24797763,
+            24816790,
+            24830916,
+            24840988,
+            24842019,
+            24844189,
+            24845501,
+            25040388,
+            25061640,
+            25109597,
+            25110042,
+            25110959,
+            25112620,
+            25113503,
+            25114652,
+            25128437,
+            25130128,
+            25132061,
+            25134675,
+            25135595,
+            25136221,
+            25137494,
+            25138060,
+            25140746,
+            25141685,
+            25142899,
+            25144818,
+            25149814,
+            25150904,
+            25160852,
+            25163479,
+            25165890,
+            25175926,
+            25177468,
+            25180533,
+            25199545,
+            25215372,
+            25216780,
+            25218502,
+            25219223,
+            25221041,
+            25222231,
+            25224331,
+            25226079,
+            25228049,
+            25229469,
+            25231629,
+            25236515,
+            25238973,
+            25241420,
+            25243579,
+            25245465,
+            25247511,
+            25249393,
+            25251113,
+            25253009,
+            25254481,
+            25256720,
+            25394712,
+            25395571,
+            25398462,
+            25400717,
+            25400986,
+            25401369,
+            25402287,
+            25402478,
+            25402702,
+            25403113,
+            25404906,
+            25432694,
+            25650181,
+            25655335,
+            25665583,
+            25669040,
+            25672097,
+            25672924,
+            25673522,
+            25677330,
+            25678349,
+            25695401,
+            25701792,
+            25702407,
+            25703720,
+            25704667,
+            25708137,
+            25730225,
+            25734140,
+            25734857,
+            25735529,
+            25736894,
+            25739064,
+            25742163,
+            25743776,
+            25775931,
+            25776799,
+            25777858,
+            25778796,
+            25780700,
+            25783906,
+            25785318,
+            25856282,
+            25857764,
+            25858975,
+            25860776,
+            25862805
+          ]
+        },
+        {
+          "concept": 17335714,
+          "latest_version": 22398093,
+          "title": "Theory of Mutation by Natural Dominance (TMD) — v2.6.5: portable campaign execution and stricter result acceptance",
+          "versions": [
+            17934374,
+            18133653,
+            18166188,
+            18501085,
+            20186340,
+            22398093
+          ]
+        },
+        {
+          "concept": 17726159,
+          "latest_version": 20218030,
+          "title": "Einstein Audit for Faster-Than-Light Hidden Sectors (FTL-only): A2 Strict Protocol Freeze and Provider-Return Gate",
+          "versions": [
+            18499411,
+            20218030
+          ]
+        },
+        {
+          "concept": 17872787,
+          "latest_version": 25856215,
+          "title": "Unified Theory of Everything Research Program — Can a Gravitational Wave Reveal Hidden Particle Motion?",
+          "versions": [
+            17872788,
+            17925419,
+            18050020,
+            18165756,
+            18509529,
+            20241403,
+            22319172,
+            25113144,
+            25113578,
+            25114856,
+            25115404,
+            25128071,
+            25135184,
+            25135889,
+            25163715,
+            25165992,
+            25215354,
+            25216000,
+            25216929,
+            25217345,
+            25221373,
+            25226729,
+            25244238,
+            25248996,
+            25395417,
+            25396995,
+            25399685,
+            25400740,
+            25401842,
+            25695030,
+            25701682,
+            25775545,
+            25776343,
+            25856215
+          ]
+        },
+        {
+          "concept": 18050128,
+          "latest_version": 22400638,
+          "title": "Quantized Horizon Response (HRF): Composite-Alternative Separation and Fixed-Conditioning GW250114 Replay - v5.3",
+          "versions": [
+            18050129,
+            18103077,
+            18166094,
+            18806067,
+            20192925,
+            22400638
+          ]
+        },
+        {
+          "concept": 18135951,
+          "latest_version": 22399940,
+          "title": "DMDE Triplepoint + CosmoGate: Five-Channel Weak-Rate Closure and Frozen-Pair Differential-Response Design (v0.9.20)",
+          "versions": [
+            18135952,
+            18165708,
+            18613652,
+            20187862,
+            22399940
+          ]
+        },
+        {
+          "concept": 18193771,
+          "latest_version": 22400470,
+          "title": "AntiMatter: Wilson-Line and Cosmology Audit - Efficiency-Dependent Energy Bounds and Reproducibility (v1.23.1)",
+          "versions": [
+            18193772,
+            18489895,
+            20186901,
+            22400470
+          ]
+        },
+        {
+          "concept": 22922927,
+          "latest_version": 23111008,
+          "title": "HDBLAST: Scalar Junction Consistency and a Corrected Static de Sitter Branch",
+          "versions": [
+            22922928,
+            23111008
+          ]
+        },
+        {
+          "concept": 23068055,
+          "latest_version": 25221538,
+          "title": "Mutation by Natural Dominance — Does picking the winner more often mean smaller losses?",
+          "versions": [
+            23068056,
+            23075312,
+            23113326,
+            23219776,
+            23970140,
+            24356344,
+            24356808,
+            24377555,
+            24377898,
+            24378187,
+            24379400,
+            24382132,
+            24409045,
+            24427132,
+            24427842,
+            24429958,
+            25115096,
+            25135424,
+            25135974,
+            25163958,
+            25215980,
+            25217994,
+            25221538
+          ]
+        }
+      ],
+      "added": [
+        {
+          "url": "https://doi.org/10.5281/zenodo.25862805",
+          "version": 25862805,
+          "title": "HDblast — Can the shell keep its heat? Returning radiation and thermal response in five-dimensional cosmology"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25860776",
+          "version": 25860776,
+          "title": "HDblast — What does a quieter start cost? Quantum fluctuations and heat loss from an expanding shell"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25858975",
+          "version": 25858975,
+          "title": "HDblast — Can a wall absorb a pulse that pushes it?"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25857764",
+          "version": 25857764,
+          "title": "HDblast — Can a pulse start a radiation era?"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25856282",
+          "version": 25856282,
+          "title": "HDblast — Do the two particles come back together?"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.25856215",
+          "version": 25856215,
+          "title": "Unified Theory of Everything Research Program — Can a Gravitational Wave Reveal Hidden Particle Motion?"
+        }
+      ],
+      "removed": [],
+      "latest_search": {
+        "first_page": "https://zenodo.org/api/records?q=metadata.creators.person_or_org.name%3A%22Maldonado%2C+Ricardo%22&page=1&size=20&sort=mostrecent",
+        "utc": "2027-01-01T09:44:48Z",
+        "concepts": 9,
+        "versions": [
+          25862805,
+          25856215,
+          25221538,
+          23111008,
+          22398093,
+          22400470,
+          22399940,
+          22400638,
+          20218030
+        ]
+      }
+    },
+    "websites": {
+      "HDblast": {
+        "url": "https://maldonado-research.github.io/HDblast/",
+        "sha256": "35a98bfc53a2d62022dcbaff665f43412147480d0a1dd39b43151889026fab26",
+        "utc": "2027-01-01T09:44:48Z"
+      },
+      "arrival": {
+        "url": "https://maldonado-research.github.io/HDblast/arrival/",
+        "sha256": "a9a4bcf3e7ebc93c9522d3094602404704138a3d7e3af88e7cdf6bf28d3d7b70",
+        "utc": "2027-01-01T09:44:49Z"
+      },
+      "pairs": {
+        "url": "https://maldonado-research.github.io/HDblast/pairs/",
+        "sha256": "69c3ec0a7e35f40baa96e181044edd2bf2a5563f40f415ff1a33243a70823ccf",
+        "utc": "2027-01-01T09:44:50Z"
+      },
+      "Unified Theory": {
+        "url": "https://maldonado-research.github.io/projects/unified-theory-of-everything/",
+        "sha256": "c0753f3c20604ae456c93e8dd27ac5091f85f3cf6c95efa3d9a8dbde4c9cf505",
+        "utc": "2027-01-01T09:44:50Z"
+      }
+    },
+    "comparison_reference": "../../checkpoint_2027_01_01/front/CONTEXT.json",
+    "github": {
+      "AntiMatter": {
+        "base": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+        "head": "69c01f5e3fb6567933383cbaca8b1760371c34d8",
+        "new_commits": 0,
+        "utc": "2027-01-01 09:44:36 UTC",
+        "selected_files": [
+          {
+            "path": "README.md",
+            "sha": "3354272d6ed0fbcdaa0a6cf2c68d0d312b2aaaa5"
+          }
+        ]
+      },
+      "faster-than-light": {
+        "base": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+        "head": "65c0e6b0ac60f20e43e3992584d73d27d77b13c3",
+        "new_commits": 0,
+        "utc": "2027-01-01 09:44:36 UTC",
+        "selected_files": [
+          {
+            "path": "README.md",
+            "sha": "120646fae5ef915fa135e2aa8926795bd4ecae90"
+          }
+        ]
+      },
+      "black-holes-hrf": {
+        "base": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+        "head": "5c10debdc1c18c67eb70d5489cccaa7fec16b810",
+        "new_commits": 0,
+        "utc": "2027-01-01 09:44:36 UTC",
+        "selected_files": [
+          {
+            "path": "README.md",
+            "sha": "486ad1dee022b8f3739a387e7557937cf2ffe3b8"
+          }
+        ]
+      },
+      "dmde-research": {
+        "base": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+        "head": "34c6347fab1018f9e4bd707c5270270bbabe5ba6",
+        "new_commits": 0,
+        "utc": "2027-01-01 09:44:36 UTC",
+        "selected_files": [
+          {
+            "path": "README.md",
+            "sha": "cee2209bd0de762ffcf5d0598455c9c9ff8b0aef"
+          }
+        ]
+      },
+      "Millennium-Prize-Problems": {
+        "base": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+        "head": "ef7de905cfd5d50114601c6a39d0af5fc0f6029a",
+        "new_commits": 0,
+        "utc": "2027-01-01 09:44:36 UTC",
+        "selected_files": [
+          {
+            "path": "README.md",
+            "sha": "e1a4cfbc7f6d697e215feba76782725812c6fd34"
+          }
+        ]
+      },
+      "Unified-Theory-of-Everything": {
+        "base": "8f8930c57be659fd0b051ccdad4973556725b407",
+        "head": "76a929ed7db539d0e3c03c070d0b3d9024a161c2",
+        "new_commits": 2,
+        "utc": "2027-01-01 09:44:37 UTC"
+      },
+      "HDblast": {
+        "base": "f2413d8db0edf69293e858c665d1fddb9c0556a3",
+        "head": "100239a6a3e8be2f419306d6098339b234df9147",
+        "new_commits": 14,
+        "utc": "2027-01-01 09:44:37 UTC",
+        "selected_files": [
+          {
+            "path": "research/HDBLAST_COUPLING_20270101/README.md",
+            "sha": "e63abd7bfc05dce8bc1d48f53d89375a65a03d15"
+          },
+          {
+            "path": "research/HDBLAST_COUPLING_20270101/reciprocity.md",
+            "sha": "7f097fcbeda8ecfc4d6e4fec14e52f1aadd41985"
+          },
+          {
+            "path": "research/HDBLAST_COUPLING_20270101/response.md",
+            "sha": "7e079dba9af8cb7fe0c19676e10408893f8567ed"
+          },
+          {
+            "path": "research/HDBLAST_COUPLING_20270101/schedule.md",
+            "sha": "bb25de832de1ea21804d7e374a4cacaa2efa6d95"
+          },
+          {
+            "path": "research/HDBLAST_IGNITION_20270101/README.md",
+            "sha": "86f8aa3917f6e542b6cbe0b42d501c0a7c4a8cd4"
+          },
+          {
+            "path": "research/HDBLAST_PAIR_DECAY_20270101/README.md",
+            "sha": "0053402803e65537a8baad2bf8135921e8ef6695"
+          },
+          {
+            "path": "research/HDBLAST_PULSE_SOURCE_20270101/README.md",
+            "sha": "f59904f635b2cefbc6c26177fb7096c2d8dfc7bf"
+          },
+          {
+            "path": "research/HDBLAST_RESERVOIR_20270101/README.md",
+            "sha": "e845019e9447491ee681a28f9961c78cd30f9ee6"
+          },
+          {
+            "path": "research/HDBLAST_RESERVOIR_20270101/feedback.md",
+            "sha": "7f86394b7949f804383ae71a0ee3b905e774b461"
+          },
+          {
+            "path": "research/HDBLAST_RESERVOIR_20270101/return.md",
+            "sha": "09daae386c54bc4a302b08f04a676d97a9771bb6"
+          },
+          {
+            "path": "research/HDBLAST_RETURNS_20270101/README.md",
+            "sha": "90135e2ce9bdf48ec6f05dea79ed88d3b1dc487f"
+          },
+          {
+            "path": "research/HDBLAST_RETURNS_20270101/focusing.md",
+            "sha": "5da2637149aec432974da9199f80a243496d9bfa"
+          },
+          {
+            "path": "research/HDBLAST_RETURNS_20270101/optics.md",
+            "sha": "42170c9c585a8e8690d39e544dead61d75f8647e"
+          },
+          {
+            "path": "research/HDBLAST_RETURNS_20270101/retention.md",
+            "sha": "56fbde977756ca7ffe3987d30b1324ac2785ec7a"
+          },
+          {
+            "path": "research/HDBLAST_RETURNS_20270101/visits.md",
+            "sha": "b0f0cf41c9f70a5f4db52cd1215c60913ed9c612"
+          },
+          {
+            "path": "research/HDBLAST_STATE_TEST_20270101/README.md",
+            "sha": "30f098479a66e8ad69668b7ddd79be2807287a76"
+          }
+        ]
+      }
+    },
+    "github_branch": "main"
+  }
+}

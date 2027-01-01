@@ -1,5 +1,11 @@
 # Change log
 
+## TOE-GitHub-2027.01.01-candidate.52 — Coupled response
+
+- Evolved a common pulse and the small difference between [two collisionless spheres](checkpoint_2027_01_01/coupled/00_READ_FIRST.md) through first arrival in linear theory. Compared two exterior stations, momentum grids and independent [vacuum transfer](checkpoint_2027_01_01/coupled/TWO_STATIONS.md).
+- Derived [a generating function](checkpoint_2027_01_01/coupled/FEEDBACK.md) and [a pair of required extrema in the overlap integral](checkpoint_2027_01_01/coupled/EXTREMA.md). Checked six response orders separately.
+- Added [reproducible numerical controls](checkpoint_2027_01_01/coupled/NUMERICS.md) and a [sampling comparison](checkpoint_2027_01_01/coupled/SAMPLING.md) motivated by HDblast.
+
 ## TOE-GitHub-2027.01.01-candidate.51 — Exterior signal
 
 - Derived a first-arrival tidal contrast from [geometric](checkpoint_2027_01_01/front/GEOMETRIC.md) and [particle](checkpoint_2027_01_01/front/FRONT.md) initial data, including propagation to infinity in linear theory.
